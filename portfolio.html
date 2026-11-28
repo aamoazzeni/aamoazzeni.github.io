@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Works & Tanzanandegi | Ali Asghar Moazzeni</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Inter', 'sans-serif'], mono: ['Fira Code', 'monospace'] },
+                    colors: { primary: '#0ea5e9', dark: '#0f172a', darker: '#0b0f19', card: '#1e293b' }
+                }
+            }
+        }
+    </script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { background-color: #0b0f19; color: #e2e8f0; }
+        .glass-nav { background: rgba(15, 23, 42, 0.8); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(255,255,255,0.05); }
+        .video-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 0.75rem; border: 1px solid #1e293b; }
+        .video-container video { position: absolute; top: 0; left: 0; width: 100%; height: 100%; outline: none; background-color: #000; }
+        .gallery-img { transition: transform 0.5s ease; cursor: pointer; }
+        .gallery-img:hover { transform: scale(1.05); }
+        .gallery-card { overflow: hidden; border-radius: 0.75rem; position: relative; }
+    </style>
+</head>
+<body class="antialiased selection:bg-primary selection:text-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-nav">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0 font-mono font-bold text-xl text-white">
+                    <a href="index.html"><span class="text-primary">&lt;</span>MOAZZENI<span class="text-primary">/&gt;</span></a>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html" class="text-gray-300 hover:text-white transition px-3 py-2 rounded-md text-sm font-medium">Home</a>
+                        <a href="academic.html" class="text-gray-300 hover:text-white transition px-3 py-2 rounded-md text-sm font-medium">Academic Profile</a>
+                        <a href="portfolio.html" class="text-primary px-3 py-2 rounded-md text-sm font-medium">Creative Works</a>
+                        <a href="bornashid.html" class="text-gray-300 hover:text-white transition px-3 py-2 rounded-md text-sm font-medium">AI & Bornashid</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <section class="pt-32 pb-12 bg-darker border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center" data-aos="fade-up">
+            <h1 class="text-4xl lg:text-5xl font-extrabold text-white mb-6">Creative <span class="text-gradient">Portfolio</span></h1>
+            <p class="text-lg text-gray-400 max-w-4xl mx-auto leading-relaxed">
+                A decade of experience bridging the gap between comedy theory and practice. Featuring the <strong>Tanzanandegi (Humor-Driving)</strong> framework, 
+                animations produced at <em>Mehrab Animation Art-House</em>, and online comedy series like <em>Khas-Tani</em>, <em>Sam Dar-sad</em>, <em>Fa-leza</em>, and <em>Alimo</em>.
+            </p>
+        </div>
+    </section>
+
+    <!-- Video Section -->
+    <section class="py-16 bg-dark">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-12 border-b border-gray-800 pb-4">
+                <h2 class="text-3xl font-bold text-white"><i class="fas fa-play-circle text-primary mr-3"></i> Tanzanandegi & Production Archive</h2>
+                <p class="text-gray-400 mt-2">The evolution of comedy engineering: From early experiments in <em>Khas-Tani</em> to the refined methodologies taught in the 91-episode <em>Tanzanandegi</em> course.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+                
+                <!-- Video 4: Tanzanandegi Intro -->
+                <div class="bg-card p-4 rounded-xl border border-gray-800" data-aos="fade-up">
+                    <div class="video-container mb-4">
+                        <video controls preload="metadata">
+                            <source src="https://github.com/aamoazzeni/aamoazzeni.github.io/releases/download/v1.0.0/04-Tanzanandegi_Moazzeni.Tanzanandegi.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">01. Introduction to Tanzanandegi</h3>
+                    <p class="text-sm text-gray-400">An introduction to my personal journey of reverse-engineering comedy structures. This course compiles years of research into a comprehensive system for teaching the mechanics of humor.</p>
+                </div>
+
+                <!-- Video 5: Tanzanandegi Structure -->
+                <div class="bg-card p-4 rounded-xl border border-gray-800" data-aos="fade-up" data-aos-delay="100">
+                    <div class="video-container mb-4">
+                        <video controls preload="metadata">
+                            <source src="https://github.com/aamoazzeni/aamoazzeni.github.io/releases/download/v1.0.0/05-Tanzanandegi_Explaining.Tanzanandegi.structure.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">02. The Structure of Tanzanandegi (6x6)</h3>
+                    <p class="text-sm text-gray-400">Explaining the core framework: 6 Parent Patterns (Contrast, Exaggeration, Surprise, Ignorance, Norm-breaking, Repetition) and 6 Layers (Plot, Setting, Character, Verbal, Intermediate, Visual).</p>
+                </div>
+
+                <!-- Video 6: Tanzanandegi Bad Luck -->
+                <div class="bg-card p-4 rounded-xl border border-gray-800" data-aos="fade-up">
+                    <div class="video-container mb-4">
+                        <video controls preload="metadata">
+                            <source src="https://github.com/aamoazzeni/aamoazzeni.github.io/releases/download/v1.0.0/06-Tanzanandegi_The.fourth.type.of.humorous.bad.luck.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">03. Sample Lesson: Humorous Bad Luck</h3>
+                    <p class="text-sm text-gray-400">A practical lesson from the course analyzing "Bad Luck"—a child-pattern under the "Surprise" parent-pattern. One of 91 detailed analytical videos.</p>
+                </div>
+
+                <!-- Video 1: Khas-Tani -->
+                <div class="bg-card p-4 rounded-xl border border-gray-800" data-aos="fade-up" data-aos-delay="100">
+                    <div class="video-container mb-4">
+                        <video controls preload="metadata">
+                            <source src="https://github.com/aamoazzeni/aamoazzeni.github.io/releases/download/v1.0.0/01-Khastani_Economic-Self-Sacrifice.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">04. Khas-Tani (Economic Self-Sacrifice)</h3>
+                    <p class="text-sm text-gray-400">Produced in 2018, this is arguably Iran's first education-driven stand-up comedy series integrating motion graphics. It served as our practical laboratory for testing early comedy formulas.</p>
+                </div>
+
+                <!-- Video 2: Sam Dar-sad 1 -->
+                <div class="bg-card p-4 rounded-xl border border-gray-800" data-aos="fade-up">
+                    <div class="video-container mb-4">
+                        <video controls preload="metadata">
+                            <source src="https://github.com/aamoazzeni/aamoazzeni.github.io/releases/download/v1.0.0/02-Samdarsad_Network.Marketing.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">05. Sam Dar-sad (Network Marketing)</h3>
+                    <p class="text-sm text-gray-400">A refined production (2022-2025) spanning 100+ episodes. This episode satirically critiques pyramid schemes and network marketing frauds in Iran.</p>
+                </div>
+
+                <!-- Video 3: Sam Dar-sad 2 -->
+                <div class="bg-card p-4 rounded-xl border border-gray-800" data-aos="fade-up" data-aos-delay="100">
+                    <div class="video-container mb-4">
+                        <video controls preload="metadata">
+                            <source src="https://github.com/aamoazzeni/aamoazzeni.github.io/releases/download/v1.0.0/03-Samdarsad_Ahmad.Shah.s.Student.Report.Card.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">06. Sam Dar-sad (Ahmad Shah's Report Card)</h3>
+                    <p class="text-sm text-gray-400">Another episode utilizing historical satire to critique social behaviors, showcasing improved comedic timing and visual pacing.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Gallery Section -->
+    <section class="py-16 bg-darker border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-12 border-b border-gray-800 pb-4 text-center" data-aos="fade-up">
+                <h2 class="text-3xl font-bold text-white">Visual Art & Behind the Scenes</h2>
+                <p class="text-gray-400 mt-2">Animation projects, workshops, and production sets.</p>
+            </div>
+
+            <!-- 2D & 3D Animation Grid -->
+            <h3 class="text-xl font-bold text-primary mb-6 mt-8" data-aos="fade-right">Animation (2D & 3D)</h3>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-12">
+                <div class="gallery-card bg-card aspect-video" data-aos="zoom-in"><img src="assets/images/animation/2D_Animation-(1).jpg" alt="2D Animation" class="w-full h-full object-cover gallery-img"></div>
+                <div class="gallery-card bg-card aspect-video" data-aos="zoom-in"><img src="assets/images/animation/2D_Animation-(2).jpg" alt="2D Animation" class="w-full h-full object-cover gallery-img"></div>
+                <div class="gallery-card bg-card aspect-video" data-aos="zoom-in"><img src="assets/images/animation/2D_Animation-(3).jpg" alt="2D Animation" class="w-full h-full object-cover gallery-img"></div>
+                <div class="gallery-card bg-card aspect-video" data-aos="zoom-in"><img src="assets/images/animation/2D_Animation-(4).jpg" alt="2D Animation" class="w-full h-full object-cover gallery-img"></div>
+                <div class="gallery-card bg-card aspect-video" data-aos="zoom-in"><img src="assets/images/animation/2D_Animation-(5).jpg" alt="2D Animation" class="w-full h-full object-cover gallery-img"></div>
+                <div class="gallery-card bg-card aspect-video" data-aos="zoom-in"><img src="assets/images/animation/2D_Animation-(6).jpg" alt="2D Animation" class="w-full h-full object-cover gallery-img"></div>
+                <div class="gallery-card bg-card aspect-video" data-aos="zoom-in"><img src="assets/images/animation/3D_Animation-(1).jpg" alt="Strange and Peculiar Objects 3D" class="w-full h-full object-cover gallery-img"></div>
+                <div class="gallery-card bg-card aspect-video" data-aos="zoom-in"><img src="assets/images/animation/3D_Animation-(2).jpg" alt="Strange and Peculiar Objects 3D" class="w-full h-full object-cover gallery-img"></div>
+            </div>
+
+            <!-- Workshops & Behind the Scenes Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-xl font-bold text-primary mb-6" data-aos="fade-right">Kerman Workshops</h3>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="gallery-card bg-card aspect-square" data-aos="zoom-in"><img src="assets/images/workshops/Kerman_Tanzanandegi-(1).jpg" alt="Workshop Kerman" class="w-full h-full object-cover gallery-img"></div>
+                        <div class="gallery-card bg-card aspect-square" data-aos="zoom-in"><img src="assets/images/workshops/Kerman_Tanzanandegi-(2).jpg" alt="Workshop Kerman" class="w-full h-full object-cover gallery-img"></div>
+                        <div class="gallery-card bg-card aspect-square" data-aos="zoom-in"><img src="assets/images/workshops/Kerman_Tanzanandegi-(4).jpg" alt="Workshop Kerman" class="w-full h-full object-cover gallery-img"></div>
+                        <div class="gallery-card bg-card aspect-square" data-aos="zoom-in"><img src="assets/images/workshops/Kerman_Tanzanandegi-(5).jpg" alt="Workshop Kerman" class="w-full h-full object-cover gallery-img"></div>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold text-primary mb-6" data-aos="fade-right">Behind the Scenes</h3>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="gallery-card bg-card aspect-square" data-aos="zoom-in">
+                            <img src="assets/images/behind-scenes/SamDarSad_Behind-the-Scenes.jpg" alt="Sam Dar-sad Set" class="w-full h-full object-cover gallery-img">
+                            <div class="absolute bottom-0 w-full bg-black/70 text-xs text-white p-2">Sam Dar-sad Set</div>
+                        </div>
+                        <div class="gallery-card bg-card aspect-square" data-aos="zoom-in">
+                            <img src="assets/images/behind-scenes/Moazzeni_camera.jpg" alt="Camera Setup" class="w-full h-full object-cover gallery-img">
+                            <div class="absolute bottom-0 w-full bg-black/70 text-xs text-white p-2">Camera Operations</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-darker py-8 border-t border-gray-800 text-center">
+        <p class="text-gray-500 font-mono text-sm">&copy; 2026 Ali Asghar Moazzeni.</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>AOS.init({ once: true, offset: 50 });</script>
+</body>
+</html>
