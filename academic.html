@@ -3,9 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Academic Profile | Ali Asghar Moazzeni</title>
+    <title>Academic CV &amp; Research Profile | Ali Asghar Moazzeni (Moazeni)</title>
+    <meta name="description" content="Complete Academic Curriculum Vitae of Ali Asghar Moazzeni — Education, Peer-Reviewed Publication, Honors, Teaching, Technical Skills, and Media Management Experience.">
     
-    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -21,8 +22,8 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         body { background-color: #0b0f19; color: #e2e8f0; }
-        .glass-nav { background: rgba(15, 23, 42, 0.8); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(255,255,255,0.05); }
-        .timeline-dot { box-shadow: 0 0 15px rgba(14, 165, 233, 0.5); }
+        .glass-nav { background: rgba(15, 23, 42, 0.85); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(255,255,255,0.06); }
+        .timeline-dot { box-shadow: 0 0 15px rgba(14, 165, 233, 0.6); }
         .text-gradient { background: linear-gradient(to right, #38bdf8, #818cf8); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
     </style>
 </head>
@@ -36,144 +37,449 @@
                     <a href="index.html"><span class="text-primary">&lt;</span>MOAZZENI<span class="text-primary">/&gt;</span></a>
                 </div>
                 <div class="hidden md:block">
-                    <div class="ml-10 flex items-baseline space-x-8">
+                    <div class="ml-10 flex items-center space-x-6">
                         <a href="index.html" class="text-gray-300 hover:text-white transition px-3 py-2 rounded-md text-sm font-medium">Home</a>
-                        <a href="academic.html" class="text-primary px-3 py-2 rounded-md text-sm font-medium">Academic Profile</a>
-                        <a href="portfolio.html" class="text-gray-300 hover:text-white transition px-3 py-2 rounded-md text-sm font-medium">Creative Works</a>
-                        <a href="bornashid.html" class="text-gray-300 hover:text-white transition px-3 py-2 rounded-md text-sm font-medium">AI & Bornashid</a>
+                        <a href="academic.html" class="text-primary px-3 py-2 rounded-md text-sm font-semibold">Academic CV</a>
+                        <a href="portfolio.html" class="text-gray-300 hover:text-white transition px-3 py-2 rounded-md text-sm font-medium">Creative &amp; Tanzanandegi</a>
+                        <a href="bornashid.html" class="text-gray-300 hover:text-white transition px-3 py-2 rounded-md text-sm font-medium">AI &amp; Bornashid</a>
+                        <a href="Moazzeni-Academic-CV-EN.pdf" target="_blank" class="bg-primary/15 hover:bg-primary/30 text-primary border border-primary/40 px-4 py-2 rounded-lg text-xs font-mono font-semibold transition flex items-center">
+                            <i class="fas fa-file-pdf mr-2"></i> CV (PDF)
+                        </a>
                     </div>
                 </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-gray-300 hover:text-white focus:outline-none p-2">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
             </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-dark border-b border-gray-800 px-4 pt-2 pb-6 space-y-2">
+            <a href="index.html" class="block text-gray-300 hover:text-white px-3 py-2 rounded-md text-base font-medium">Home</a>
+            <a href="academic.html" class="block text-primary px-3 py-2 rounded-md text-base font-semibold">Academic CV</a>
+            <a href="portfolio.html" class="block text-gray-300 hover:text-white px-3 py-2 rounded-md text-base font-medium">Creative &amp; Tanzanandegi</a>
+            <a href="bornashid.html" class="block text-gray-300 hover:text-white px-3 py-2 rounded-md text-base font-medium">AI &amp; Bornashid</a>
+            <a href="Moazzeni-Academic-CV-EN.pdf" target="_blank" class="inline-flex items-center mt-2 bg-primary text-white px-4 py-2 rounded-lg text-sm font-medium">
+                <i class="fas fa-file-pdf mr-2"></i> Download Academic CV (PDF)
+            </a>
         </div>
     </nav>
 
     <!-- Header Section -->
     <section class="pt-32 pb-12 bg-darker border-b border-gray-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center" data-aos="fade-up">
-            <h1 class="text-4xl lg:text-5xl font-extrabold text-white mb-6">Academic <span class="text-gradient">Profile</span></h1>
-            <p class="text-lg text-gray-400 max-w-3xl mx-auto leading-relaxed mb-8">
-                Focused on the intersection of Media Management, Systematic Comedy Analysis, and Applied AI. 
-                My research critically examines how television comedy is written, produced, and managed in Iran.
+            <span class="text-xs font-mono uppercase tracking-widest text-primary">Curriculum Vitae &amp; Scholarly Record</span>
+            <h1 class="text-4xl lg:text-5xl font-extrabold text-white mt-2 mb-4">Academic <span class="text-gradient">Profile</span></h1>
+            <p class="text-base sm:text-lg text-gray-400 max-w-3xl mx-auto leading-relaxed mb-8">
+                I study how television comedy is written, produced, and managed in Iran. My doctoral project investigates how current approaches to managing comedy series at the Islamic Republic of Iran Broadcasting (IRIB) can transition from their current state to a desired model—supported by a systematic review of Iranian humor research and over a decade of empirical experience writing, performing, and teaching comedy.
             </p>
-            <a href="https://github.com/aamoazzeni/aamoazzeni.github.io/blob/main/Moazzeni-Academic-CV-EN.pdf" target="_blank" class="inline-flex items-center px-6 py-3 bg-primary hover:bg-blue-600 text-white rounded-lg font-medium transition duration-300 shadow-lg shadow-blue-500/30">
-                <i class="fas fa-file-pdf mr-2"></i> Download Full CV (PDF)
-            </a>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="Moazzeni-Academic-CV-EN.pdf" target="_blank" class="inline-flex items-center px-6 py-3 bg-primary hover:bg-blue-600 text-white rounded-lg font-medium transition duration-300 shadow-lg shadow-blue-500/30">
+                    <i class="fas fa-file-pdf mr-2"></i> Direct Download Academic CV (PDF)
+                </a>
+                <a href="https://github.com/aamoazzeni/aamoazzeni.github.io/blob/main/Moazzeni-Academic-CV-EN.pdf" target="_blank" class="inline-flex items-center px-5 py-3 bg-card hover:bg-gray-800 text-gray-200 border border-gray-700 rounded-lg font-medium text-sm transition duration-300">
+                    <i class="fab fa-github mr-2"></i> View PDF on GitHub Repository
+                </a>
+            </div>
         </div>
     </section>
 
     <!-- Main Content Grid -->
     <section class="py-16 bg-dark">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
                 
-                <!-- Left Column: Education Timeline -->
-                <div class="lg:col-span-2">
-                    <h2 class="text-2xl font-bold text-white mb-8 border-b border-gray-700 pb-4"><i class="fas fa-user-graduate text-primary mr-2"></i> Education</h2>
+                <!-- Left Column (8 cols): Education, Publications, Honors, Teaching -->
+                <div class="lg:col-span-8 space-y-14">
                     
-                    <div class="relative border-l border-gray-700 ml-3 space-y-10 pb-8">
-                        <!-- PhD -->
-                        <div class="relative pl-8" data-aos="fade-up">
-                            <div class="absolute w-4 h-4 bg-primary rounded-full -left-[9px] top-1 timeline-dot"></div>
-                            <span class="text-sm font-mono text-primary font-bold">Sep 2024 – Present</span>
-                            <h3 class="text-xl font-bold text-white mt-1">PhD in Media Management</h3>
-                            <p class="text-gray-400 text-sm mb-2">University of Religions and Denominations (URD), Qom, Iran</p>
-                            <div class="bg-card p-4 rounded-lg border border-gray-700 mt-3">
-                                <p class="text-gray-300 text-sm leading-relaxed mb-2">
-                                    <strong class="text-white">Dissertation:</strong> A Comedy Management Model for IRIB Comedy Series: From the Current State to the Desired State. (Supervisor: Prof. Hassan Bashir)
-                                </p>
-                                <p class="text-gray-400 text-sm leading-relaxed">
-                                    <strong class="text-green-400">Status:</strong> Preliminary proposal approved. GPA: 18.00/20.00. 
-                                    <br><em>* Granted an official exemption from the doctoral comprehensive examination due to high academic performance and peer-reviewed publication.</em>
-                                </p>
-                            </div>
-                        </div>
-
-                        <!-- MA -->
-                        <div class="relative pl-8" data-aos="fade-up">
-                            <div class="absolute w-4 h-4 bg-gray-600 rounded-full -left-[9px] top-1"></div>
-                            <span class="text-sm font-mono text-gray-400">Sep 2014 – Sep 2016</span>
-                            <h3 class="text-xl font-bold text-white mt-1">MA in Dramatic Literature (Screenwriting)</h3>
-                            <p class="text-gray-400 text-sm mb-2">IRIB University, Iran</p>
-                            <div class="bg-card p-4 rounded-lg border border-gray-700 mt-3">
-                                <p class="text-gray-300 text-sm leading-relaxed">
-                                    <strong class="text-white">Thesis:</strong> A Comparative Study of Narrative Structure in the Contour Idea-Processing Software and the Hero's Journey Structure.
-                                </p>
-                                <ul class="list-disc pl-5 mt-2 text-gray-400 text-sm space-y-1">
-                                    <li>Selected Master’s Thesis, IRIB University (2017/18)</li>
-                                    <li>Recognized as Exemplary Student, IRIB University (2017/18)</li>
-                                </ul>
-                            </div>
-                        </div>
-
-                        <!-- BA -->
-                        <div class="relative pl-8" data-aos="fade-up">
-                            <div class="absolute w-4 h-4 bg-gray-600 rounded-full -left-[9px] top-1"></div>
-                            <span class="text-sm font-mono text-gray-400">Sep 2008 – Jul 2013</span>
-                            <h3 class="text-xl font-bold text-white mt-1">BA in Islamic History & Jurisprudence</h3>
-                            <p class="text-gray-400 text-sm mb-2">Razavi University of Islamic Sciences, Iran</p>
-                            <p class="text-gray-400 text-sm leading-relaxed mt-2">
-                                Concurrently earned a bachelor’s-equivalent qualification in Islamic Jurisprudence and the Foundations of Law alongside the BA in Islamic History.
-                            </p>
-                        </div>
+                    <!-- 1. Education Timeline -->
+                    <div>
+                        <h2 class="text-2xl font-bold text-white mb-8 border-b border-gray-700 pb-4 flex items-center">
+                            <i class="fas fa-user-graduate text-primary mr-3"></i> Education
+                        </h2>
                         
-                        <!-- Seminary -->
-                        <div class="relative pl-8" data-aos="fade-up">
-                            <div class="absolute w-4 h-4 bg-gray-600 rounded-full -left-[9px] top-1"></div>
-                            <h3 class="text-xl font-bold text-white mt-1">Level One Seminary Studies</h3>
-                            <p class="text-gray-400 text-sm mb-2">Qom Seminary (Hawzeh-ye Elmiye-ye Qom), Iran</p>
+                        <div class="relative border-l-2 border-gray-700 ml-3 space-y-10 pb-4">
+                            <!-- PhD -->
+                            <div class="relative pl-8" data-aos="fade-up">
+                                <div class="absolute w-4 h-4 bg-primary rounded-full -left-[9px] top-1 timeline-dot"></div>
+                                <div class="flex flex-wrap items-center justify-between gap-2">
+                                    <span class="text-sm font-mono text-primary font-bold">September 2024 – Present (In Progress)</span>
+                                    <span class="text-xs font-mono bg-green-900/40 text-green-400 border border-green-700/50 px-2.5 py-0.5 rounded-full">GPA: 18.00 / 20.00</span>
+                                </div>
+                                <h3 class="text-xl font-bold text-white mt-1">PhD in Media Management</h3>
+                                <p class="text-gray-400 text-sm mb-2">Faculty of Social Sciences, University of Religions and Denominations (Daneshgah-e Adyan va Mazaheb / URD), Qom, Iran</p>
+                                <div class="bg-card p-5 rounded-xl border border-gray-700 mt-3 space-y-2.5 text-sm">
+                                    <p class="text-gray-300 leading-relaxed">
+                                        <strong class="text-white">Proposed Dissertation:</strong> <em>A Comedy Management Model for IRIB Comedy Series: From the Current State to the Desired State</em> (الگوی مدیریت طنز در سریال‌های طنز رسانه ملی: از وضعیت موجود تا وضعیت مطلوب).
+                                    </p>
+                                    <p class="text-gray-300 leading-relaxed">
+                                        <strong class="text-white">Supervisor:</strong> Prof. Hassan Bashir (Imam Sadiq University).
+                                    </p>
+                                    <p class="text-gray-300 leading-relaxed">
+                                        <strong class="text-primary">Current Academic Stage:</strong> Granted an official <strong>exemption from the doctoral comprehensive examination</strong> on the basis of high academic performance (GPA 18.00/20.00) and a peer-reviewed publication in a Grade-B scientific-research journal. The preliminary dissertation proposal has been approved under Prof. Bashir; currently in the pre-approval stage of the detailed proposal, with expected dissertation completion within 12–18 months (2027–2028).
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- MA -->
+                            <div class="relative pl-8" data-aos="fade-up">
+                                <div class="absolute w-4 h-4 bg-blue-500 rounded-full -left-[9px] top-1"></div>
+                                <span class="text-sm font-mono text-gray-400">September 2014 – September 2016</span>
+                                <h3 class="text-xl font-bold text-white mt-1">MA in Dramatic Literature (Screenwriting)</h3>
+                                <p class="text-gray-400 text-sm mb-2">IRIB University (Daneshgah-e Seda va Sima-ye Jomhouri-ye Eslami-ye Iran), Tehran/Qom, Iran</p>
+                                <div class="bg-card p-5 rounded-xl border border-gray-700 mt-3 text-sm space-y-2">
+                                    <p class="text-gray-300 leading-relaxed">
+                                        <strong class="text-white">Master's Thesis:</strong> <em>A Comparative Study of Narrative Structure in the Contour Idea-Processing Software and the Hero’s Journey Structure</em> (بررسی تطبیقی ساختار روایت در نرم‌افزار ایده‌پرداز کانتور و ساختار سفر قهرمان).
+                                    </p>
+                                    <div class="flex flex-wrap gap-2 pt-1">
+                                        <span class="text-xs bg-amber-900/30 border border-amber-700/50 text-amber-300 px-3 py-1 rounded-md">
+                                            <i class="fas fa-trophy mr-1"></i> Selected Master's Thesis of IRIB University (1396 SH / 2017–18)
+                                        </span>
+                                        <span class="text-xs bg-amber-900/30 border border-amber-700/50 text-amber-300 px-3 py-1 rounded-md">
+                                            <i class="fas fa-medal mr-1"></i> Exemplary Student of IRIB University (1396 SH / 2017–18)
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- BA (Dual Concurrent Degrees) -->
+                            <div class="relative pl-8" data-aos="fade-up">
+                                <div class="absolute w-4 h-4 bg-gray-500 rounded-full -left-[9px] top-1"></div>
+                                <span class="text-sm font-mono text-gray-400">September 2008 – July 2013</span>
+                                <h3 class="text-xl font-bold text-white mt-1">BA in Islamic History &amp; Concurrent BA-Equivalent in Islamic Jurisprudence and Law</h3>
+                                <p class="text-gray-400 text-sm mb-2">Razavi University of Islamic Sciences (Daneshgah-e Oloom-e Eslami-ye Razavi), Mashhad, Iran</p>
+                                <div class="bg-card p-4 rounded-xl border border-gray-800 mt-2 text-sm text-gray-300">
+                                    Completed concurrent dual undergraduate studies: earned a Bachelor of Arts in <strong>Islamic History</strong> alongside a bachelor’s-equivalent qualification in <strong>Islamic Jurisprudence and the Foundations of Law (Fiqh va Mabani-ye Hoquq)</strong>.
+                                </div>
+                            </div>
+                            
+                            <!-- Seminary -->
+                            <div class="relative pl-8" data-aos="fade-up">
+                                <div class="absolute w-4 h-4 bg-gray-600 rounded-full -left-[9px] top-1"></div>
+                                <span class="text-sm font-mono text-gray-400">Seminary Qualification</span>
+                                <h3 class="text-xl font-bold text-white mt-1">Level One Seminary Studies (Sath-e Yek)</h3>
+                                <p class="text-gray-400 text-sm">Qom Seminary (Hawzeh-ye Elmiye-ye Qom), Qom, Iran</p>
+                            </div>
                         </div>
                     </div>
 
-                    <!-- Publications -->
-                    <h2 class="text-2xl font-bold text-white mt-12 mb-6 border-b border-gray-700 pb-4"><i class="fas fa-book text-primary mr-2"></i> Peer-Reviewed Publication</h2>
-                    <div class="bg-card p-6 rounded-xl border border-gray-700 hover:border-primary transition duration-300" data-aos="fade-up">
-                        <h3 class="text-lg font-bold text-white mb-2">A Systematic Review of Humor Research in Iran</h3>
-                        <p class="text-sm text-gray-400 mb-4">Moazzeni, A. A., & Bashir, H. (2026). <em class="text-gray-300">Strategic Cultural Studies Journal</em>, 6(3), 303–331.</p>
-                        <p class="text-sm text-gray-300 leading-relaxed mb-4">
-                            First and corresponding author. A bibliometric and thematic analysis of 87 articles identified incongruity as the most frequently used theoretical framework and found that few studies used quantitative or mixed methods.
-                        </p>
-                        <a href="https://doi.org/10.22083/scsj.2026.561053.1340" target="_blank" class="text-primary text-sm font-medium hover:underline"><i class="fas fa-external-link-alt mr-1"></i> DOI: 10.22083/scsj.2026.561053.1340</a>
+                    <!-- 2. Peer-Reviewed Publication -->
+                    <div data-aos="fade-up">
+                        <h2 class="text-2xl font-bold text-white mb-6 border-b border-gray-700 pb-4 flex items-center">
+                            <i class="fas fa-book text-primary mr-3"></i> Peer-Reviewed Publication
+                        </h2>
+                        <div class="bg-card p-6 rounded-xl border border-gray-700 hover:border-primary transition duration-300">
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                                <span class="text-xs font-mono bg-primary/15 text-primary border border-primary/30 px-3 py-1 rounded-full">
+                                    First &amp; Corresponding Author &bull; Scientific-Research Journal (Grade B)
+                                </span>
+                                <span class="text-xs font-mono text-gray-400">Autumn 1405 SH / 2026</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-white mb-2">
+                                A Systematic Review of Humor Research in Iran <span class="text-sm font-normal text-gray-400">(مرور نظام‌مند پژوهش‌های طنز در ایران)</span>
+                            </h3>
+                            <p class="text-sm text-gray-300 mb-3">
+                                <strong>Moazzeni, A. A.</strong>, &amp; Bashir, H. (2026). A systematic review of humor research in Iran [in Persian]. <em>Strategic Cultural Studies Journal (Motale’at-e Rahbordi-ye Farhang / Strategic Studies of Culture)</em>, Volume 6, Issue 3 (Serial No. 23), pp. 303–331.
+                            </p>
+                            <p class="text-sm text-gray-400 leading-relaxed mb-4">
+                                <strong>Abstract Summary:</strong> Conducted a systematic bibliometric and thematic analysis of 87 peer-reviewed Iranian articles on humor. Results demonstrated that <em>incongruity</em> is the most frequently utilized theoretical framework in Iranian scholarship, while revealing a pronounced scarcity of quantitative and mixed-methods designs in empirical comedy management studies.
+                            </p>
+                            <a href="https://doi.org/10.22083/scsj.2026.561053.1340" target="_blank" class="inline-flex items-center text-primary text-sm font-mono font-semibold hover:underline">
+                                <i class="fas fa-external-link-alt mr-2"></i> https://doi.org/10.22083/scsj.2026.561053.1340
+                            </a>
+                        </div>
                     </div>
+
+                    <!-- 3. Honors & Awards -->
+                    <div data-aos="fade-up">
+                        <h2 class="text-2xl font-bold text-white mb-6 border-b border-gray-700 pb-4 flex items-center">
+                            <i class="fas fa-award text-primary mr-3"></i> Academic Honors &amp; Distinctions
+                        </h2>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                            <div class="bg-card p-5 rounded-xl border border-gray-800">
+                                <div class="text-primary text-xl mb-2"><i class="fas fa-star"></i></div>
+                                <span class="text-xs font-mono text-gray-400">2025–2026</span>
+                                <h4 class="text-white font-bold text-sm mt-1">PhD Comprehensive Exam Exemption</h4>
+                                <p class="text-xs text-gray-400 mt-2">Awarded by the University of Religions and Denominations for achieving an 18.00/20.00 doctoral GPA and publishing in a Grade-B peer-reviewed journal.</p>
+                            </div>
+                            <div class="bg-card p-5 rounded-xl border border-gray-800">
+                                <div class="text-primary text-xl mb-2"><i class="fas fa-trophy"></i></div>
+                                <span class="text-xs font-mono text-gray-400">1396 SH (2017/18)</span>
+                                <h4 class="text-white font-bold text-sm mt-1">Selected Master’s Thesis</h4>
+                                <p class="text-xs text-gray-400 mt-2">Honored by IRIB University for the comparative thesis on narrative structure in the <em>Contour</em> software vs. the <em>Hero's Journey</em>.</p>
+                            </div>
+                            <div class="bg-card p-5 rounded-xl border border-gray-800">
+                                <div class="text-primary text-xl mb-2"><i class="fas fa-user-check"></i></div>
+                                <span class="text-xs font-mono text-gray-400">1396 SH (2017/18)</span>
+                                <h4 class="text-white font-bold text-sm mt-1">Exemplary University Student</h4>
+                                <p class="text-xs text-gray-400 mt-2">Selected as Exemplary Student (Daneshjoo-ye Nemouneh) at IRIB University (Islamic Republic of Iran Broadcasting University).</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 4. Comedy Research, Teaching & Curriculum Development -->
+                    <div data-aos="fade-up">
+                        <h2 class="text-2xl font-bold text-white mb-6 border-b border-gray-700 pb-4 flex items-center">
+                            <i class="fas fa-chalkboard-teacher text-primary mr-3"></i> Teaching, Workshops &amp; Curriculum Development
+                        </h2>
+                        <div class="space-y-4">
+                            <div class="bg-card p-5 rounded-xl border border-gray-800">
+                                <div class="flex flex-wrap justify-between items-center gap-2 mb-1">
+                                    <h3 class="text-base font-bold text-white">Tanzanandegi (Humor-Driving) Curriculum &amp; 91-Episode Video Course</h3>
+                                    <span class="text-xs font-mono text-primary">Research: 1394–1396 SH | Course: 1401–1402 SH (2022–2024)</span>
+                                </div>
+                                <p class="text-sm text-gray-300 leading-relaxed">
+                                    Conducted independent library research and reverse-engineered classic Iranian and American television comedy series, feature films, animations, and stand-up performances (1394–1396 SH / 2015–2017). Synthesized findings into a comprehensive comedy-engineering framework of <strong>6 Overarching Parent Patterns</strong> and <strong>6 Narrative/Aesthetic Layers</strong>. Developed into a 90/91-episode video curriculum (2–5 minutes each) teaching structural humor generation, creative comedy writing techniques, the role of humor in Islamic upbringing, and communicating ethical and Islamic values through comedy.
+                                </p>
+                            </div>
+
+                            <div class="bg-card p-5 rounded-xl border border-gray-800">
+                                <div class="flex flex-wrap justify-between items-center gap-2 mb-1">
+                                    <h3 class="text-base font-bold text-white">University Workshops on Comedy Engineering (Tanzanandegi)</h3>
+                                    <span class="text-xs font-mono text-primary">1401 SH (2022/23)</span>
+                                </div>
+                                <p class="text-sm text-gray-300 leading-relaxed">
+                                    Instructed academic workshops and provided the Tanzanandegi training package to students interested in humor writing across universities in five provinces: <strong>Kerman, Gorgan, Zanjan, Shahrekord, and Qom</strong>.
+                                </p>
+                            </div>
+
+                            <div class="bg-card p-5 rounded-xl border border-gray-800">
+                                <div class="flex flex-wrap justify-between items-center gap-2 mb-1">
+                                    <h3 class="text-base font-bold text-white">Content Production Training &amp; Consultancy for Religious Communicators</h3>
+                                    <span class="text-xs font-mono text-primary">1400 SH (2021/22)</span>
+                                </div>
+                                <p class="text-sm text-gray-300 leading-relaxed">
+                                    Conducted specialized media training courses and content production consultancy for preachers at the <strong>Modern Preaching and Religious Communication Department (Edareh-ye Tabligh-e Novin)</strong>.
+                                </p>
+                            </div>
+
+                            <div class="bg-card p-5 rounded-xl border border-gray-800">
+                                <div class="flex flex-wrap justify-between items-center gap-2 mb-1">
+                                    <h3 class="text-base font-bold text-white">"Fast Video Making" (Press-e Video Sazi) Educational Package</h3>
+                                    <span class="text-xs font-mono text-primary">1399 SH (2020/21)</span>
+                                </div>
+                                <p class="text-sm text-gray-300 leading-relaxed">
+                                    Designed and produced a specialized video curriculum on rapid promotional teaser production in <strong>Adobe After Effects</strong> and <strong>Premiere Pro</strong> utilizing ready-made templates and professional plugins.
+                                </p>
+                            </div>
+
+                            <div class="bg-card p-5 rounded-xl border border-gray-800">
+                                <div class="flex flex-wrap justify-between items-center gap-2 mb-1">
+                                    <h3 class="text-base font-bold text-white">Professional Motion Graphics Instructor — Basij of Engineers</h3>
+                                    <span class="text-xs font-mono text-primary">1398 SH (2019/20)</span>
+                                </div>
+                                <p class="text-sm text-gray-300 leading-relaxed">
+                                    Taught professional motion graphics production for the <strong>Basij of Engineers of Qom Province (Basij-e Mohandesin-e Ostan-e Qom)</strong>.
+                                </p>
+                            </div>
+
+                            <div class="bg-card p-5 rounded-xl border border-gray-800">
+                                <div class="flex flex-wrap justify-between items-center gap-2 mb-1">
+                                    <h3 class="text-base font-bold text-white">Motion Graphics Instructor &amp; Team Builder — Qom Science &amp; Technology Park</h3>
+                                    <span class="text-xs font-mono text-primary">1396 SH (2017/18)</span>
+                                </div>
+                                <p class="text-sm text-gray-300 leading-relaxed">
+                                    Trained <strong>50 remote trainees</strong> in motion graphics and selected/formed a <strong>10-member professional motion graphics production team</strong> at the <strong>Qom Science and Technology Park (Park-e Elm va Fanavari-ye Ostan-e Qom)</strong>.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 5. Chronological Technical & Creative Skill Matrix -->
+                    <div data-aos="fade-up">
+                        <h2 class="text-2xl font-bold text-white mb-6 border-b border-gray-700 pb-4 flex items-center">
+                            <i class="fas fa-tools text-primary mr-3"></i> Specialized Competencies &amp; Year of Acquisition
+                        </h2>
+                        <div class="bg-card rounded-xl border border-gray-800 overflow-hidden">
+                            <div class="divide-y divide-gray-800 text-sm">
+                                <div class="p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:bg-gray-800/40">
+                                    <div>
+                                        <strong class="text-white">Private Personal &amp; Organizational AI (LLMs &amp; RAG Knowledge Systems)</strong>
+                                        <p class="text-xs text-gray-400">Architecting custom Retrieval-Augmented Generation pipelines, Dify assistants, and n8n automation.</p>
+                                    </div>
+                                    <span class="text-xs font-mono text-primary whitespace-nowrap">1404 SH (2025–Present)</span>
+                                </div>
+                                <div class="p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:bg-gray-800/40">
+                                    <div>
+                                        <strong class="text-white">Generative Video AI Models</strong>
+                                        <p class="text-xs text-gray-400">Developing AI-driven video generation workflows using modern generative models.</p>
+                                    </div>
+                                    <span class="text-xs font-mono text-primary whitespace-nowrap">1404 SH (2025)</span>
+                                </div>
+                                <div class="p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:bg-gray-800/40">
+                                    <div>
+                                        <strong class="text-white">Cinematography &amp; Studio Production Management</strong>
+                                        <p class="text-xs text-gray-400">Studio lighting, digital camera operation, audio recording, and multi-equipment studio management.</p>
+                                    </div>
+                                    <span class="text-xs font-mono text-primary whitespace-nowrap">1402 SH (2023/24)</span>
+                                </div>
+                                <div class="p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:bg-gray-800/40">
+                                    <div>
+                                        <strong class="text-white">WordPress Web Design, Technical SEO &amp; Digital Marketing</strong>
+                                        <p class="text-xs text-gray-400">E-commerce stores, corporate &amp; news portals, SEO product positioning, and content marketing management.</p>
+                                    </div>
+                                    <span class="text-xs font-mono text-primary whitespace-nowrap">1397–1398 SH (2018–2020)</span>
+                                </div>
+                                <div class="p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:bg-gray-800/40">
+                                    <div>
+                                        <strong class="text-white">Social Media Growth &amp; Content Strategy (Instagram &amp; Eitaa)</strong>
+                                        <p class="text-xs text-gray-400">Audience development and cultural/commercial content management.</p>
+                                    </div>
+                                    <span class="text-xs font-mono text-primary whitespace-nowrap">1397 SH (2018)</span>
+                                </div>
+                                <div class="p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:bg-gray-800/40">
+                                    <div>
+                                        <strong class="text-white">2D Motion Graphics (After Effects), Vector Design (Illustrator) &amp; Video Branding Consultancy</strong>
+                                        <p class="text-xs text-gray-400">Specialized 2D animation, vector illustration, and consulting in video marketing and online cultural/economic branding.</p>
+                                    </div>
+                                    <span class="text-xs font-mono text-primary whitespace-nowrap">1396 SH (2017/18)</span>
+                                </div>
+                                <div class="p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:bg-gray-800/40">
+                                    <div>
+                                        <strong class="text-white">Narrative Ideation &amp; Screenwriting (Contour System &amp; Robert McKee Principles)</strong>
+                                        <p class="text-xs text-gray-400">Designing ideas, outlines, synopses, treatments, and screenplays for short, feature, and serial films/animations.</p>
+                                    </div>
+                                    <span class="text-xs font-mono text-primary whitespace-nowrap">1394 SH (2015/16)</span>
+                                </div>
+                                <div class="p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:bg-gray-800/40">
+                                    <div>
+                                        <strong class="text-white">Dramatic Comedy Space Design &amp; Formula Extraction</strong>
+                                        <p class="text-xs text-gray-400">Designing comic situations based on library research and reverse-engineering of acclaimed comedy works.</p>
+                                    </div>
+                                    <span class="text-xs font-mono text-primary whitespace-nowrap">1394–1395 SH (2015–2017)</span>
+                                </div>
+                                <div class="p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:bg-gray-800/40">
+                                    <div>
+                                        <strong class="text-white">2D Animation (Anime Studio) &amp; Non-Linear Video Editing (Adobe Premiere Pro)</strong>
+                                        <p class="text-xs text-gray-400">2D character rigging/animation and professional editing workflows.</p>
+                                    </div>
+                                    <span class="text-xs font-mono text-primary whitespace-nowrap">1393–1394 SH (2014–2016)</span>
+                                </div>
+                                <div class="p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:bg-gray-800/40">
+                                    <div>
+                                        <strong class="text-white">3D Animation in Autodesk Maya &amp; 3ds Max</strong>
+                                        <p class="text-xs text-gray-400">3D modeling, character animation, visual effects (VFX), and rendering.</p>
+                                    </div>
+                                    <span class="text-xs font-mono text-primary whitespace-nowrap">1392–1393 SH (2013–2015)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
                 </div>
 
-                <!-- Right Column: Skills, Methods, Languages -->
-                <div class="space-y-10">
+                <!-- Right Column (4 cols): Personal Data, Methods, Languages, Professional Training & Leadership Summary -->
+                <div class="lg:col-span-4 space-y-8">
                     
-                    <!-- Research Methods -->
-                    <div data-aos="fade-up">
-                        <h2 class="text-xl font-bold text-white mb-4 border-b border-gray-700 pb-2"><i class="fas fa-microscope text-primary mr-2"></i> Methods & Languages</h2>
+                    <!-- Personal & Academic Metadata -->
+                    <div class="bg-card p-6 rounded-xl border border-gray-700" data-aos="fade-left">
+                        <h2 class="text-lg font-bold text-white mb-4 border-b border-gray-700 pb-2 flex items-center">
+                            <i class="fas fa-id-card text-primary mr-2"></i> Researcher Profile
+                        </h2>
                         <ul class="space-y-3 text-sm text-gray-300">
-                            <li class="flex items-start"><i class="fas fa-check-circle text-primary mt-1 mr-2"></i> <span>Systematic literature review & Thematic analysis</span></li>
-                            <li class="flex items-start"><i class="fas fa-check-circle text-primary mt-1 mr-2"></i> <span>Comparative narrative analysis & Screen comedy analysis</span></li>
-                            <li class="flex items-start"><i class="fas fa-language text-primary mt-1 mr-2"></i> <span><strong>Persian:</strong> Native</span></li>
-                            <li class="flex items-start"><i class="fas fa-language text-primary mt-1 mr-2"></i> <span><strong>English:</strong> Working Proficiency (Capable of reading research literature and delivering memorized recorded content)</span></li>
+                            <li class="flex justify-between"><span class="text-gray-400">Full Name:</span> <strong class="text-white">Ali Asghar Moazzeni (Moazeni)</strong></li>
+                            <li class="flex justify-between"><span class="text-gray-400">Date of Birth:</span> <span>August 1986</span></li>
+                            <li class="flex justify-between"><span class="text-gray-400">Affiliation:</span> <span>URD, Qom, Iran</span></li>
+                            <li class="flex justify-between"><span class="text-gray-400">Email:</span> <a href="mailto:a.moazzeni@urd.ac.ir" class="text-primary hover:underline">a.moazzeni@urd.ac.ir</a></li>
+                            <li class="flex justify-between"><span class="text-gray-400">Phone:</span> <a href="tel:+989192958992" class="text-primary hover:underline">+98 919 295 8992</a></li>
+                            <li class="flex justify-between"><span class="text-gray-400">ORCID:</span> <a href="https://orcid.org/0009-0007-1373-3245" target="_blank" class="text-primary font-mono text-xs hover:underline">0009-0007-1373-3245</a></li>
+                            <li class="flex justify-between"><span class="text-gray-400">AI Platform:</span> <a href="https://bornashid.ir" target="_blank" class="text-primary font-mono text-xs hover:underline">bornashid.ir</a></li>
                         </ul>
                     </div>
 
-                    <!-- Academic Teaching -->
-                    <div data-aos="fade-up">
-                        <h2 class="text-xl font-bold text-white mb-4 border-b border-gray-700 pb-2"><i class="fas fa-chalkboard-teacher text-primary mr-2"></i> Academic Teaching</h2>
-                        <div class="space-y-4">
-                            <div class="bg-card p-4 rounded-lg border border-gray-800">
-                                <h4 class="font-bold text-white text-sm">Tanzanandegi (Humor-Driving) Workshops</h4>
-                                <p class="text-xs text-gray-400 mt-1">Universities of Kerman, Gorgan, Zanjan, Shahrekord, and Qom (2022/23). Taught comprehensive comedy engineering frameworks.</p>
+                    <!-- Research Methods -->
+                    <div class="bg-card p-6 rounded-xl border border-gray-800" data-aos="fade-left">
+                        <h2 class="text-lg font-bold text-white mb-4 border-b border-gray-700 pb-2 flex items-center">
+                            <i class="fas fa-microscope text-primary mr-2"></i> Research Methodologies
+                        </h2>
+                        <ul class="space-y-3 text-sm text-gray-300">
+                            <li class="flex items-start"><i class="fas fa-check-circle text-primary mt-1 mr-2.5"></i> <span><strong>Systematic Literature Review</strong> &amp; Bibliometric Analysis</span></li>
+                            <li class="flex items-start"><i class="fas fa-check-circle text-primary mt-1 mr-2.5"></i> <span><strong>Thematic Analysis</strong> &amp; Theoretical Modeling</span></li>
+                            <li class="flex items-start"><i class="fas fa-check-circle text-primary mt-1 mr-2.5"></i> <span><strong>Comparative Narrative Analysis</strong> (Contour System &amp; Hero's Journey)</span></li>
+                            <li class="flex items-start"><i class="fas fa-check-circle text-primary mt-1 mr-2.5"></i> <span><strong>Close Structural &amp; Reverse-Engineering Analysis</strong> of Screen Comedy &amp; Performance</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- Languages -->
+                    <div class="bg-card p-6 rounded-xl border border-gray-800" data-aos="fade-left">
+                        <h2 class="text-lg font-bold text-white mb-4 border-b border-gray-700 pb-2 flex items-center">
+                            <i class="fas fa-language text-primary mr-2"></i> Languages
+                        </h2>
+                        <div class="space-y-4 text-sm">
+                            <div>
+                                <div class="flex justify-between text-white font-semibold mb-1">
+                                    <span>Persian (Farsi)</span>
+                                    <span class="text-xs font-mono text-primary">Native</span>
+                                </div>
+                                <p class="text-xs text-gray-400">Professional mastery in academic writing, dramatic screenwriting, and satirical literature.</p>
                             </div>
-                            <div class="bg-card p-4 rounded-lg border border-gray-800">
-                                <h4 class="font-bold text-white text-sm">Motion Graphics Instruction</h4>
-                                <p class="text-xs text-gray-400 mt-1">Qom Science and Technology Park (2017/18). Trained 50 participants remotely and developed "Fast Video Making" (Press-e Video Sazi) course.</p>
+                            <div class="pt-3 border-t border-gray-800">
+                                <div class="flex justify-between text-white font-semibold mb-1">
+                                    <span>English</span>
+                                    <span class="text-xs font-mono text-primary">Intermediate / Working Proficiency</span>
+                                </div>
+                                <p class="text-xs text-gray-400 leading-relaxed">
+                                    Reads and analyzes international academic research literature; comprehends everyday spoken English topics; has produced and presented English-language video episodes on YouTube discussing daily life and Shia communities in Iran.
+                                </p>
+                            </div>
+                            <div class="pt-3 border-t border-gray-800">
+                                <div class="flex justify-between text-white font-semibold mb-1">
+                                    <span>Arabic</span>
+                                    <span class="text-xs font-mono text-gray-400">Classical / Seminary Reading</span>
+                                </div>
+                                <p class="text-xs text-gray-400">Foundational reading proficiency in Islamic history and jurisprudence texts (via Qom Seminary &amp; Razavi University).</p>
                             </div>
                         </div>
                     </div>
 
-                    <!-- Additional Training -->
-                    <div data-aos="fade-up">
-                        <h2 class="text-xl font-bold text-white mb-4 border-b border-gray-700 pb-2"><i class="fas fa-certificate text-primary mr-2"></i> Additional Training</h2>
-                        <ul class="space-y-2 text-sm text-gray-300">
-                            <li class="border-b border-gray-800 pb-2">2-Year Screenwriting Programme (Islamic School of Art, 2014-2016)</li>
-                            <li class="border-b border-gray-800 pb-2">Studio Production & Cinematography (2023/24)</li>
-                            <li class="border-b border-gray-800 pb-2">3D Animation & Maya (Pouyanama Studio, Isfahan, 2013-2014)</li>
-                            <li class="pt-1">Robert McKee's Story Design & Contour System Analysis</li>
+                    <!-- Specialized Professional Training Courses Attended -->
+                    <div class="bg-card p-6 rounded-xl border border-gray-800" data-aos="fade-left">
+                        <h2 class="text-lg font-bold text-white mb-4 border-b border-gray-700 pb-2 flex items-center">
+                            <i class="fas fa-certificate text-primary mr-2"></i> Specialized Training Completed
+                        </h2>
+                        <ul class="space-y-3 text-xs text-gray-300 leading-relaxed">
+                            <li class="border-b border-gray-800 pb-2.5">
+                                <strong class="text-white block">Two-Year Screenwriting Programme (1393–1395 SH / 2014–2016)</strong>
+                                Islamic School of Art (Madrese-ye Eslami-ye Honar), Qom, Iran.
+                            </li>
+                            <li class="border-b border-gray-800 pb-2.5">
+                                <strong class="text-white block">Story Design &amp; Reverse-Engineering Studies (1394 SH / 2015)</strong>
+                                Intensive study of Robert McKee's story design principles, Contour idea-processing software, and library/reverse-engineering analysis of classic comedies.
+                            </li>
+                            <li class="border-b border-gray-800 pb-2.5">
+                                <strong class="text-white block">9-Month Specialized 3D Character Animation Course (1392 SH / 2013)</strong>
+                                Isfahan Pouyanama Studio (Studio Pouyanama-ye Isfahan), Isfahan, Iran.
+                            </li>
+                            <li class="border-b border-gray-800 pb-2.5">
+                                <strong class="text-white block">General 3D Animation in Maya (1393 SH / 2014)</strong>
+                                Pouyanama Studio, Isfahan, Iran (alongside self-directed 3ds Max training since 1392 SH).
+                            </li>
+                            <li class="border-b border-gray-800 pb-2.5">
+                                <strong class="text-white block">Cinematography &amp; Studio Management Training (1402 SH / 2023)</strong>
+                                Professional studio lighting, digital camera operation, sound engineering, and studio equipment.
+                            </li>
+                            <li>
+                                <strong class="text-white block">2D Animation, Motion Graphics &amp; Social Media Growth (1394–1397 SH)</strong>
+                                Specialized training in Anime Studio (1394), Illustrator &amp; After Effects (1396), and commercial/cultural Instagram management (1397).
+                            </li>
                         </ul>
+                    </div>
+
+                    <!-- Executive Media Leadership Summary (Links to Portfolio & Bornashid) -->
+                    <div class="bg-card p-6 rounded-xl border border-gray-800" data-aos="fade-left">
+                        <h2 class="text-lg font-bold text-white mb-4 border-b border-gray-700 pb-2 flex items-center">
+                            <i class="fas fa-briefcase text-primary mr-2"></i> Key Leadership Roles
+                        </h2>
+                        <ul class="space-y-3 text-xs text-gray-300">
+                            <li><strong class="text-white">Founder &amp; System Architect:</strong> Bornashid AI Platform (<code class="text-primary">bornashid.ir</code>), 1404 SH (2025–Present).</li>
+                            <li><strong class="text-white">Media Manager:</strong> <em>Moazeniom</em> &amp; <em>Tanzmedia</em> humor channels (~45,000 members on Eitaa), 1401–1403 SH (2022–2025).</li>
+                            <li><strong class="text-white">Head of "Ideh-Negar" Screenwriting Group:</strong> Internet Propagation Center, Qom Seminary, 1400 SH (2021/22).</li>
+                            <li><strong class="text-white">Founder &amp; Manager:</strong> <em>Mehrab Animation Art-House</em> (Mehrab Innovation Circle Co.), Qom Science &amp; Technology Park, 1398 SH (2019/20).</li>
+                        </ul>
+                        <div class="mt-4 pt-3 border-t border-gray-800 flex justify-between">
+                            <a href="portfolio.html" class="text-primary text-xs font-semibold hover:underline">View Creative Works &rarr;</a>
+                            <a href="bornashid.html" class="text-primary text-xs font-semibold hover:underline">View AI Platform &rarr;</a>
+                        </div>
                     </div>
 
                 </div>
@@ -183,10 +489,18 @@
 
     <!-- Footer -->
     <footer class="bg-darker py-8 border-t border-gray-800 text-center">
-        <p class="text-gray-500 font-mono text-sm">&copy; 2026 Ali Asghar Moazzeni. a.moazzeni@urd.ac.ir</p>
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <p class="text-gray-500 font-mono text-sm">&copy; 2026 Ali Asghar Moazzeni (Moazeni). a.moazzeni@urd.ac.ir</p>
+            <a href="Moazzeni-Academic-CV-EN.pdf" target="_blank" class="text-primary font-mono text-xs hover:underline"><i class="fas fa-file-pdf mr-1"></i> Download Full Academic CV (PDF)</a>
+        </div>
     </footer>
 
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script>AOS.init({ once: true, offset: 50 });</script>
+    <script>
+        AOS.init({ once: true, offset: 50 });
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+    </script>
 </body>
 </html>
