@@ -3,19 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ali Asghar Moazzeni | Media Management & AI Researcher</title>
+    <title>Ali Asghar Moazzeni (Moazeni) | Media Management Researcher, AI Architect & Comedy Theorist</title>
+    <meta name="description" content="Academic portfolio of Ali Asghar Moazzeni (Moazeni) — PhD Researcher in Media Management, Founder of Bornashid AI (RAG & LLM Systems), and Creator of the Tanzanandegi (Humor-Driving) Comedy Framework.">
     
     <!-- Google Fonts: Inter for text, Fira Code for tech accents -->
-    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     
-    <!-- Tailwind CSS (Modern Styling Framework) -->
+    <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
             theme: {
                 extend: {
                     fontFamily: { sans: ['Inter', 'sans-serif'], mono: ['Fira Code', 'monospace'] },
-                    colors: { primary: '#0ea5e9', dark: '#0f172a', darker: '#0b0f19', card: '#1e293b' }
+                    colors: { primary: '#0ea5e9', accent: '#6366f1', dark: '#0f172a', darker: '#0b0f19', card: '#1e293b' }
                 }
             }
         }
@@ -29,11 +30,12 @@
 
     <style>
         body { background-color: #0b0f19; color: #e2e8f0; }
-        .glass-nav { background: rgba(15, 23, 42, 0.7); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(255,255,255,0.05); }
-        .glow-image { box-shadow: 0 0 30px rgba(14, 165, 233, 0.3); border: 2px solid rgba(14, 165, 233, 0.5); }
+        .glass-nav { background: rgba(15, 23, 42, 0.85); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(255,255,255,0.06); }
+        .glow-image { box-shadow: 0 0 40px rgba(14, 165, 233, 0.25); border: 2px solid rgba(14, 165, 233, 0.45); }
         .text-gradient { background: linear-gradient(to right, #38bdf8, #818cf8); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
-        .card-hover { transition: all 0.3s ease; border: 1px solid rgba(255,255,255,0.05); }
-        .card-hover:hover { transform: translateY(-5px); border-color: rgba(14, 165, 233, 0.5); box-shadow: 0 10px 30px rgba(0,0,0,0.5); }
+        .card-hover { transition: all 0.3s ease; border: 1px solid rgba(255,255,255,0.06); }
+        .card-hover:hover { transform: translateY(-5px); border-color: rgba(14, 165, 233, 0.5); box-shadow: 0 12px 32px rgba(0,0,0,0.5); }
+        .bg-grid-pattern { background-image: radial-gradient(rgba(14, 165, 233, 0.12) 1px, transparent 1px); background-size: 28px 28px; }
     </style>
 </head>
 <body class="antialiased selection:bg-primary selection:text-white">
@@ -43,134 +45,311 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-20">
                 <div class="flex-shrink-0 font-mono font-bold text-xl text-white tracking-tighter">
-                    <span class="text-primary">&lt;</span>MOAZZENI<span class="text-primary">/&gt;</span>
+                    <a href="index.html"><span class="text-primary">&lt;</span>MOAZZENI<span class="text-primary">/&gt;</span></a>
                 </div>
+                
+                <!-- Desktop Nav -->
                 <div class="hidden md:block">
-                    <div class="ml-10 flex items-baseline space-x-8">
-                        <a href="index.html" class="text-primary px-3 py-2 rounded-md text-sm font-medium">Home</a>
-                        <a href="academic.html" class="text-gray-300 hover:text-white transition px-3 py-2 rounded-md text-sm font-medium">Academic Profile</a>
-                        <a href="portfolio.html" class="text-gray-300 hover:text-white transition px-3 py-2 rounded-md text-sm font-medium">Creative Works</a>
-                        <a href="bornashid.html" class="text-gray-300 hover:text-white transition px-3 py-2 rounded-md text-sm font-medium">AI & Bornashid</a>
-                        <!-- Language Toggle -->
-                        <div class="border-l border-gray-600 pl-4 flex items-center">
-                            <span class="text-white text-sm font-bold mr-2">EN</span>
-                            <a href="#" class="text-gray-500 hover:text-white text-sm transition" title="Persian version coming soon">FA</a>
+                    <div class="ml-10 flex items-center space-x-6">
+                        <a href="index.html" class="text-primary px-3 py-2 rounded-md text-sm font-semibold">Home</a>
+                        <a href="academic.html" class="text-gray-300 hover:text-white transition px-3 py-2 rounded-md text-sm font-medium">Academic CV</a>
+                        <a href="portfolio.html" class="text-gray-300 hover:text-white transition px-3 py-2 rounded-md text-sm font-medium">Creative &amp; Tanzanandegi</a>
+                        <a href="bornashid.html" class="text-gray-300 hover:text-white transition px-3 py-2 rounded-md text-sm font-medium">AI &amp; Bornashid</a>
+                        <a href="Moazzeni-Academic-CV-EN.pdf" target="_blank" class="bg-primary/15 hover:bg-primary/30 text-primary border border-primary/40 px-4 py-2 rounded-lg text-xs font-mono font-semibold transition flex items-center">
+                            <i class="fas fa-file-pdf mr-2"></i> CV (PDF)
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-gray-300 hover:text-white focus:outline-none p-2">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Drawer -->
+        <div id="mobile-menu" class="hidden md:hidden bg-dark border-b border-gray-800 px-4 pt-2 pb-6 space-y-2">
+            <a href="index.html" class="block text-primary px-3 py-2 rounded-md text-base font-semibold">Home</a>
+            <a href="academic.html" class="block text-gray-300 hover:text-white px-3 py-2 rounded-md text-base font-medium">Academic CV</a>
+            <a href="portfolio.html" class="block text-gray-300 hover:text-white px-3 py-2 rounded-md text-base font-medium">Creative &amp; Tanzanandegi</a>
+            <a href="bornashid.html" class="block text-gray-300 hover:text-white px-3 py-2 rounded-md text-base font-medium">AI &amp; Bornashid</a>
+            <a href="Moazzeni-Academic-CV-EN.pdf" target="_blank" class="inline-flex items-center mt-2 bg-primary text-white px-4 py-2 rounded-lg text-sm font-medium">
+                <i class="fas fa-file-pdf mr-2"></i> Download Academic CV (PDF)
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-16 lg:pt-44 lg:pb-24 overflow-hidden bg-grid-pattern">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Text Content -->
+                <div class="lg:col-span-7" data-aos="fade-right" data-aos-duration="1000">
+                    <div class="inline-flex flex-wrap items-center gap-2 px-3 py-1.5 rounded-full bg-blue-900/30 border border-blue-800/50 text-blue-400 text-xs font-mono mb-6">
+                        <span class="w-2 h-2 rounded-full bg-blue-400 animate-pulse"></span>
+                        <span>PhD Researcher in Media Management &bull; Exempt from Comprehensive Exam &bull; AI Systems Architect</span>
+                    </div>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight mb-3">
+                        Ali Asghar <span class="text-gradient">Moazzeni</span>
+                    </h1>
+                    <p class="text-xs font-mono text-gray-500 mb-5">Also published / indexed as: Ali Asghar Moazeni &bull; University of Religions and Denominations (URD), Qom, Iran</p>
+                    
+                    <p class="text-lg sm:text-xl text-gray-300 mb-6 font-light leading-relaxed">
+                        Bridging <strong class="text-white font-semibold">Television Comedy Management</strong>, systematic <strong class="text-white font-semibold">Humor Engineering (Tanzanandegi)</strong>, and enterprise <strong class="text-white font-semibold">RAG &amp; Generative AI Architectures (Bornashid)</strong>.
+                    </p>
+
+                    <div class="bg-card/80 border border-gray-800 rounded-xl p-4 mb-8 text-sm text-gray-300 space-y-1.5">
+                        <div class="flex items-start gap-2">
+                            <i class="fas fa-university text-primary mt-1"></i>
+                            <span><strong class="text-white">Doctoral Dissertation:</strong> <em>"A Comedy Management Model for IRIB Comedy Series: From the Current State to the Desired State"</em> (Supervisor: Prof. Hassan Bashir).</span>
+                        </div>
+                        <div class="flex items-start gap-2">
+                            <i class="fas fa-award text-primary mt-1"></i>
+                            <span><strong class="text-white">Academic Standing:</strong> GPA 18.00/20.00 &mdash; Granted official exemption from the PhD comprehensive exam via Grade-B peer-reviewed journal publication.</span>
+                        </div>
+                    </div>
+                    
+                    <div class="flex flex-wrap gap-3 mb-8">
+                        <a href="academic.html" class="bg-primary hover:bg-blue-600 text-white px-6 py-3 rounded-lg font-medium transition duration-300 shadow-lg shadow-blue-500/25 flex items-center">
+                            <i class="fas fa-graduation-cap mr-2"></i> Academic Profile
+                        </a>
+                        <a href="Moazzeni-Academic-CV-EN.pdf" target="_blank" class="bg-card hover:bg-gray-800 border border-primary/50 text-primary hover:text-white px-6 py-3 rounded-lg font-medium transition duration-300 flex items-center">
+                            <i class="fas fa-file-download mr-2"></i> Download CV (PDF)
+                        </a>
+                        <a href="bornashid.html" class="bg-card hover:bg-gray-800 border border-gray-700 text-gray-200 px-5 py-3 rounded-lg font-medium transition duration-300 flex items-center">
+                            <i class="fas fa-microchip mr-2 text-primary"></i> Bornashid AI
+                        </a>
+                        <a href="portfolio.html" class="bg-card hover:bg-gray-800 border border-gray-700 text-gray-200 px-5 py-3 rounded-lg font-medium transition duration-300 flex items-center">
+                            <i class="fas fa-film mr-2 text-primary"></i> Tanzanandegi &amp; Media
+                        </a>
+                    </div>
+
+                    <!-- Contact & Academic Identifiers -->
+                    <div class="flex flex-wrap items-center gap-6 pt-4 border-t border-gray-800/80 text-sm text-gray-400">
+                        <a href="mailto:a.moazzeni@urd.ac.ir" class="hover:text-primary transition flex items-center gap-2">
+                            <i class="fas fa-envelope text-primary"></i> a.moazzeni@urd.ac.ir
+                        </a>
+                        <a href="tel:+989192958992" class="hover:text-primary transition flex items-center gap-2">
+                            <i class="fas fa-phone text-primary"></i> +98 919 295 8992
+                        </a>
+                        <div class="flex items-center space-x-5 text-xl">
+                            <a href="https://orcid.org/0009-0007-1373-3245" target="_blank" title="ORCID: 0009-0007-1373-3245" class="hover:text-primary transition"><i class="fab fa-orcid"></i></a>
+                            <a href="https://scholar.google.com/citations?user=LuXP1mkAAAAJ&hl=en" target="_blank" title="Google Scholar" class="hover:text-primary transition"><i class="fas fa-graduation-cap"></i></a>
+                            <a href="https://www.linkedin.com/in/ali-asghar-moazzeni" target="_blank" title="LinkedIn" class="hover:text-primary transition"><i class="fab fa-linkedin"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Profile Image & Quick Identity Card -->
+                <div class="lg:col-span-5 relative" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+                    <div class="absolute inset-0 bg-primary/20 rounded-full blur-3xl filter transform scale-105"></div>
+                    <div class="relative z-10 mx-auto max-w-sm">
+                        <img src="assets/images/profile/AA-Moazzeni-01.jpg" alt="Ali Asghar Moazzeni (512x768)" class="w-full h-auto rounded-2xl glow-image object-cover">
+                        <div class="mt-4 bg-card/90 backdrop-blur border border-gray-700/80 rounded-xl p-4 shadow-xl">
+                            <div class="flex items-center justify-between text-xs font-mono text-gray-400 mb-1">
+                                <span>ORCID iD</span>
+                                <a href="https://orcid.org/0009-0007-1373-3245" target="_blank" class="text-primary hover:underline">0009-0007-1373-3245</a>
+                            </div>
+                            <div class="flex items-center justify-between text-xs font-mono text-gray-400">
+                                <span>Latest DOI</span>
+                                <a href="https://doi.org/10.22083/scsj.2026.561053.1340" target="_blank" class="text-primary hover:underline">10.22083/scsj.2026.561053.1340</a>
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
-    </nav>
+    </section>
 
-    <!-- Hero Section -->
-    <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-                
-                <!-- Text Content -->
-                <div data-aos="fade-right" data-aos-duration="1000">
-                    <div class="inline-flex items-center px-3 py-1 rounded-full bg-blue-900/30 border border-blue-800/50 text-blue-400 text-xs font-mono mb-6">
-                        <span class="w-2 h-2 rounded-full bg-blue-400 mr-2 animate-pulse"></span>
-                        PhD Candidate & AI Integrator
-                    </div>
-                    <h1 class="text-5xl lg:text-6xl font-extrabold text-white tracking-tight mb-4">
-                        Ali Asghar <br> <span class="text-gradient">Moazzeni</span>
-                    </h1>
-                    <p class="text-xl text-gray-400 mb-8 font-light leading-relaxed">
-                        Bridging the gap between <strong class="text-gray-200">Media Management</strong>, the science of <strong class="text-gray-200">Humor</strong>, and applied <strong class="text-gray-200">Artificial Intelligence</strong>.
-                    </p>
-                    
-                    <div class="flex flex-wrap gap-4 mb-10">
-                        <a href="academic.html" class="bg-primary hover:bg-blue-600 text-white px-8 py-3 rounded-lg font-medium transition duration-300 shadow-lg shadow-blue-500/30">
-                            Explore Academic Profile
-                        </a>
-                        <a href="bornashid.html" class="bg-card hover:bg-gray-800 border border-gray-700 text-white px-8 py-3 rounded-lg font-medium transition duration-300">
-                            View AI Architecture
-                        </a>
-                    </div>
-
-                    <!-- Social Links -->
-                    <div class="flex items-center space-x-6 text-2xl text-gray-400">
-                        <a href="https://orcid.org/0009-0007-1373-3245" target="_blank" class="hover:text-primary transition"><i class="fab fa-orcid"></i></a>
-                        <a href="https://scholar.google.com/citations?user=LuXP1mkAAAAJ&hl=en" target="_blank" class="hover:text-primary transition"><i class="fas fa-graduation-cap"></i></a>
-                        <a href="https://www.linkedin.com/in/ali-asghar-moazzeni" target="_blank" class="hover:text-primary transition"><i class="fab fa-linkedin"></i></a>
-                    </div>
+    <!-- Quantitative Academic & Professional Impact Bar -->
+    <section class="py-10 bg-dark border-y border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6 text-center">
+                <div class="p-4 rounded-xl bg-card/50 border border-gray-800" data-aos="fade-up">
+                    <div class="text-3xl font-extrabold text-primary font-mono">18.00<span class="text-lg text-gray-400">/20</span></div>
+                    <div class="text-xs text-gray-300 mt-1 font-medium">PhD GPA &amp; Exam Exemption</div>
                 </div>
-
-                <!-- Profile Image -->
-                <div class="relative lg:ml-auto" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
-                    <!-- Background aesthetic blob -->
-                    <div class="absolute inset-0 bg-primary/20 rounded-full blur-3xl filter transform scale-110"></div>
-                    <img src="assets/images/profile/AA-Moazzeni-01.jpg" alt="Ali Asghar Moazzeni" class="relative z-10 w-80 h-auto rounded-2xl glow-image object-cover mx-auto lg:mx-0">
+                <div class="p-4 rounded-xl bg-card/50 border border-gray-800" data-aos="fade-up" data-aos-delay="50">
+                    <div class="text-3xl font-extrabold text-primary font-mono">87</div>
+                    <div class="text-xs text-gray-300 mt-1 font-medium">Humor Studies Analyzed (Systematic Review)</div>
+                </div>
+                <div class="p-4 rounded-xl bg-card/50 border border-gray-800" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-3xl font-extrabold text-primary font-mono">6&times;6</div>
+                    <div class="text-xs text-gray-300 mt-1 font-medium">Tanzanandegi Comedy Matrix (91 Lessons)</div>
+                </div>
+                <div class="p-4 rounded-xl bg-card/50 border border-gray-800" data-aos="fade-up" data-aos-delay="150">
+                    <div class="text-3xl font-extrabold text-primary font-mono">120+</div>
+                    <div class="text-xs text-gray-300 mt-1 font-medium">Comedy &amp; Animation Episodes Produced</div>
+                </div>
+                <div class="p-4 rounded-xl bg-card/50 border border-gray-800" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-3xl font-extrabold text-primary font-mono">45K+</div>
+                    <div class="text-xs text-gray-300 mt-1 font-medium">Audience Managed (Moazeniom &amp; Tanzmedia)</div>
+                </div>
+                <div class="p-4 rounded-xl bg-card/50 border border-gray-800" data-aos="fade-up" data-aos-delay="250">
+                    <div class="text-3xl font-extrabold text-primary font-mono">RAG+LLM</div>
+                    <div class="text-xs text-gray-300 mt-1 font-medium">Bornashid Cloud AI Platform (Dify + n8n)</div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Expertise Section -->
-    <section class="py-20 bg-darker border-t border-gray-800">
+    <!-- Core Interdisciplinary Pillars -->
+    <section class="py-20 bg-darker">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16" data-aos="fade-up">
-                <h2 class="text-3xl font-bold text-white mb-4">Core Competencies</h2>
-                <div class="w-20 h-1 bg-primary mx-auto rounded-full"></div>
+                <span class="text-xs font-mono uppercase tracking-widest text-primary">Interdisciplinary Research &amp; Practice</span>
+                <h2 class="text-3xl lg:text-4xl font-bold text-white mt-2 mb-4">Three Pillars of Expertise</h2>
+                <p class="text-gray-400 max-w-3xl mx-auto text-sm sm:text-base">
+                    Combining classical humanities and seminary foundations with dramatic literature, empirical comedy engineering, and modern enterprise artificial intelligence.
+                </p>
+                <div class="w-20 h-1 bg-primary mx-auto rounded-full mt-4"></div>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
                 <!-- Card 1: Academic -->
-                <div class="card-hover bg-card p-8 rounded-2xl" data-aos="fade-up" data-aos-delay="100">
-                    <div class="w-14 h-14 bg-blue-900/50 rounded-lg flex items-center justify-center text-primary text-2xl mb-6">
-                        <i class="fas fa-book-open"></i>
+                <div class="card-hover bg-card p-8 rounded-2xl flex flex-col justify-between" data-aos="fade-up" data-aos-delay="100">
+                    <div>
+                        <div class="w-14 h-14 bg-blue-900/50 rounded-xl flex items-center justify-center text-primary text-2xl mb-6 border border-primary/30">
+                            <i class="fas fa-book-open"></i>
+                        </div>
+                        <span class="text-xs font-mono text-primary">01 / MEDIA MANAGEMENT &amp; THEORY</span>
+                        <h3 class="text-xl font-bold text-white mt-1 mb-3">Academic Research &amp; Narratology</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-4">
+                            Doctoral research modeling comedy management for IRIB television series under Prof. Hassan Bashir. First and corresponding author of a systematic review of 87 Iranian humor studies (2026). Award-winning MA thesis comparing narrative structure in <em>Contour</em> software and the <em>Hero's Journey</em> at IRIB University.
+                        </p>
                     </div>
-                    <h3 class="text-xl font-bold text-white mb-3">Media Management</h3>
-                    <p class="text-gray-400 text-sm leading-relaxed mb-4">
-                        Doctoral research focused on comedy management models at IRIB. Published systematic reviews and methodology-driven analyses on Iranian humor.
-                    </p>
-                    <a href="academic.html" class="text-primary text-sm font-medium hover:underline flex items-center">Learn more <i class="fas fa-arrow-right ml-2 text-xs"></i></a>
+                    <a href="academic.html" class="text-primary text-sm font-semibold hover:underline flex items-center pt-4 border-t border-gray-800">
+                        Explore Full Academic CV <i class="fas fa-arrow-right ml-2 text-xs"></i>
+                    </a>
                 </div>
 
                 <!-- Card 2: AI -->
-                <div class="card-hover bg-card p-8 rounded-2xl" data-aos="fade-up" data-aos-delay="200">
-                    <div class="w-14 h-14 bg-blue-900/50 rounded-lg flex items-center justify-center text-primary text-2xl mb-6">
-                        <i class="fas fa-network-wired"></i>
+                <div class="card-hover bg-card p-8 rounded-2xl flex flex-col justify-between" data-aos="fade-up" data-aos-delay="200">
+                    <div>
+                        <div class="w-14 h-14 bg-blue-900/50 rounded-xl flex items-center justify-center text-primary text-2xl mb-6 border border-primary/30">
+                            <i class="fas fa-network-wired"></i>
+                        </div>
+                        <span class="text-xs font-mono text-primary">02 / APPLIED AI &amp; AUTOMATION</span>
+                        <h3 class="text-xl font-bold text-white mt-1 mb-3">Bornashid AI &amp; RAG Systems</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-4">
+                            Founder and system architect of <strong>Bornashid</strong> (<code class="text-xs text-blue-300">bornashid.ir</code>). Designing private organizational LLM &amp; RAG answering ecosystems powered by cloud-hosted <strong>Dify</strong> and <strong>n8n</strong> workflows, integrated via a custom dual-dashboard WordPress plugin, plus generative video AI and specialized vertical AI advisors.
+                        </p>
                     </div>
-                    <h3 class="text-xl font-bold text-white mb-3">Applied AI & RAG</h3>
-                    <p class="text-gray-400 text-sm leading-relaxed mb-4">
-                        Founder of Bornashid platform. Architecting enterprise AI assistants using LLMs, Dify, n8n, and custom API integrations for organizational workflows.
-                    </p>
-                    <a href="bornashid.html" class="text-primary text-sm font-medium hover:underline flex items-center">Learn more <i class="fas fa-arrow-right ml-2 text-xs"></i></a>
+                    <a href="bornashid.html" class="text-primary text-sm font-semibold hover:underline flex items-center pt-4 border-t border-gray-800">
+                        Explore AI Architecture <i class="fas fa-arrow-right ml-2 text-xs"></i>
+                    </a>
                 </div>
 
                 <!-- Card 3: Creative -->
-                <div class="card-hover bg-card p-8 rounded-2xl" data-aos="fade-up" data-aos-delay="300">
-                    <div class="w-14 h-14 bg-blue-900/50 rounded-lg flex items-center justify-center text-primary text-2xl mb-6">
-                        <i class="fas fa-film"></i>
+                <div class="card-hover bg-card p-8 rounded-2xl flex flex-col justify-between" data-aos="fade-up" data-aos-delay="300">
+                    <div>
+                        <div class="w-14 h-14 bg-blue-900/50 rounded-xl flex items-center justify-center text-primary text-2xl mb-6 border border-primary/30">
+                            <i class="fas fa-theater-masks"></i>
+                        </div>
+                        <span class="text-xs font-mono text-primary">03 / EMPIRICAL COMEDY &amp; ANIMATION</span>
+                        <h3 class="text-xl font-bold text-white mt-1 mb-3">Tanzanandegi &amp; Media Production</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-4">
+                            Reverse-engineered Iranian and American comedies into the <strong>Tanzanandegi (Humor-Driving)</strong> 6&times;6 framework (91 video lessons; taught at 5 universities). Founder of <em>Mehrab Animation Art-House</em>, lead of <em>Ideh-Negar</em> Screenwriting Group, and creator of <em>Khas-Tani</em>, <em>Sam Dar-sad</em> (100+ episodes), <em>Roohat Shad</em>, <em>Fa-leza</em>, and <em>Alimo</em>.
+                        </p>
                     </div>
-                    <h3 class="text-xl font-bold text-white mb-3">Comedy Engineering</h3>
-                    <p class="text-gray-400 text-sm leading-relaxed mb-4">
-                        Developed the "Tanzanandegi" framework (6 layers, 6 patterns). Over a decade of experience in screenwriting, animation (2D/3D), and creative direction.
+                    <a href="portfolio.html" class="text-primary text-sm font-semibold hover:underline flex items-center pt-4 border-t border-gray-800">
+                        Watch Videos &amp; Portfolio <i class="fas fa-arrow-right ml-2 text-xs"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Research & Academic Highlights Snapshot -->
+    <section class="py-16 bg-dark border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div class="lg:col-span-8 bg-card p-8 rounded-2xl border border-gray-700" data-aos="fade-right">
+                    <div class="inline-block px-3 py-1 bg-primary/10 text-primary border border-primary/30 rounded-full text-xs font-mono mb-4">
+                        FEATURED PEER-REVIEWED PUBLICATION (GRADE-B JOURNAL)
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-2">
+                        A Systematic Review of Humor Research in Iran
+                    </h3>
+                    <p class="text-sm text-gray-400 mb-4 font-mono">
+                        Moazzeni, A. A., &amp; Bashir, H. (2026). <em>Strategic Cultural Studies Journal (Motale’at-e Rahbordi-ye Farhang)</em>, Vol. 6, Issue 3 (Serial No. 23), Autumn 1405 SH, pp. 303–331. [In Persian]
                     </p>
-                    <a href="portfolio.html" class="text-primary text-sm font-medium hover:underline flex items-center">Learn more <i class="fas fa-arrow-right ml-2 text-xs"></i></a>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-6">
+                        As first and corresponding author, conducted a comprehensive bibliometric and thematic analysis of 87 scholarly articles on Iranian humor. The study identified <strong>incongruity theory</strong> as the predominant theoretical lens while revealing significant methodological gaps in quantitative and mixed-methods comedy research—forming the analytical foundation for my doctoral dissertation on IRIB comedy management.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="https://doi.org/10.22083/scsj.2026.561053.1340" target="_blank" class="inline-flex items-center px-4 py-2 bg-primary hover:bg-blue-600 text-white rounded-lg text-sm font-medium transition">
+                            <i class="fas fa-external-link-alt mr-2"></i> DOI: 10.22083/scsj.2026.561053.1340
+                        </a>
+                        <a href="https://scholar.google.com/citations?user=LuXP1mkAAAAJ&hl=en" target="_blank" class="inline-flex items-center px-4 py-2 bg-darker hover:bg-gray-800 text-gray-300 border border-gray-700 rounded-lg text-sm font-medium transition">
+                            <i class="fas fa-graduation-cap mr-2 text-primary"></i> Google Scholar Profile
+                        </a>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-4 bg-gradient-to-br from-card to-darker p-8 rounded-2xl border border-gray-800" data-aos="fade-left">
+                    <h4 class="text-lg font-bold text-white mb-4 flex items-center">
+                        <i class="fas fa-globe-americas text-primary mr-2"></i> Academic Collaboration
+                    </h4>
+                    <p class="text-sm text-gray-400 leading-relaxed mb-6">
+                        Open to international visiting scholar positions, doctoral research collaborations, and interdisciplinary projects in <strong>Media Management</strong>, <strong>Humor &amp; Narrative Studies</strong>, and <strong>Applied RAG / Generative AI in Media</strong>.
+                    </p>
+                    <div class="space-y-3 text-xs font-mono text-gray-300">
+                        <div class="flex justify-between border-b border-gray-800 pb-2">
+                            <span class="text-gray-500">Born:</span>
+                            <span>August 1986</span>
+                        </div>
+                        <div class="flex justify-between border-b border-gray-800 pb-2">
+                            <span class="text-gray-500">Location:</span>
+                            <span>Qom, Iran</span>
+                        </div>
+                        <div class="flex justify-between border-b border-gray-800 pb-2">
+                            <span class="text-gray-500">Expected PhD Defense:</span>
+                            <span>2027–2028 (12–18 Mos.)</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-500">Languages:</span>
+                            <span>Persian (Native), English (Working)</span>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Footer -->
-    <footer class="bg-dark py-10 border-t border-gray-800">
-        <div class="max-w-7xl mx-auto px-4 text-center">
-            <p class="text-gray-500 font-mono text-sm">
-                &copy; 2026 Ali Asghar Moazzeni. Designed for Global Academic Collaboration.
-            </p>
-            <p class="text-gray-600 text-xs mt-2">a.moazzeni@urd.ac.ir | +98 919 295 8992</p>
+    <footer class="bg-darker py-10 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-4">
+            <div>
+                <p class="text-gray-400 font-mono text-sm">
+                    &copy; 2026 Ali Asghar Moazzeni (Moazeni). Designed for International Academic &amp; Research Collaboration.
+                </p>
+                <p class="text-gray-500 text-xs mt-1">
+                    a.moazzeni@urd.ac.ir &bull; +98 919 295 8992 &bull; <a href="https://aamoazzeni.github.io" class="text-primary hover:underline">aamoazzeni.github.io</a>
+                </p>
+            </div>
+            <div class="flex items-center space-x-4 text-sm font-mono">
+                <a href="Moazzeni-Academic-CV-EN.pdf" target="_blank" class="text-primary hover:underline"><i class="fas fa-file-pdf mr-1"></i> Academic CV (PDF)</a>
+                <span class="text-gray-700">|</span>
+                <a href="https://orcid.org/0009-0007-1373-3245" target="_blank" class="text-gray-400 hover:text-white">ORCID</a>
+                <span class="text-gray-700">|</span>
+                <a href="https://scholar.google.com/citations?user=LuXP1mkAAAAJ&hl=en" target="_blank" class="text-gray-400 hover:text-white">Scholar</a>
+                <span class="text-gray-700">|</span>
+                <a href="https://www.linkedin.com/in/ali-asghar-moazzeni" target="_blank" class="text-gray-400 hover:text-white">LinkedIn</a>
+            </div>
         </div>
     </footer>
 
-    <!-- AOS Animation Script Setup -->
+    <!-- Scripts -->
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script>
-        AOS.init({
-            once: true,
-            offset: 50,
+        AOS.init({ once: true, offset: 50 });
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
         });
     </script>
 </body>
