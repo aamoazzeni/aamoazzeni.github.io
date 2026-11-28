@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Applied AI & Bornashid | Ali Asghar Moazzeni</title>
+    
+    <!-- Google Fonts: Inter for text, Fira Code for tech accents -->
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Inter', 'sans-serif'], mono: ['Fira Code', 'monospace'] },
+                    colors: { primary: '#0ea5e9', dark: '#0f172a', darker: '#0b0f19', card: '#1e293b' }
+                }
+            }
+        }
+    </script>
+
+    <!-- AOS Animation Library CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        body { background-color: #0b0f19; color: #e2e8f0; }
+        .glass-nav { background: rgba(15, 23, 42, 0.8); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(255,255,255,0.05); }
+        .text-gradient { background: linear-gradient(to right, #38bdf8, #818cf8); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .card-hover { transition: all 0.3s ease; border: 1px solid rgba(255,255,255,0.05); }
+        .card-hover:hover { transform: translateY(-5px); border-color: rgba(14, 165, 233, 0.5); box-shadow: 0 10px 30px rgba(0,0,0,0.5); }
+        .arch-node { background: linear-gradient(145deg, #1e293b, #0f172a); border: 1px solid rgba(56, 189, 248, 0.25); }
+    </style>
+</head>
+<body class="antialiased selection:bg-primary selection:text-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-nav">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0 font-mono font-bold text-xl text-white">
+                    <a href="index.html"><span class="text-primary">&lt;</span>MOAZZENI<span class="text-primary">/&gt;</span></a>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html" class="text-gray-300 hover:text-white transition px-3 py-2 rounded-md text-sm font-medium">Home</a>
+                        <a href="academic.html" class="text-gray-300 hover:text-white transition px-3 py-2 rounded-md text-sm font-medium">Academic Profile</a>
+                        <a href="portfolio.html" class="text-gray-300 hover:text-white transition px-3 py-2 rounded-md text-sm font-medium">Creative Works</a>
+                        <a href="bornashid.html" class="text-primary px-3 py-2 rounded-md text-sm font-medium">AI & Bornashid</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <section class="pt-32 pb-14 bg-darker border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center" data-aos="fade-up">
+            <div class="inline-flex items-center px-3 py-1 rounded-full bg-blue-900/30 border border-blue-800/50 text-blue-400 text-xs font-mono mb-4">
+                <i class="fas fa-microchip mr-2"></i> Applied AI & Enterprise RAG Ecosystem (2025–Present / 1404 SH)
+            </div>
+            <h1 class="text-4xl lg:text-5xl font-extrabold text-white mb-6">
+                AI Architecture & <span class="text-gradient">Bornashid</span>
+            </h1>
+            <p class="text-lg text-gray-400 max-w-3xl mx-auto leading-relaxed mb-8">
+                Building private and enterprise AI answering ecosystems powered by <strong>Large Language Models (LLMs)</strong>, <strong>Retrieval-Augmented Generation (RAG)</strong>, and automated cloud workflows.
+                <em>Bornashid</em> (<span class="font-mono text-gray-300">برناشید</span> — meaning <em>"Be Youthful / Rejuvenate"</em>) is a commercial SaaS platform bridging cloud-based AI orchestration with seamless client and administrative control.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="https://bornashid.ir" target="_blank" class="inline-flex items-center px-6 py-3 bg-primary hover:bg-blue-600 text-white rounded-lg font-medium transition duration-300 shadow-lg shadow-blue-500/30">
+                    <i class="fas fa-globe mr-2"></i> Visit Bornashid.ir
+                </a>
+                <a href="Moazzeni-Academic-CV-EN.pdf" download class="inline-flex items-center px-6 py-3 bg-card hover:bg-gray-800 border border-gray-700 text-white rounded-lg font-medium transition duration-300">
+                    <i class="fas fa-file-pdf text-primary mr-2"></i> Download Academic CV (PDF)
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- System Architecture Section -->
+    <section class="py-16 bg-dark border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-12 text-center" data-aos="fade-up">
+                <h2 class="text-3xl font-bold text-white mb-3"><i class="fas fa-sitemap text-primary mr-2"></i> Bornashid Technical Architecture</h2>
+                <p class="text-gray-400 max-w-3xl mx-auto text-sm">
+                    A hybrid cloud-and-web infrastructure connecting self-hosted AI engines with a custom-engineered WordPress management plugin.
+                </p>
+            </div>
+
+            <!-- 3-Tier Architecture Diagram -->
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+                
+                <!-- Tier 1: Cloud AI Engine -->
+                <div class="arch-node p-6 rounded-2xl flex flex-col justify-between" data-aos="fade-up" data-aos-delay="100">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-xs font-mono uppercase tracking-wider px-2.5 py-1 rounded bg-blue-900/40 text-primary border border-blue-800/50">Layer 01 · Cloud Server</span>
+                            <i class="fas fa-cloud text-2xl text-primary"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3">AI & Automation Core (Dify + n8n)</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-4">
+                            Hosted on a dedicated cloud server, <strong>Dify</strong> manages LLM pipelines and private <strong>RAG</strong> knowledge bases, while <strong>n8n</strong> orchestrates multi-step webhooks, external API calls, and automated provisioning workflows.
+                        </p>
+                    </div>
+                    <ul class="space-y-2 text-xs text-gray-300 font-mono border-t border-gray-800 pt-4">
+                        <li><i class="fas fa-check text-primary mr-2"></i>Custom RAG Knowledge Ingestion</li>
+                        <li><i class="fas fa-check text-primary mr-2"></i>Multi-Model LLM Orchestration</li>
+                        <li><i class="fas fa-check text-primary mr-2"></i>n8n Event & Webhook Automation</li>
+                    </ul>
+                </div>
+
+                <!-- Tier 2: Custom WordPress Bridge Plugin -->
+                <div class="arch-node p-6 rounded-2xl flex flex-col justify-between border-primary/50 relative" data-aos="fade-up" data-aos-delay="200">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-xs font-mono uppercase tracking-wider px-2.5 py-1 rounded bg-indigo-900/40 text-indigo-300 border border-indigo-700/50">Layer 02 · Custom Plugin Core</span>
+                            <i class="fas fa-plug text-2xl text-indigo-400"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3">Bornashid Dual-Dashboard Plugin</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-4">
+                            Residing on the WordPress host (<span class="font-mono text-gray-300">bornashid.ir</span>), this custom plugin acts as the central nervous system connecting the administrator, end-customers, payment gateways, and the cloud AI server.
+                        </p>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 border-t border-gray-800 pt-4 text-xs">
+                        <div class="bg-darker/80 p-3 rounded-lg border border-gray-800">
+                            <strong class="text-primary block mb-1"><i class="fas fa-user-cog mr-1"></i> Client Dashboard</strong>
+                            <span class="text-gray-400">Bot configuration, live token consumption tracking, package tiers, billing, and support tickets.</span>
+                        </div>
+                        <div class="bg-darker/80 p-3 rounded-lg border border-gray-800">
+                            <strong class="text-indigo-400 block mb-1"><i class="fas fa-shield-alt mr-1"></i> Admin Dashboard</strong>
+                            <span class="text-gray-400">User & tenant lifecycle, automated provisioning, payment auditing, and internal Bornashid bots.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tier 3: Omnichannel Deployment -->
+                <div class="arch-node p-6 rounded-2xl flex flex-col justify-between" data-aos="fade-up" data-aos-delay="300">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-xs font-mono uppercase tracking-wider px-2.5 py-1 rounded bg-blue-900/40 text-primary border border-blue-800/50">Layer 03 · Endpoints</span>
+                            <i class="fas fa-comments text-2xl text-primary"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3">Multi-Channel & Internal Bots</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-4">
+                            Seamlessly bridges customer bots to their websites and messaging platforms, alongside a dedicated management module for internal AI agents (such as Bornashid's own sales and onboarding assistant).
+                        </p>
+                    </div>
+                    <ul class="space-y-2 text-xs text-gray-300 font-mono border-t border-gray-800 pt-4">
+                        <li><i class="fas fa-check text-primary mr-2"></i>Client Websites & Web Widgets</li>
+                        <li><i class="fas fa-check text-primary mr-2"></i>Social & Messaging App Accounts</li>
+                        <li><i class="fas fa-check text-primary mr-2"></i>Iranian Banking Gateway Integration</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Lines & Vertical Specialized AI Services -->
+    <section class="py-16 bg-darker border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-12" data-aos="fade-up">
+                <h2 class="text-3xl font-bold text-white mb-3"><i class="fas fa-cubes text-primary mr-2"></i> Product Ecosystem & Vertical AI Solutions</h2>
+                <p class="text-gray-400 text-sm max-w-3xl">
+                    Bornashid operates on a two-tier foundational model—Core Assistant Packages and Functional Add-ons—which power domain-specific vertical AI solutions tailored to market needs.
+                </p>
+            </div>
+
+            <!-- Foundation Products: Packages & Add-ons -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-14">
+                <div class="bg-card p-6 rounded-xl border border-gray-800 card-hover" data-aos="fade-up">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-lg bg-blue-900/40 text-primary flex items-center justify-center text-xl mr-4">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <div>
+                            <span class="text-xs font-mono text-primary uppercase">Category 01 · Base Packages</span>
+                            <h3 class="text-xl font-bold text-white">AI Answering Assistants (Packages / Bots)</h3>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Custom-designed and deployed inside Dify on our cloud infrastructure. Each package provides an organization with a dedicated, private RAG-powered AI assistant trained on their proprietary documents, FAQs, and operational guidelines, complete with token metering and lifecycle management.
+                    </p>
+                </div>
+
+                <div class="bg-card p-6 rounded-xl border border-gray-800 card-hover" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-lg bg-indigo-900/40 text-indigo-400 flex items-center justify-center text-xl mr-4">
+                            <i class="fas fa-puzzle-piece"></i>
+                        </div>
+                        <div>
+                            <span class="text-xs font-mono text-indigo-400 uppercase">Category 02 · Functional Extensions</span>
+                            <h3 class="text-xl font-bold text-white">Assistant Add-ons (Plugins & Enhancements)</h3>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Modular capabilities that extend base bots. A flagship example is the <strong>International Multilingual Responder Add-on</strong>, which equips a client's assistant to dynamically understand and respond to global audiences across multiple languages while grounding answers in the same source knowledge base.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Specialized Vertical Solutions -->
+            <h3 class="text-2xl font-bold text-white mb-6" data-aos="fade-right">Flagship Vertical AI Solutions</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- Vertical 1: 24-Hour Tutor -->
+                <div class="bg-card p-7 rounded-2xl card-hover flex flex-col justify-between" data-aos="fade-up" data-aos-delay="100">
+                    <div>
+                        <div class="w-12 h-12 bg-blue-900/50 rounded-lg flex items-center justify-center text-primary text-xl mb-5">
+                            <i class="fas fa-chalkboard-user"></i>
+                        </div>
+                        <span class="text-xs font-mono text-primary bg-blue-950/60 px-2.5 py-1 rounded border border-blue-800/50">Target: Private & Non-Profit Schools</span>
+                        <h4 class="text-xl font-bold text-white mt-4 mb-3">24-Hour AI Tutor Service</h4>
+                        <p class="text-gray-400 text-sm leading-relaxed">
+                            An always-available educational assistant tailored to school curricula. It guides students through coursework, answers subject-specific questions around the clock, and reinforces classroom learning using teacher-approved knowledge repositories.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-gray-800 text-xs font-mono text-gray-400">
+                        <i class="fas fa-layer-group text-primary mr-1"></i> Curriculum-Grounded RAG
+                    </div>
+                </div>
+
+                <!-- Vertical 2: Parallel Management -->
+                <div class="bg-card p-7 rounded-2xl card-hover flex flex-col justify-between" data-aos="fade-up" data-aos-delay="200">
+                    <div>
+                        <div class="w-12 h-12 bg-blue-900/50 rounded-lg flex items-center justify-center text-primary text-xl mb-5">
+                            <i class="fas fa-chess-king"></i>
+                        </div>
+                        <span class="text-xs font-mono text-primary bg-blue-950/60 px-2.5 py-1 rounded border border-blue-800/50">Target: Enterprise & Agency Executives</span>
+                        <h4 class="text-xl font-bold text-white mt-4 mb-3">"Parallel Management" Executive Advisor</h4>
+                        <p class="text-gray-400 text-sm leading-relaxed">
+                            An organizational management consultant AI designed for directors of large corporations and institutions. It synthesizes internal reports, organizational charts, and management frameworks to provide decision-support and parallel strategic analysis.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-gray-800 text-xs font-mono text-gray-400">
+                        <i class="fas fa-chart-network text-primary mr-1"></i> Strategic Decision Support
+                    </div>
+                </div>
+
+                <!-- Vertical 3: Religious & Family Counseling -->
+                <div class="bg-card p-7 rounded-2xl card-hover flex flex-col justify-between" data-aos="fade-up" data-aos-delay="300">
+                    <div>
+                        <div class="w-12 h-12 bg-blue-900/50 rounded-lg flex items-center justify-center text-primary text-xl mb-5">
+                            <i class="fas fa-hands-holding-child"></i>
+                        </div>
+                        <span class="text-xs font-mono text-primary bg-blue-950/60 px-2.5 py-1 rounded border border-blue-800/50">Target: Cultural & Religious Institutions</span>
+                        <h4 class="text-xl font-bold text-white mt-4 mb-3">Religious, Family & Educational Advisor</h4>
+                        <p class="text-gray-400 text-sm leading-relaxed">
+                            A specialized advisory assistant grounded in the works of prominent Islamic thinkers—most notably <strong>Ostad Ali Safaei Haeri</strong> (<span class="text-gray-300">استاد صفایی حائری</span>). Provides structured guidance on family dynamics, upbringing, and ethical counseling.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-gray-800 text-xs font-mono text-gray-400">
+                        <i class="fas fa-book-quran text-primary mr-1"></i> Corpus-Specific Domain AI
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Generative AI & Broader Digital Engineering Skills -->
+    <section class="py-16 bg-dark">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+                
+                <!-- Generative Video & LLM R&D -->
+                <div class="bg-card p-8 rounded-2xl border border-gray-800" data-aos="fade-right">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-wand-magic-sparkles text-2xl text-primary mr-3"></i>
+                        <h3 class="text-2xl font-bold text-white">Generative Video AI & Private LLMs</h3>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                        Beyond text-based RAG systems, my recent technical work (1404 SH / 2025–Present) encompasses developing <strong>Generative Video AI pipelines</strong> using state-of-the-art generative models, merging over a decade of animation and visual storytelling expertise with modern AI synthesis.
+                    </p>
+                    <div class="space-y-3 text-sm text-gray-300">
+                        <div class="flex items-center justify-between bg-darker p-3 rounded-lg border border-gray-800">
+                            <span><i class="fas fa-database text-primary mr-2"></i> Private & Organizational LLM + RAG Architecture</span>
+                            <span class="font-mono text-xs text-primary">2025–Present (1404 SH)</span>
+                        </div>
+                        <div class="flex items-center justify-between bg-darker p-3 rounded-lg border border-gray-800">
+                            <span><i class="fas fa-video text-primary mr-2"></i> Generative Video Models & AI Media Production</span>
+                            <span class="font-mono text-xs text-primary">2025–Present (1404 SH)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Web Engineering, SEO & Digital Marketing Foundation -->
+                <div class="bg-card p-8 rounded-2xl border border-gray-800" data-aos="fade-left">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-laptop-code text-2xl text-primary mr-3"></i>
+                        <h3 class="text-2xl font-bold text-white">Web Platforms, SEO & Digital Branding</h3>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                        The commercial foundation of Bornashid builds upon years of hands-on experience in full-cycle WordPress web development, search engine optimization (SEO), video marketing consultancy, and large-scale social media management.
+                    </p>
+                    <div class="space-y-3 text-sm text-gray-300">
+                        <div class="flex items-center justify-between bg-darker p-3 rounded-lg border border-gray-800">
+                            <span><i class="fas fa-shopping-cart text-primary mr-2"></i> WordPress E-Commerce, Corporate & News Portals</span>
+                            <span class="font-mono text-xs text-gray-400">2018–2020 (1397–1398 SH)</span>
+                        </div>
+                        <div class="flex items-center justify-between bg-darker p-3 rounded-lg border border-gray-800">
+                            <span><i class="fas fa-search-dollar text-primary mr-2"></i> Technical SEO, Content Strategy & Digital Marketing</span>
+                            <span class="font-mono text-xs text-gray-400">2018–2020 (1397–1398 SH)</span>
+                        </div>
+                        <div class="flex items-center justify-between bg-darker p-3 rounded-lg border border-gray-800">
+                            <span><i class="fas fa-bullhorn text-primary mr-2"></i> Video Advertising Consultancy & Cultural/Commercial Branding</span>
+                            <span class="font-mono text-xs text-gray-400">2017–2019 (1396–1397 SH)</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-darker py-10 border-t border-gray-800 text-center">
+        <div class="max-w-7xl mx-auto px-4">
+            <p class="text-gray-500 font-mono text-sm">&copy; 2026 Ali Asghar Moazzeni. Founder of Bornashid (bornashid.ir).</p>
+            <p class="text-gray-600 text-xs mt-2">a.moazzeni@urd.ac.ir | +98 919 295 8992 | ORCID: 0009-0007-1373-3245</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>AOS.init({ once: true, offset: 50 });</script>
+</body>
+</html>
