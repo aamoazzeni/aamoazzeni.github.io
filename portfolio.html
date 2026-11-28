@@ -3,9 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Creative Works & Tanzanandegi | Ali Asghar Moazzeni</title>
+    <title>Creative Works, Media Productions &amp; Tanzanandegi | Ali Asghar Moazzeni</title>
+    <meta name="description" content="Creative portfolio of Ali Asghar Moazzeni: The 6x6 Tanzanandegi (Humor-Driving) comedy framework, 6 archival videos, animation studios, screenwriting credits, and gallery.">
     
-    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -21,12 +22,13 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         body { background-color: #0b0f19; color: #e2e8f0; }
-        .glass-nav { background: rgba(15, 23, 42, 0.8); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(255,255,255,0.05); }
-        .video-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 0.75rem; border: 1px solid #1e293b; }
-        .video-container video { position: absolute; top: 0; left: 0; width: 100%; height: 100%; outline: none; background-color: #000; }
-        .gallery-img { transition: transform 0.5s ease; cursor: pointer; }
-        .gallery-img:hover { transform: scale(1.05); }
-        .gallery-card { overflow: hidden; border-radius: 0.75rem; position: relative; }
+        .glass-nav { background: rgba(15, 23, 42, 0.85); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(255,255,255,0.06); }
+        .text-gradient { background: linear-gradient(to right, #38bdf8, #818cf8); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .video-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 0.75rem; border: 1px solid #334155; background: #000; }
+        .video-container video { position: absolute; top: 0; left: 0; width: 100%; height: 100%; outline: none; }
+        .gallery-img { transition: transform 0.4s ease; }
+        .gallery-card:hover .gallery-img { transform: scale(1.04); }
+        .gallery-card { overflow: hidden; border-radius: 0.75rem; position: relative; border: 1px solid rgba(255,255,255,0.08); cursor: pointer; }
     </style>
 </head>
 <body class="antialiased selection:bg-primary selection:text-white">
@@ -39,166 +41,655 @@
                     <a href="index.html"><span class="text-primary">&lt;</span>MOAZZENI<span class="text-primary">/&gt;</span></a>
                 </div>
                 <div class="hidden md:block">
-                    <div class="ml-10 flex items-baseline space-x-8">
+                    <div class="ml-10 flex items-center space-x-6">
                         <a href="index.html" class="text-gray-300 hover:text-white transition px-3 py-2 rounded-md text-sm font-medium">Home</a>
-                        <a href="academic.html" class="text-gray-300 hover:text-white transition px-3 py-2 rounded-md text-sm font-medium">Academic Profile</a>
-                        <a href="portfolio.html" class="text-primary px-3 py-2 rounded-md text-sm font-medium">Creative Works</a>
-                        <a href="bornashid.html" class="text-gray-300 hover:text-white transition px-3 py-2 rounded-md text-sm font-medium">AI & Bornashid</a>
+                        <a href="academic.html" class="text-gray-300 hover:text-white transition px-3 py-2 rounded-md text-sm font-medium">Academic CV</a>
+                        <a href="portfolio.html" class="text-primary px-3 py-2 rounded-md text-sm font-semibold">Creative &amp; Tanzanandegi</a>
+                        <a href="bornashid.html" class="text-gray-300 hover:text-white transition px-3 py-2 rounded-md text-sm font-medium">AI &amp; Bornashid</a>
+                        <a href="Moazzeni-Academic-CV-EN.pdf" target="_blank" class="bg-primary/15 hover:bg-primary/30 text-primary border border-primary/40 px-4 py-2 rounded-lg text-xs font-mono font-semibold transition flex items-center">
+                            <i class="fas fa-file-pdf mr-2"></i> CV (PDF)
+                        </a>
                     </div>
                 </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-gray-300 hover:text-white focus:outline-none p-2">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
             </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-dark border-b border-gray-800 px-4 pt-2 pb-6 space-y-2">
+            <a href="index.html" class="block text-gray-300 hover:text-white px-3 py-2 rounded-md text-base font-medium">Home</a>
+            <a href="academic.html" class="block text-gray-300 hover:text-white px-3 py-2 rounded-md text-base font-medium">Academic CV</a>
+            <a href="portfolio.html" class="block text-primary px-3 py-2 rounded-md text-base font-semibold">Creative &amp; Tanzanandegi</a>
+            <a href="bornashid.html" class="block text-gray-300 hover:text-white px-3 py-2 rounded-md text-base font-medium">AI &amp; Bornashid</a>
+            <a href="Moazzeni-Academic-CV-EN.pdf" target="_blank" class="inline-flex items-center mt-2 bg-primary text-white px-4 py-2 rounded-lg text-sm font-medium">
+                <i class="fas fa-file-pdf mr-2"></i> Download Academic CV (PDF)
+            </a>
         </div>
     </nav>
 
     <!-- Header -->
     <section class="pt-32 pb-12 bg-darker border-b border-gray-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center" data-aos="fade-up">
-            <h1 class="text-4xl lg:text-5xl font-extrabold text-white mb-6">Creative <span class="text-gradient">Portfolio</span></h1>
-            <p class="text-lg text-gray-400 max-w-4xl mx-auto leading-relaxed">
-                A decade of experience bridging the gap between comedy theory and practice. Featuring the <strong>Tanzanandegi (Humor-Driving)</strong> framework, 
-                animations produced at <em>Mehrab Animation Art-House</em>, and online comedy series like <em>Khas-Tani</em>, <em>Sam Dar-sad</em>, <em>Fa-leza</em>, and <em>Alimo</em>.
+            <span class="text-xs font-mono uppercase tracking-widest text-primary">Empirical Media Production &amp; Comedy Engineering</span>
+            <h1 class="text-4xl lg:text-5xl font-extrabold text-white mt-2 mb-6">Creative <span class="text-gradient">Portfolio &amp; Tanzanandegi</span></h1>
+            <p class="text-base sm:text-lg text-gray-400 max-w-4xl mx-auto leading-relaxed">
+                Over a decade of empirical practice bridging comedy theory, dramatic screenwriting, 2D/3D animation, and digital media management—culminating in the <strong>Tanzanandegi (Humor-Driving)</strong> 6&times;6 framework and 91-lesson curriculum.
             </p>
         </div>
     </section>
 
-    <!-- Video Section -->
-    <section class="py-16 bg-dark">
+    <!-- Interactive / Visual 6x6 Tanzanandegi Matrix Section -->
+    <section class="py-16 bg-dark border-b border-gray-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="mb-12 border-b border-gray-800 pb-4">
-                <h2 class="text-3xl font-bold text-white"><i class="fas fa-play-circle text-primary mr-3"></i> Tanzanandegi & Production Archive</h2>
-                <p class="text-gray-400 mt-2">The evolution of comedy engineering: From early experiments in <em>Khas-Tani</em> to the refined methodologies taught in the 91-episode <em>Tanzanandegi</em> course.</p>
+            <div class="text-center mb-12" data-aos="fade-up">
+                <span class="text-xs font-mono text-primary uppercase">Theoretical &amp; Applied Architecture</span>
+                <h2 class="text-3xl font-bold text-white mt-1">The "Tanzanandegi" (Humor-Driving) 6&times;6 Framework</h2>
+                <p class="text-gray-400 text-sm max-w-3xl mx-auto mt-2">
+                    Developed through months of library research, reverse-engineering Iranian and American comedy series, films, animations, and stand-up performances (1394–1396 SH), and iterative three-stage script editing—codified into 91 instructional video episodes (1401–1402 SH).
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <!-- 6 Parent Patterns -->
+                <div class="bg-card p-6 rounded-2xl border border-gray-700" data-aos="fade-right">
+                    <div class="flex items-center justify-between mb-4 pb-3 border-b border-gray-700">
+                        <h3 class="text-xl font-bold text-white flex items-center">
+                            <i class="fas fa-sitemap text-primary mr-3"></i> 6 Overarching Parent Patterns (ابرالگوها)
+                        </h3>
+                        <span class="text-xs font-mono bg-primary/20 text-primary px-2.5 py-1 rounded">Each branches into Child Patterns</span>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+                        <div class="p-3.5 rounded-xl bg-darker border border-gray-800">
+                            <div class="font-mono text-xs text-primary">Pattern 01</div>
+                            <div class="font-bold text-white mt-0.5">Contrast &amp; Incongruity (تضاد)</div>
+                            <p class="text-xs text-gray-400 mt-1">Juxtaposing incompatible concepts, statuses, or expectations.</p>
+                        </div>
+                        <div class="p-3.5 rounded-xl bg-darker border border-gray-800">
+                            <div class="font-mono text-xs text-primary">Pattern 02</div>
+                            <div class="font-bold text-white mt-0.5">Exaggeration (مبالغه)</div>
+                            <p class="text-xs text-gray-400 mt-1">Amplifying or minimizing traits, reactions, and proportions beyond realism.</p>
+                        </div>
+                        <div class="p-3.5 rounded-xl bg-darker border border-primary/40">
+                            <div class="font-mono text-xs text-primary">Pattern 03 &bull; Featured in Video 06</div>
+                            <div class="font-bold text-white mt-0.5">Surprise (غافلگیری)</div>
+                            <p class="text-xs text-gray-400 mt-1">Includes child patterns such as <em>Humorous Bad Luck (بدشانسی)</em> and its 4 sub-types.</p>
+                        </div>
+                        <div class="p-3.5 rounded-xl bg-darker border border-gray-800">
+                            <div class="font-mono text-xs text-primary">Pattern 04</div>
+                            <div class="font-bold text-white mt-0.5">Foolishness &amp; Feigned Ignorance (حماقت و تجاهل)</div>
+                            <p class="text-xs text-gray-400 mt-1">Naive misinterpretations, literalism, or strategic self-deception.</p>
+                        </div>
+                        <div class="p-3.5 rounded-xl bg-darker border border-gray-800">
+                            <div class="font-mono text-xs text-primary">Pattern 05</div>
+                            <div class="font-bold text-white mt-0.5">Norm-Breaking (هنجارشکنی)</div>
+                            <p class="text-xs text-gray-400 mt-1">Subverting social conventions, genre rules, or formal etiquette.</p>
+                        </div>
+                        <div class="p-3.5 rounded-xl bg-darker border border-gray-800">
+                            <div class="font-mono text-xs text-primary">Pattern 06</div>
+                            <div class="font-bold text-white mt-0.5">Repetition (تکرار)</div>
+                            <p class="text-xs text-gray-400 mt-1">Rhythmic callbacks, escalating motifs, and structural loops.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 6 Layers of Humor -->
+                <div class="bg-card p-6 rounded-2xl border border-gray-700" data-aos="fade-left">
+                    <div class="flex items-center justify-between mb-4 pb-3 border-b border-gray-700">
+                        <h3 class="text-xl font-bold text-white flex items-center">
+                            <i class="fas fa-layer-group text-primary mr-3"></i> 6 Narrative &amp; Aesthetic Layers (لایه‌های طنز)
+                        </h3>
+                        <span class="text-xs font-mono bg-indigo-900/40 text-indigo-300 px-2.5 py-1 rounded">Applied across scripts</span>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+                        <div class="p-3.5 rounded-xl bg-darker border border-gray-800">
+                            <div class="font-mono text-xs text-indigo-400">Layer 01</div>
+                            <div class="font-bold text-white mt-0.5">Plot &amp; Story Outline (طرح داستان)</div>
+                            <p class="text-xs text-gray-400 mt-1">Macro-level comic premise and narrative progression.</p>
+                        </div>
+                        <div class="p-3.5 rounded-xl bg-darker border border-gray-800">
+                            <div class="font-mono text-xs text-indigo-400">Layer 02</div>
+                            <div class="font-bold text-white mt-0.5">Setting: Time &amp; Place (مکان و زمان)</div>
+                            <p class="text-xs text-gray-400 mt-1">Environmental, historical, or temporal comic contexts.</p>
+                        </div>
+                        <div class="p-3.5 rounded-xl bg-darker border border-gray-800">
+                            <div class="font-mono text-xs text-indigo-400">Layer 03</div>
+                            <div class="font-bold text-white mt-0.5">Characterization (شخصیت‌پردازی)</div>
+                            <p class="text-xs text-gray-400 mt-1">Comic archetypes, internal contradictions, and behavioral quirks.</p>
+                        </div>
+                        <div class="p-3.5 rounded-xl bg-darker border border-gray-800">
+                            <div class="font-mono text-xs text-indigo-400">Layer 04</div>
+                            <div class="font-bold text-white mt-0.5">Verbal Jokes &amp; Catchphrases (شوخی‌های کلامی و تکیه‌کلام‌ها)</div>
+                            <p class="text-xs text-gray-400 mt-1">Wordplay, double entendres, dialogue rhythm, and verbal motifs.</p>
+                        </div>
+                        <div class="p-3.5 rounded-xl bg-darker border border-gray-800">
+                            <div class="font-mono text-xs text-indigo-400">Layer 05</div>
+                            <div class="font-bold text-white mt-0.5">Intermediates (میانی‌ها)</div>
+                            <p class="text-xs text-gray-400 mt-1">Props, situational catalysts, and transitional comic devices.</p>
+                        </div>
+                        <div class="p-3.5 rounded-xl bg-darker border border-gray-800">
+                            <div class="font-mono text-xs text-indigo-400">Layer 06</div>
+                            <div class="font-bold text-white mt-0.5">Visual Layer (بصری)</div>
+                            <p class="text-xs text-gray-400 mt-1">Physical performance, framing, motion graphics, and sight gags.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Archive Section: The 6-Video Evolutionary Narrative -->
+    <section class="py-16 bg-darker">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-12 border-b border-gray-800 pb-6" data-aos="fade-up">
+                <span class="text-xs font-mono text-primary uppercase">Chronological Evolution (Files 01 to 06)</span>
+                <h2 class="text-3xl font-bold text-white mt-1"><i class="fas fa-play-circle text-primary mr-2"></i> The Narrative of Tanzanandegi in 6 Videos</h2>
+                <p class="text-gray-400 mt-3 text-sm sm:text-base leading-relaxed">
+                    These six videos collectively narrate the birth and maturation of <strong>Tanzanandegi</strong>:
+                    <strong class="text-gray-200">File 01 (Khas-Tani, 1397 SH / 2018)</strong> captures our initial empirical trial-and-error laboratory applying newly extracted comedy formulas;
+                    <strong class="text-gray-200">Files 02 &amp; 03 (Sam Dar-sad, 1401–1403 SH / 2022–2025)</strong> demonstrate how lessons from earlier productions significantly elevated our comedic quality and resolved structural flaws across 100+ episodes; and
+                    <strong class="text-gray-200">Files 04, 05 &amp; 06 (Tanzanandegi Course, 1401–1402 SH)</strong> illustrate how this research and production experience were synthesized into a 91-episode educational curriculum.
+                </p>
             </div>
 
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
                 
-                <!-- Video 4: Tanzanandegi Intro -->
-                <div class="bg-card p-4 rounded-xl border border-gray-800" data-aos="fade-up">
-                    <div class="video-container mb-4">
-                        <video controls preload="metadata">
-                            <source src="https://github.com/aamoazzeni/aamoazzeni.github.io/releases/download/v1.0.0/04-Tanzanandegi_Moazzeni.Tanzanandegi.mp4" type="video/mp4">
-                            Your browser does not support the video tag.
-                        </video>
+                <!-- Video 01: Khas-Tani -->
+                <div class="bg-card p-6 rounded-2xl border border-gray-800 flex flex-col justify-between" data-aos="fade-up">
+                    <div>
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                            <span class="text-xs font-mono bg-amber-900/40 text-amber-300 border border-amber-700/50 px-3 py-1 rounded-full">Stage 1: Empirical Laboratory (1397 SH / 2018)</span>
+                            <span class="text-xs font-mono text-gray-400">640&times;360 &bull; 2 Min &bull; 6 MB</span>
+                        </div>
+                        <div class="video-container mb-4">
+                            <video controls preload="metadata">
+                                <source src="https://github.com/aamoazzeni/aamoazzeni.github.io/releases/download/v1.0.0/01-Khastani_Economic-Self-Sacrifice.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2">01. Khas-Tani: Economic Self-Sacrifice (خاص‌تنی: ایثار در اقتصاد)</h3>
+                        <p class="text-sm text-gray-300 leading-relaxed mb-3">
+                            <em>Khas-Tani</em> (a pun on <em>Khastani</em> meaning "Desirable/Charming" and literally "Special-Body", produced in 1397 SH / 2018) is arguably <strong>Iran's first comedy series to fuse motion graphics, stand-up comedy, and education</strong>—pioneering graphical educational stand-up comedy in the country.
+                        </p>
+                        <p class="text-xs text-gray-400 leading-relaxed">
+                            The series covered diverse topics including child upbringing in Islam (a 10-episode serialized arc on structural principles of Islamic parenting), history, marital relationships, and ethics in economics. Beyond public education, <em>Khas-Tani</em> served as our primary research laboratory where we first tested extracted humor formulas through iterative trial and error. This sample episode examines <strong>altruism and self-sacrifice in economics</strong>.
+                        </p>
                     </div>
-                    <h3 class="text-xl font-bold text-white mb-2">01. Introduction to Tanzanandegi</h3>
-                    <p class="text-sm text-gray-400">An introduction to my personal journey of reverse-engineering comedy structures. This course compiles years of research into a comprehensive system for teaching the mechanics of humor.</p>
+                    <div class="mt-4 pt-3 border-t border-gray-800 flex justify-between items-center text-xs font-mono text-gray-400">
+                        <span>Role: Creator, Writer, Performer &amp; Producer</span>
+                        <a href="https://github.com/aamoazzeni/aamoazzeni.github.io/releases/download/v1.0.0/01-Khastani_Economic-Self-Sacrifice.mp4" target="_blank" class="text-primary hover:underline"><i class="fas fa-download mr-1"></i> Direct MP4</a>
+                    </div>
                 </div>
 
-                <!-- Video 5: Tanzanandegi Structure -->
-                <div class="bg-card p-4 rounded-xl border border-gray-800" data-aos="fade-up" data-aos-delay="100">
-                    <div class="video-container mb-4">
-                        <video controls preload="metadata">
-                            <source src="https://github.com/aamoazzeni/aamoazzeni.github.io/releases/download/v1.0.0/05-Tanzanandegi_Explaining.Tanzanandegi.structure.mp4" type="video/mp4">
-                        </video>
+                <!-- Video 02: Sam Dar-sad (Network Marketing) -->
+                <div class="bg-card p-6 rounded-2xl border border-gray-800 flex flex-col justify-between" data-aos="fade-up" data-aos-delay="100">
+                    <div>
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                            <span class="text-xs font-mono bg-blue-900/40 text-blue-300 border border-blue-700/50 px-3 py-1 rounded-full">Stage 2: Maturation &amp; Scale (1401–1403 SH / 2022–2025)</span>
+                            <span class="text-xs font-mono text-gray-400">1920&times;1080 &bull; 2 Min &bull; 40 MB</span>
+                        </div>
+                        <div class="video-container mb-4">
+                            <video controls preload="metadata">
+                                <source src="https://github.com/aamoazzeni/aamoazzeni.github.io/releases/download/v1.0.0/02-Samdarsad_Network.Marketing.mp4" type="video/mp4">
+                            </video>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2">02. Sam Dar-sad: Network Marketing Critique (سم‌درصد: شرکت‌های هرمی)</h3>
+                        <p class="text-sm text-gray-300 leading-relaxed mb-3">
+                            <em>Sam Dar-sad</em> ("Percent Poison", 1401–1403 SH / 2022–2025) was produced in <strong>over 100 episodes</strong> addressing social issues inside Iran alongside pure entertainment episodes, distributed across domestic platforms including <strong>Aparat, Eitaa, and Bale</strong>.
+                        </p>
+                        <p class="text-xs text-gray-400 leading-relaxed">
+                            Building on insights extracted from earlier trial-and-error productions, <em>Sam Dar-sad</em> marked a substantial leap in comedic pacing, performance, and visual delivery. This episode satirically critiques financial scams conducted under the guise of pyramid schemes and network marketing companies.
+                        </p>
                     </div>
-                    <h3 class="text-xl font-bold text-white mb-2">02. The Structure of Tanzanandegi (6x6)</h3>
-                    <p class="text-sm text-gray-400">Explaining the core framework: 6 Parent Patterns (Contrast, Exaggeration, Surprise, Ignorance, Norm-breaking, Repetition) and 6 Layers (Plot, Setting, Character, Verbal, Intermediate, Visual).</p>
+                    <div class="mt-4 pt-3 border-t border-gray-800 flex justify-between items-center text-xs font-mono text-gray-400">
+                        <span>Role: Writer, Presenter-Performer &amp; Graphic Designer</span>
+                        <a href="https://github.com/aamoazzeni/aamoazzeni.github.io/releases/download/v1.0.0/02-Samdarsad_Network.Marketing.mp4" target="_blank" class="text-primary hover:underline"><i class="fas fa-download mr-1"></i> Direct MP4</a>
+                    </div>
                 </div>
 
-                <!-- Video 6: Tanzanandegi Bad Luck -->
-                <div class="bg-card p-4 rounded-xl border border-gray-800" data-aos="fade-up">
-                    <div class="video-container mb-4">
-                        <video controls preload="metadata">
-                            <source src="https://github.com/aamoazzeni/aamoazzeni.github.io/releases/download/v1.0.0/06-Tanzanandegi_The.fourth.type.of.humorous.bad.luck.mp4" type="video/mp4">
-                        </video>
+                <!-- Video 03: Sam Dar-sad (Ahmad Shah) -->
+                <div class="bg-card p-6 rounded-2xl border border-gray-800 flex flex-col justify-between" data-aos="fade-up">
+                    <div>
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                            <span class="text-xs font-mono bg-blue-900/40 text-blue-300 border border-blue-700/50 px-3 py-1 rounded-full">Stage 2: Historical Satire (1401–1403 SH / 2022–2025)</span>
+                            <span class="text-xs font-mono text-gray-400">1920&times;1080 &bull; 2 Min &bull; 39 MB</span>
+                        </div>
+                        <div class="video-container mb-4">
+                            <video controls preload="metadata">
+                                <source src="https://github.com/aamoazzeni/aamoazzeni.github.io/releases/download/v1.0.0/03-Samdarsad_Ahmad.Shah.s.Student.Report.Card.mp4" type="video/mp4">
+                            </video>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2">03. Sam Dar-sad: Ahmad Shah’s Student Report Card (کارنامه تحصیلی احمدشاه)</h3>
+                        <p class="text-sm text-gray-300 leading-relaxed mb-3">
+                            Another episode from the 100+ episode <em>Sam Dar-sad</em> series demonstrating historical and Character-layer humor.
+                        </p>
+                        <p class="text-xs text-gray-400 leading-relaxed">
+                            This piece humorously reimagines and parodies the student school report card of <strong>Ahmad Shah Qajar</strong> (the final ruler of Iran's Qajar dynasty, d. 1930), blending historical references with contemporary comic framing.
+                        </p>
                     </div>
-                    <h3 class="text-xl font-bold text-white mb-2">03. Sample Lesson: Humorous Bad Luck</h3>
-                    <p class="text-sm text-gray-400">A practical lesson from the course analyzing "Bad Luck"—a child-pattern under the "Surprise" parent-pattern. One of 91 detailed analytical videos.</p>
+                    <div class="mt-4 pt-3 border-t border-gray-800 flex justify-between items-center text-xs font-mono text-gray-400">
+                        <span>Role: Writer, Presenter-Performer &amp; Graphic Designer</span>
+                        <a href="https://github.com/aamoazzeni/aamoazzeni.github.io/releases/download/v1.0.0/03-Samdarsad_Ahmad.Shah.s.Student.Report.Card.mp4" target="_blank" class="text-primary hover:underline"><i class="fas fa-download mr-1"></i> Direct MP4</a>
+                    </div>
                 </div>
 
-                <!-- Video 1: Khas-Tani -->
-                <div class="bg-card p-4 rounded-xl border border-gray-800" data-aos="fade-up" data-aos-delay="100">
-                    <div class="video-container mb-4">
-                        <video controls preload="metadata">
-                            <source src="https://github.com/aamoazzeni/aamoazzeni.github.io/releases/download/v1.0.0/01-Khastani_Economic-Self-Sacrifice.mp4" type="video/mp4">
-                        </video>
+                <!-- Video 04: Tanzanandegi Intro -->
+                <div class="bg-card p-6 rounded-2xl border border-gray-800 flex flex-col justify-between" data-aos="fade-up" data-aos-delay="100">
+                    <div>
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                            <span class="text-xs font-mono bg-emerald-900/40 text-emerald-300 border border-emerald-700/50 px-3 py-1 rounded-full">Stage 3: Codification &amp; Pedagogy (1401–1402 SH)</span>
+                            <span class="text-xs font-mono text-gray-400">1920&times;1080 &bull; 6 Min &bull; 36 MB</span>
+                        </div>
+                        <div class="video-container mb-4">
+                            <video controls preload="metadata">
+                                <source src="https://github.com/aamoazzeni/aamoazzeni.github.io/releases/download/v1.0.0/04-Tanzanandegi_Moazzeni.Tanzanandegi.mp4" type="video/mp4">
+                            </video>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2">04. Tanzanandegi (Ep. 1): Moazzeni &amp; The Genesis of Tanzanandegi</h3>
+                        <p class="text-sm text-gray-300 leading-relaxed mb-3">
+                            The opening episode of the 91-lesson <strong>Tanzanandegi (Humor-Driving)</strong> educational series.
+                        </p>
+                        <p class="text-xs text-gray-400 leading-relaxed">
+                            Traces my complete trajectory in comedy—from library research and reverse-engineering dramatic comedies to producing multiple satirical series—and explains how these theoretical findings and empirical production lessons were consolidated into the Tanzanandegi curriculum (including early discussions on the role of humor in Islamic education and conveying human and Islamic values).
+                        </p>
                     </div>
-                    <h3 class="text-xl font-bold text-white mb-2">04. Khas-Tani (Economic Self-Sacrifice)</h3>
-                    <p class="text-sm text-gray-400">Produced in 2018, this is arguably Iran's first education-driven stand-up comedy series integrating motion graphics. It served as our practical laboratory for testing early comedy formulas.</p>
+                    <div class="mt-4 pt-3 border-t border-gray-800 flex justify-between items-center text-xs font-mono text-gray-400">
+                        <span>Course: Tanzanandegi (91 Video Lessons)</span>
+                        <a href="https://github.com/aamoazzeni/aamoazzeni.github.io/releases/download/v1.0.0/04-Tanzanandegi_Moazzeni.Tanzanandegi.mp4" target="_blank" class="text-primary hover:underline"><i class="fas fa-download mr-1"></i> Direct MP4</a>
+                    </div>
                 </div>
 
-                <!-- Video 2: Sam Dar-sad 1 -->
-                <div class="bg-card p-4 rounded-xl border border-gray-800" data-aos="fade-up">
-                    <div class="video-container mb-4">
-                        <video controls preload="metadata">
-                            <source src="https://github.com/aamoazzeni/aamoazzeni.github.io/releases/download/v1.0.0/02-Samdarsad_Network.Marketing.mp4" type="video/mp4">
-                        </video>
+                <!-- Video 05: Tanzanandegi Structure -->
+                <div class="bg-card p-6 rounded-2xl border border-gray-800 flex flex-col justify-between" data-aos="fade-up">
+                    <div>
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                            <span class="text-xs font-mono bg-emerald-900/40 text-emerald-300 border border-emerald-700/50 px-3 py-1 rounded-full">Stage 3: The 6&times;6 Architecture</span>
+                            <span class="text-xs font-mono text-gray-400">1920&times;1080 &bull; 3 Min &bull; 18 MB</span>
+                        </div>
+                        <div class="video-container mb-4">
+                            <video controls preload="metadata">
+                                <source src="https://github.com/aamoazzeni/aamoazzeni.github.io/releases/download/v1.0.0/05-Tanzanandegi_Explaining.Tanzanandegi.structure.mp4" type="video/mp4">
+                            </video>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2">05. Tanzanandegi: Explaining the 6&times;6 Structural Matrix</h3>
+                        <p class="text-sm text-gray-300 leading-relaxed mb-3">
+                            Presents the overarching architecture of Tanzanandegi—comprising <strong>6 Parent Patterns</strong> and <strong>6 Layers of Humor</strong>—forged through months of reverse-engineering dramatic works, library research, and three-stage iterative editing of comedy scripts.
+                        </p>
+                        <p class="text-xs text-gray-400 leading-relaxed">
+                            <strong>Parent Patterns:</strong> Contrast, Exaggeration, Surprise, Foolishness &amp; Feigned Ignorance, Norm-Breaking, Repetition.<br>
+                            <strong>Layers:</strong> Story Outline/Plot, Time &amp; Place, Characterization, Verbal Jokes &amp; Catchphrases, Intermediates, Visual.
+                        </p>
                     </div>
-                    <h3 class="text-xl font-bold text-white mb-2">05. Sam Dar-sad (Network Marketing)</h3>
-                    <p class="text-sm text-gray-400">A refined production (2022-2025) spanning 100+ episodes. This episode satirically critiques pyramid schemes and network marketing frauds in Iran.</p>
+                    <div class="mt-4 pt-3 border-t border-gray-800 flex justify-between items-center text-xs font-mono text-gray-400">
+                        <span>Course: Tanzanandegi Architecture</span>
+                        <a href="https://github.com/aamoazzeni/aamoazzeni.github.io/releases/download/v1.0.0/05-Tanzanandegi_Explaining.Tanzanandegi.structure.mp4" target="_blank" class="text-primary hover:underline"><i class="fas fa-download mr-1"></i> Direct MP4</a>
+                    </div>
                 </div>
 
-                <!-- Video 3: Sam Dar-sad 2 -->
-                <div class="bg-card p-4 rounded-xl border border-gray-800" data-aos="fade-up" data-aos-delay="100">
-                    <div class="video-container mb-4">
-                        <video controls preload="metadata">
-                            <source src="https://github.com/aamoazzeni/aamoazzeni.github.io/releases/download/v1.0.0/03-Samdarsad_Ahmad.Shah.s.Student.Report.Card.mp4" type="video/mp4">
-                        </video>
+                <!-- Video 06: Tanzanandegi Bad Luck -->
+                <div class="bg-card p-6 rounded-2xl border border-gray-800 flex flex-col justify-between" data-aos="fade-up" data-aos-delay="100">
+                    <div>
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                            <span class="text-xs font-mono bg-emerald-900/40 text-emerald-300 border border-emerald-700/50 px-3 py-1 rounded-full">Stage 3: Micro-Pattern Sample Lesson</span>
+                            <span class="text-xs font-mono text-gray-400">1920&times;1080 &bull; 1 Min &bull; 10 MB</span>
+                        </div>
+                        <div class="video-container mb-4">
+                            <video controls preload="metadata">
+                                <source src="https://github.com/aamoazzeni/aamoazzeni.github.io/releases/download/v1.0.0/06-Tanzanandegi_The.fourth.type.of.humorous.bad.luck.mp4" type="video/mp4">
+                            </video>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2">06. Tanzanandegi Sample Lesson: The 4th Type of Humorous Bad Luck</h3>
+                        <p class="text-sm text-gray-300 leading-relaxed mb-3">
+                            A sample pedagogical lesson from the Tanzanandegi course illustrating how parent patterns branch into actionable child patterns.
+                        </p>
+                        <p class="text-xs text-gray-400 leading-relaxed">
+                            Examines the fourth of <strong>4 types of "Bad Luck" (بدشانسی)</strong>. Bad Luck is a <strong>child pattern (زیرالگو)</strong> under the <strong>Surprise (غافلگیری)</strong> parent pattern. Every one of the six parent patterns contains multiple child patterns like this, all of which are systematically unpacked across the 91-video course.
+                        </p>
                     </div>
-                    <h3 class="text-xl font-bold text-white mb-2">06. Sam Dar-sad (Ahmad Shah's Report Card)</h3>
-                    <p class="text-sm text-gray-400">Another episode utilizing historical satire to critique social behaviors, showcasing improved comedic timing and visual pacing.</p>
+                    <div class="mt-4 pt-3 border-t border-gray-800 flex justify-between items-center text-xs font-mono text-gray-400">
+                        <span>Parent Pattern: Surprise &rarr; Child Pattern: Bad Luck</span>
+                        <a href="https://github.com/aamoazzeni/aamoazzeni.github.io/releases/download/v1.0.0/06-Tanzanandegi_The.fourth.type.of.humorous.bad.luck.mp4" target="_blank" class="text-primary hover:underline"><i class="fas fa-download mr-1"></i> Direct MP4</a>
+                    </div>
                 </div>
 
             </div>
         </div>
     </section>
 
-    <!-- Image Gallery Section -->
+    <!-- Comprehensive Catalog of Creative, Screenwriting, Animation & Media Management Works -->
+    <section class="py-16 bg-dark border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-12 text-center" data-aos="fade-up">
+                <span class="text-xs font-mono text-primary uppercase">Complete Production &amp; Leadership Record</span>
+                <h2 class="text-3xl font-bold text-white mt-1">Screenwriting, Animation &amp; Media Management Credits</h2>
+                <p class="text-gray-400 text-sm mt-2">Chronological record of studios founded, comedy series produced, screenwriting leadership, and digital media channels.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <!-- Fa-leza & Alimo -->
+                <div class="bg-card p-6 rounded-xl border border-gray-800" data-aos="fade-up">
+                    <span class="text-xs font-mono text-primary">1403 SH (2024/25) &bull; Online Comedy Series</span>
+                    <h3 class="text-lg font-bold text-white mt-1 mb-2">"Fa-leza" (Therefore) &amp; "Alimo" Series</h3>
+                    <p class="text-xs text-gray-300 leading-relaxed">
+                        <strong>Role:</strong> Writer, Presenter-Performer, and Graphic Designer.<br>
+                        Produced and published two short online comedy series—<em>Fa-leza</em> (فلذا, ~5 episodes) and <em>Alimo</em> (علیمو, ~5 episodes)—for social media platforms.
+                    </p>
+                </div>
+
+                <!-- Moazeniom & Tanzmedia -->
+                <div class="bg-card p-6 rounded-xl border border-gray-800" data-aos="fade-up" data-aos-delay="50">
+                    <span class="text-xs font-mono text-primary">1401–1403 SH (2022–2025) &bull; Channel Management</span>
+                    <h3 class="text-lg font-bold text-white mt-1 mb-2">"Moazeniom" &amp; "Tanzmedia" (45,000+ Members)</h3>
+                    <p class="text-xs text-gray-300 leading-relaxed">
+                        <strong>Role:</strong> Founder &amp; Media Manager.<br>
+                        Directed two major Persian-language humor channels on the Eitaa messenger—<em>Moazeniom</em> (موذنیوم) and <em>Tanzmedia</em> (طنزمدیا / ComedyMedia)—growing an audience of ~45,000 subscribers with daily satirical commentary on current events (management concluded in 1403 SH).
+                    </p>
+                </div>
+
+                <!-- Sam Dar-sad -->
+                <div class="bg-card p-6 rounded-xl border border-gray-800" data-aos="fade-up" data-aos-delay="100">
+                    <span class="text-xs font-mono text-primary">1401–1403 SH (2022–2025) &bull; Flagship Series</span>
+                    <h3 class="text-lg font-bold text-white mt-1 mb-2">"Sam Dar-sad" (Percent Poison) — 100+ Episodes</h3>
+                    <p class="text-xs text-gray-300 leading-relaxed">
+                        <strong>Role:</strong> Writer, Presenter-Performer, and Graphic Designer.<br>
+                        Created ~100 episodes of social and satirical video commentary distributed across Aparat, Eitaa, and Bale.
+                    </p>
+                </div>
+
+                <!-- Ideh-Negar & 20-Episode Animations -->
+                <div class="bg-card p-6 rounded-xl border border-gray-800" data-aos="fade-up">
+                    <span class="text-xs font-mono text-primary">1400 SH (2021/22) &bull; Screenwriting Leadership</span>
+                    <h3 class="text-lg font-bold text-white mt-1 mb-2">Head of "Ideh-Negar" Screenwriting Group</h3>
+                    <p class="text-xs text-gray-300 leading-relaxed">
+                        <strong>Organization:</strong> Internet Propagation Center of the Seminary Propagation Deputy, Qom Seminary.<br>
+                        Led the screenwriting team and completed ideation &amp; full screenplays for two 10-episode animated series: <strong>"Kalam-Zar" (Cabbage Farm / کلم‌زار)</strong> and <strong>"Chaiee Shop-e Mash Dolla" (Mash Dolla's Tea Shop / چایی‌شاپ مش‌دولا)</strong>.
+                    </p>
+                </div>
+
+                <!-- Mehrab Animation Art-House -->
+                <div class="bg-card p-6 rounded-xl border border-gray-800" data-aos="fade-up" data-aos-delay="50">
+                    <span class="text-xs font-mono text-primary">1398 SH (2019/20) &bull; Studio Founding &amp; Management</span>
+                    <h3 class="text-lg font-bold text-white mt-1 mb-2">"Mehrab Animation Art-House" (هنرگه پویانمای محراب)</h3>
+                    <p class="text-xs text-gray-300 leading-relaxed">
+                        <strong>Role:</strong> Founder &amp; Managing Director.<br>
+                        Established and managed the animation technology unit of <em>Mehrab Innovation Circle Company (Sherkat-e Mahfel-e Ebda-e Mehrab)</em> based at the <strong>Qom Science and Technology Park</strong>.
+                    </p>
+                </div>
+
+                <!-- WordPress & SEO Projects -->
+                <div class="bg-card p-6 rounded-xl border border-gray-800" data-aos="fade-up" data-aos-delay="100">
+                    <span class="text-xs font-mono text-primary">1397–1398 SH (2018–2020) &bull; Web &amp; SEO</span>
+                    <h3 class="text-lg font-bold text-white mt-1 mb-2">E-Commerce, Corporate Web Design &amp; SEO</h3>
+                    <p class="text-xs text-gray-300 leading-relaxed">
+                        <strong>Role:</strong> Web Developer &amp; SEO Strategist.<br>
+                        Designed and optimized multiple e-commerce, corporate, and branding websites on WordPress, driving search engine rankings for diverse commercial product lines.
+                    </p>
+                </div>
+
+                <!-- Khas-Tani & BimBak and Ooshmamaz -->
+                <div class="bg-card p-6 rounded-xl border border-gray-800" data-aos="fade-up">
+                    <span class="text-xs font-mono text-primary">1397 SH (2018/19) &bull; Stand-up &amp; 2D Animation</span>
+                    <h3 class="text-lg font-bold text-white mt-1 mb-2">"Khas-Tani" &amp; "BimBak and Ooshmamaz"</h3>
+                    <p class="text-xs text-gray-300 leading-relaxed">
+                        <strong>Khas-Tani:</strong> Ideation, writing, performing, and producing Iran's first education-driven graphical stand-up comedy series.<br>
+                        <strong>BimBak and Ooshmamaz:</strong> Writer, performer, graphic designer, and animator for two 1-minute 2D animations contrasting visual comedy vs. verbal comedy techniques.
+                    </p>
+                </div>
+
+                <!-- Roohat Shad & Ghadir Isfahan -->
+                <div class="bg-card p-6 rounded-xl border border-gray-800" data-aos="fade-up" data-aos-delay="50">
+                    <span class="text-xs font-mono text-primary">1396 SH (2017/18) &bull; Historical Comedy &amp; Motion</span>
+                    <h3 class="text-lg font-bold text-white mt-1 mb-2">"Roohat Shad" Series &amp; Ghadir Motion Graphic</h3>
+                    <p class="text-xs text-gray-300 leading-relaxed">
+                        <strong>Roohat Shad (Rest in Peace / روحت شاد):</strong> Ideation, screenwriting, and performing in a comedy series recounting historical events through humor.<br>
+                        <strong>Ghadir Headquarters:</strong> Produced the official introductory motion graphic for the <em>Ghadir Character-Building and Formative Development Headquarters of Isfahan</em>.
+                    </p>
+                </div>
+
+                <!-- Saba Animation Center, Strange Objects, Kamons, Android Game -->
+                <div class="bg-card p-6 rounded-xl border border-gray-800" data-aos="fade-up" data-aos-delay="100">
+                    <span class="text-xs font-mono text-primary">1393–1395 SH (2014–2017) &bull; Early Animation &amp; Games</span>
+                    <h3 class="text-lg font-bold text-white mt-1 mb-2">Saba Center Pitches, 3D Pre-Production &amp; Game Script</h3>
+                    <p class="text-xs text-gray-300 leading-relaxed">
+                        &bull; Collaborated with faculty of <strong>Islamic School of Art</strong> &amp; <strong>IRIB University</strong> pitching feature/serial animations to the private sector and <strong>Saba Animation Center</strong> (1395 SH).<br>
+                        &bull; Pre-production of 3D short animation <strong>"Strange and Peculiar Objects" (اشیای عجیب‌وغریب)</strong> (Ideation, Producer, Director, Layout, Animator; 1394 SH) &amp; serial animation <strong>"The Kamons" (کامون‌ها)</strong> (1394 SH).<br>
+                        &bull; Ideation &amp; game scriptwriting for an <strong>Android mobile game</strong> at <strong>Noor-ol-Thaqalayn Institute, Qom</strong> (1393 SH).
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Complete Visual Gallery Section (All 15 Gallery Images + Lightbox) -->
     <section class="py-16 bg-darker border-t border-gray-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="mb-12 border-b border-gray-800 pb-4 text-center" data-aos="fade-up">
-                <h2 class="text-3xl font-bold text-white">Visual Art & Behind the Scenes</h2>
-                <p class="text-gray-400 mt-2">Animation projects, workshops, and production sets.</p>
+                <span class="text-xs font-mono text-primary uppercase">Visual Archive (Click any image to enlarge)</span>
+                <h2 class="text-3xl font-bold text-white mt-1">Animation Renders, Workshops &amp; Behind the Scenes</h2>
+                <p class="text-gray-400 mt-2 text-sm">Complete archive of 2D/3D animation frames, university workshops in Kerman, and studio production sets.</p>
             </div>
 
-            <!-- 2D & 3D Animation Grid -->
-            <h3 class="text-xl font-bold text-primary mb-6 mt-8" data-aos="fade-right">Animation (2D & 3D)</h3>
-            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-12">
-                <div class="gallery-card bg-card aspect-video" data-aos="zoom-in"><img src="assets/images/animation/2D_Animation-(1).jpg" alt="2D Animation" class="w-full h-full object-cover gallery-img"></div>
-                <div class="gallery-card bg-card aspect-video" data-aos="zoom-in"><img src="assets/images/animation/2D_Animation-(2).jpg" alt="2D Animation" class="w-full h-full object-cover gallery-img"></div>
-                <div class="gallery-card bg-card aspect-video" data-aos="zoom-in"><img src="assets/images/animation/2D_Animation-(3).jpg" alt="2D Animation" class="w-full h-full object-cover gallery-img"></div>
-                <div class="gallery-card bg-card aspect-video" data-aos="zoom-in"><img src="assets/images/animation/2D_Animation-(4).jpg" alt="2D Animation" class="w-full h-full object-cover gallery-img"></div>
-                <div class="gallery-card bg-card aspect-video" data-aos="zoom-in"><img src="assets/images/animation/2D_Animation-(5).jpg" alt="2D Animation" class="w-full h-full object-cover gallery-img"></div>
-                <div class="gallery-card bg-card aspect-video" data-aos="zoom-in"><img src="assets/images/animation/2D_Animation-(6).jpg" alt="2D Animation" class="w-full h-full object-cover gallery-img"></div>
-                <div class="gallery-card bg-card aspect-video" data-aos="zoom-in"><img src="assets/images/animation/3D_Animation-(1).jpg" alt="Strange and Peculiar Objects 3D" class="w-full h-full object-cover gallery-img"></div>
-                <div class="gallery-card bg-card aspect-video" data-aos="zoom-in"><img src="assets/images/animation/3D_Animation-(2).jpg" alt="Strange and Peculiar Objects 3D" class="w-full h-full object-cover gallery-img"></div>
-            </div>
-
-            <!-- Workshops & Behind the Scenes Grid -->
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
-                <div>
-                    <h3 class="text-xl font-bold text-primary mb-6" data-aos="fade-right">Kerman Workshops</h3>
-                    <div class="grid grid-cols-2 gap-4">
-                        <div class="gallery-card bg-card aspect-square" data-aos="zoom-in"><img src="assets/images/workshops/Kerman_Tanzanandegi-(1).jpg" alt="Workshop Kerman" class="w-full h-full object-cover gallery-img"></div>
-                        <div class="gallery-card bg-card aspect-square" data-aos="zoom-in"><img src="assets/images/workshops/Kerman_Tanzanandegi-(2).jpg" alt="Workshop Kerman" class="w-full h-full object-cover gallery-img"></div>
-                        <div class="gallery-card bg-card aspect-square" data-aos="zoom-in"><img src="assets/images/workshops/Kerman_Tanzanandegi-(4).jpg" alt="Workshop Kerman" class="w-full h-full object-cover gallery-img"></div>
-                        <div class="gallery-card bg-card aspect-square" data-aos="zoom-in"><img src="assets/images/workshops/Kerman_Tanzanandegi-(5).jpg" alt="Workshop Kerman" class="w-full h-full object-cover gallery-img"></div>
-                    </div>
+            <!-- 1. 2D Satirical Animation (6 Images) -->
+            <div class="mb-14">
+                <div class="flex flex-wrap items-center justify-between mb-6" data-aos="fade-right">
+                    <h3 class="text-xl font-bold text-primary"><i class="fas fa-Bezier-curve mr-2"></i> 2D Satirical Animation Productions (1397 SH / 2018)</h3>
+                    <span class="text-xs font-mono text-gray-400">6 Archival Frames (Landscape &amp; Portrait)</span>
                 </div>
-
-                <div>
-                    <h3 class="text-xl font-bold text-primary mb-6" data-aos="fade-right">Behind the Scenes</h3>
-                    <div class="grid grid-cols-2 gap-4">
-                        <div class="gallery-card bg-card aspect-square" data-aos="zoom-in">
-                            <img src="assets/images/behind-scenes/SamDarSad_Behind-the-Scenes.jpg" alt="Sam Dar-sad Set" class="w-full h-full object-cover gallery-img">
-                            <div class="absolute bottom-0 w-full bg-black/70 text-xs text-white p-2">Sam Dar-sad Set</div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- 2D (1) - 395x569 -->
+                    <div class="gallery-card bg-card flex flex-col justify-between" onclick="openLightbox('assets/images/animation/2D_Animation-(1).jpg', '2D Satirical Animation Sample (1397 SH / 2018) — Dimensions: 395×569')" data-aos="zoom-in">
+                        <div class="h-64 bg-black/40 flex items-center justify-center overflow-hidden">
+                            <img src="assets/images/animation/2D_Animation-(1).jpg" alt="2D Animation 1" class="h-full w-auto object-contain gallery-img">
                         </div>
-                        <div class="gallery-card bg-card aspect-square" data-aos="zoom-in">
-                            <img src="assets/images/behind-scenes/Moazzeni_camera.jpg" alt="Camera Setup" class="w-full h-full object-cover gallery-img">
-                            <div class="absolute bottom-0 w-full bg-black/70 text-xs text-white p-2">Camera Operations</div>
+                        <div class="p-3 bg-card border-t border-gray-800 flex justify-between items-center text-xs">
+                            <span class="text-gray-200 font-medium">2D Comedy Animation (Frame 1)</span>
+                            <span class="font-mono text-primary">1397 SH &bull; 395&times;569</span>
                         </div>
                     </div>
+                    <!-- 2D (2) -->
+                    <div class="gallery-card bg-card flex flex-col justify-between" onclick="openLightbox('assets/images/animation/2D_Animation-(2).jpg', 'Newly Added 2D Satirical Animation Artwork')" data-aos="zoom-in">
+                        <div class="h-64 bg-black/40 flex items-center justify-center overflow-hidden">
+                            <img src="assets/images/animation/2D_Animation-(2).jpg" alt="2D Animation 2" class="w-full h-full object-cover gallery-img">
+                        </div>
+                        <div class="p-3 bg-card border-t border-gray-800 flex justify-between items-center text-xs">
+                            <span class="text-gray-200 font-medium">2D Comedy Animation (Frame 2)</span>
+                            <span class="font-mono text-primary">2D Satirical Collection</span>
+                        </div>
+                    </div>
+                    <!-- 2D (3) - 1280x720 -->
+                    <div class="gallery-card bg-card flex flex-col justify-between" onclick="openLightbox('assets/images/animation/2D_Animation-(3).jpg', '2D Satirical Animation Sample (1397 SH / 2018) — Dimensions: 1280×720')" data-aos="zoom-in">
+                        <div class="h-64 bg-black/40 flex items-center justify-center overflow-hidden">
+                            <img src="assets/images/animation/2D_Animation-(3).jpg" alt="2D Animation 3" class="w-full h-full object-cover gallery-img">
+                        </div>
+                        <div class="p-3 bg-card border-t border-gray-800 flex justify-between items-center text-xs">
+                            <span class="text-gray-200 font-medium">2D Comedy Animation (Frame 3)</span>
+                            <span class="font-mono text-primary">1397 SH &bull; 1280&times;720</span>
+                        </div>
+                    </div>
+                    <!-- 2D (4) - 395x569 -->
+                    <div class="gallery-card bg-card flex flex-col justify-between" onclick="openLightbox('assets/images/animation/2D_Animation-(4).jpg', '2D Satirical Animation Sample (1397 SH / 2018) — Dimensions: 395×569')" data-aos="zoom-in">
+                        <div class="h-64 bg-black/40 flex items-center justify-center overflow-hidden">
+                            <img src="assets/images/animation/2D_Animation-(4).jpg" alt="2D Animation 4" class="h-full w-auto object-contain gallery-img">
+                        </div>
+                        <div class="p-3 bg-card border-t border-gray-800 flex justify-between items-center text-xs">
+                            <span class="text-gray-200 font-medium">2D Comedy Animation (Frame 4)</span>
+                            <span class="font-mono text-primary">1397 SH &bull; 395&times;569</span>
+                        </div>
+                    </div>
+                    <!-- 2D (5) - 1280x720 -->
+                    <div class="gallery-card bg-card flex flex-col justify-between" onclick="openLightbox('assets/images/animation/2D_Animation-(5).jpg', '2D Satirical Animation Sample (1397 SH / 2018) — Dimensions: 1280×720')" data-aos="zoom-in">
+                        <div class="h-64 bg-black/40 flex items-center justify-center overflow-hidden">
+                            <img src="assets/images/animation/2D_Animation-(5).jpg" alt="2D Animation 5" class="w-full h-full object-cover gallery-img">
+                        </div>
+                        <div class="p-3 bg-card border-t border-gray-800 flex justify-between items-center text-xs">
+                            <span class="text-gray-200 font-medium">2D Comedy Animation (Frame 5)</span>
+                            <span class="font-mono text-primary">1397 SH &bull; 1280&times;720</span>
+                        </div>
+                    </div>
+                    <!-- 2D (6) - 1280x720 -->
+                    <div class="gallery-card bg-card flex flex-col justify-between" onclick="openLightbox('assets/images/animation/2D_Animation-(6).jpg', '2D Satirical Animation Sample (1397 SH / 2018) — Dimensions: 1280×720')" data-aos="zoom-in">
+                        <div class="h-64 bg-black/40 flex items-center justify-center overflow-hidden">
+                            <img src="assets/images/animation/2D_Animation-(6).jpg" alt="2D Animation 6" class="w-full h-full object-cover gallery-img">
+                        </div>
+                        <div class="p-3 bg-card border-t border-gray-800 flex justify-between items-center text-xs">
+                            <span class="text-gray-200 font-medium">2D Comedy Animation (Frame 6)</span>
+                            <span class="font-mono text-primary">1397 SH &bull; 1280&times;720</span>
+                        </div>
+                    </div>
                 </div>
             </div>
-            
+
+            <!-- 2. 3D Animation: Strange and Peculiar Objects (2 Images) -->
+            <div class="mb-14">
+                <div class="flex flex-wrap items-center justify-between mb-6" data-aos="fade-right">
+                    <h3 class="text-xl font-bold text-primary"><i class="fas fa-cube mr-2"></i> 3D Animation: "Strange and Peculiar Objects" (1394 SH / 2015)</h3>
+                    <span class="text-xs font-mono text-gray-400">Final 3D Renders (1280&times;720) &bull; Ideation, Producer, Director, Layout &amp; Animator</span>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="gallery-card bg-card" onclick="openLightbox('assets/images/animation/3D_Animation-(1).jpg', 'Final Render from 3D Short Animation «Strange and Peculiar Objects» (اشیای عجیب‌وغریب) — 1394 SH (2015), 1280×720')" data-aos="zoom-in">
+                        <div class="aspect-video overflow-hidden">
+                            <img src="assets/images/animation/3D_Animation-(1).jpg" alt="Strange and Peculiar Objects 3D Render 1" class="w-full h-full object-cover gallery-img">
+                        </div>
+                        <div class="p-3 bg-card border-t border-gray-800 flex justify-between items-center text-xs">
+                            <span class="text-gray-200 font-medium">Final Render 01 — "Strange and Peculiar Objects"</span>
+                            <span class="font-mono text-primary">1394 SH &bull; 1280&times;720</span>
+                        </div>
+                    </div>
+                    <div class="gallery-card bg-card" onclick="openLightbox('assets/images/animation/3D_Animation-(2).jpg', 'Final Render from 3D Short Animation «Strange and Peculiar Objects» (اشیای عجیب‌وغریب) — 1394 SH (2015), 1280×720')" data-aos="zoom-in">
+                        <div class="aspect-video overflow-hidden">
+                            <img src="assets/images/animation/3D_Animation-(2).jpg" alt="Strange and Peculiar Objects 3D Render 2" class="w-full h-full object-cover gallery-img">
+                        </div>
+                        <div class="p-3 bg-card border-t border-gray-800 flex justify-between items-center text-xs">
+                            <span class="text-gray-200 font-medium">Final Render 02 — "Strange and Peculiar Objects"</span>
+                            <span class="font-mono text-primary">1394 SH &bull; 1280&times;720</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. Kerman Tanzanandegi Workshops (All 5 Images including #3!) -->
+            <div class="mb-14">
+                <div class="flex flex-wrap items-center justify-between mb-6" data-aos="fade-right">
+                    <h3 class="text-xl font-bold text-primary"><i class="fas fa-chalkboard-teacher mr-2"></i> Tanzanandegi University Workshops in Kerman (1401 SH / 2022)</h3>
+                    <span class="text-xs font-mono text-gray-400">All 5 Workshop Photographs (Part of the 5-University Tour: Kerman, Gorgan, Zanjan, Shahrekord, Qom)</span>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+                    <div class="gallery-card bg-card flex flex-col justify-between" onclick="openLightbox('assets/images/workshops/Kerman_Tanzanandegi-(1).jpg', 'Tanzanandegi Educational Workshop in Kerman (1401 SH / 2022) — Dimensions: 1536×1024')" data-aos="zoom-in">
+                        <div class="h-52 overflow-hidden">
+                            <img src="assets/images/workshops/Kerman_Tanzanandegi-(1).jpg" alt="Kerman Workshop 1" class="w-full h-full object-cover gallery-img">
+                        </div>
+                        <div class="p-2.5 bg-card border-t border-gray-800 text-xs flex justify-between">
+                            <span class="text-gray-300">Kerman Workshop (1)</span>
+                            <span class="font-mono text-primary">1401 SH</span>
+                        </div>
+                    </div>
+                    <div class="gallery-card bg-card flex flex-col justify-between" onclick="openLightbox('assets/images/workshops/Kerman_Tanzanandegi-(2).jpg', 'Tanzanandegi Educational Workshop in Kerman (1401 SH / 2022) — Dimensions: 1600×1067')" data-aos="zoom-in">
+                        <div class="h-52 overflow-hidden">
+                            <img src="assets/images/workshops/Kerman_Tanzanandegi-(2).jpg" alt="Kerman Workshop 2" class="w-full h-full object-cover gallery-img">
+                        </div>
+                        <div class="p-2.5 bg-card border-t border-gray-800 text-xs flex justify-between">
+                            <span class="text-gray-300">Kerman Workshop (2)</span>
+                            <span class="font-mono text-primary">1401 SH</span>
+                        </div>
+                    </div>
+                    <!-- Previously missing Image #3 (1067x1600 portrait) -->
+                    <div class="gallery-card bg-card flex flex-col justify-between" onclick="openLightbox('assets/images/workshops/Kerman_Tanzanandegi-(3).jpg', 'Tanzanandegi Educational Workshop in Kerman (1401 SH / 2022) — Dimensions: 1067×1600')" data-aos="zoom-in">
+                        <div class="h-52 bg-black/40 flex items-center justify-center overflow-hidden">
+                            <img src="assets/images/workshops/Kerman_Tanzanandegi-(3).jpg" alt="Kerman Workshop 3" class="h-full w-auto object-contain gallery-img">
+                        </div>
+                        <div class="p-2.5 bg-card border-t border-gray-800 text-xs flex justify-between">
+                            <span class="text-gray-300">Kerman Workshop (3)</span>
+                            <span class="font-mono text-primary">1401 SH</span>
+                        </div>
+                    </div>
+                    <div class="gallery-card bg-card flex flex-col justify-between" onclick="openLightbox('assets/images/workshops/Kerman_Tanzanandegi-(4).jpg', 'Tanzanandegi Educational Workshop in Kerman (1401 SH / 2022) — Dimensions: 1600×1067')" data-aos="zoom-in">
+                        <div class="h-52 overflow-hidden">
+                            <img src="assets/images/workshops/Kerman_Tanzanandegi-(4).jpg" alt="Kerman Workshop 4" class="w-full h-full object-cover gallery-img">
+                        </div>
+                        <div class="p-2.5 bg-card border-t border-gray-800 text-xs flex justify-between">
+                            <span class="text-gray-300">Kerman Workshop (4)</span>
+                            <span class="font-mono text-primary">1401 SH</span>
+                        </div>
+                    </div>
+                    <div class="gallery-card bg-card flex flex-col justify-between" onclick="openLightbox('assets/images/workshops/Kerman_Tanzanandegi-(5).jpg', 'Tanzanandegi Educational Workshop in Kerman (1401 SH / 2022) — Dimensions: 1600×1067')" data-aos="zoom-in">
+                        <div class="h-52 overflow-hidden">
+                            <img src="assets/images/workshops/Kerman_Tanzanandegi-(5).jpg" alt="Kerman Workshop 5" class="w-full h-full object-cover gallery-img">
+                        </div>
+                        <div class="p-2.5 bg-card border-t border-gray-800 text-xs flex justify-between">
+                            <span class="text-gray-300">Kerman Workshop (5)</span>
+                            <span class="font-mono text-primary">1401 SH</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. Behind the Scenes & Studio Operations (2 Images) -->
+            <div>
+                <div class="flex flex-wrap items-center justify-between mb-6" data-aos="fade-right">
+                    <h3 class="text-xl font-bold text-primary"><i class="fas fa-video mr-2"></i> Behind the Scenes &amp; Studio Cinematography</h3>
+                    <span class="text-xs font-mono text-gray-400">Studio Lighting, Camera Operation &amp; Production Sets (1280&times;1280)</span>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                    <div class="gallery-card bg-card" onclick="openLightbox('assets/images/behind-scenes/SamDarSad_Behind-the-Scenes.jpg', 'Behind the Scenes of the «Sam Dar-sad» Comedy Series (1401–1403 SH / 2022–2025) — Dimensions: 1280×1280')" data-aos="zoom-in">
+                        <div class="aspect-square overflow-hidden">
+                            <img src="assets/images/behind-scenes/SamDarSad_Behind-the-Scenes.jpg" alt="Sam Dar-sad Behind the Scenes" class="w-full h-full object-cover gallery-img">
+                        </div>
+                        <div class="p-4 bg-card border-t border-gray-800 flex justify-between items-center text-xs">
+                            <span class="text-white font-medium">Behind the Scenes: "Sam Dar-sad" Comedy Series</span>
+                            <span class="font-mono text-primary">1401–1403 SH &bull; 1280&times;1280</span>
+                        </div>
+                    </div>
+                    <div class="gallery-card bg-card" onclick="openLightbox('assets/images/behind-scenes/Moazzeni_camera.jpg', 'Ali Asghar Moazzeni Working with Digital Studio Camera Equipment — Dimensions: 1280×1280')" data-aos="zoom-in">
+                        <div class="aspect-square overflow-hidden">
+                            <img src="assets/images/behind-scenes/Moazzeni_camera.jpg" alt="Ali Asghar Moazzeni Camera Operation" class="w-full h-full object-cover gallery-img">
+                        </div>
+                        <div class="p-4 bg-card border-t border-gray-800 flex justify-between items-center text-xs">
+                            <span class="text-white font-medium">Studio Production &amp; Digital Camera Operations</span>
+                            <span class="font-mono text-primary">1280&times;1280</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
         </div>
     </section>
 
+    <!-- Lightbox Modal for Full-Resolution Image Viewing -->
+    <div id="lightbox" class="fixed inset-0 z-50 hidden bg-black/90 backdrop-blur-sm flex items-center justify-center p-4" onclick="closeLightbox()">
+        <div class="max-w-5xl w-full flex flex-col items-center" onclick="event.stopPropagation()">
+            <div class="w-full flex justify-end mb-2">
+                <button onclick="closeLightbox()" class="text-gray-300 hover:text-white text-2xl px-3 py-1 bg-gray-800/80 rounded-lg">&times; Close</button>
+            </div>
+            <img id="lightbox-img" src="" alt="Enlarged view" class="max-h-[78vh] w-auto rounded-xl border border-gray-700 shadow-2xl">
+            <p id="lightbox-caption" class="text-gray-200 text-sm font-mono mt-4 text-center bg-card/90 px-4 py-2 rounded-lg border border-gray-700"></p>
+        </div>
+    </div>
+
     <!-- Footer -->
-    <footer class="bg-darker py-8 border-t border-gray-800 text-center">
-        <p class="text-gray-500 font-mono text-sm">&copy; 2026 Ali Asghar Moazzeni.</p>
+    <footer class="bg-dark py-8 border-t border-gray-800 text-center">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <p class="text-gray-500 font-mono text-sm">&copy; 2026 Ali Asghar Moazzeni (Moazeni).</p>
+            <a href="Moazzeni-Academic-CV-EN.pdf" target="_blank" class="text-primary font-mono text-xs hover:underline"><i class="fas fa-file-pdf mr-1"></i> Download Academic CV (PDF)</a>
+        </div>
     </footer>
 
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script>AOS.init({ once: true, offset: 50 });</script>
+    <script>
+        AOS.init({ once: true, offset: 50 });
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+        function openLightbox(src, caption) {
+            document.getElementById('lightbox-img').src = src;
+            document.getElementById('lightbox-caption').textContent = caption;
+            document.getElementById('lightbox').classList.remove('hidden');
+        }
+        function closeLightbox() {
+            document.getElementById('lightbox').classList.add('hidden');
+        }
+    </script>
 </body>
 </html>
