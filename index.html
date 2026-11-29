@@ -1,356 +1,794 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en" data-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ali Asghar Moazzeni (Moazeni) | Media Management Researcher, AI Architect & Comedy Theorist</title>
-    <meta name="description" content="Academic portfolio of Ali Asghar Moazzeni (Moazeni) — PhD Researcher in Media Management, Founder of Bornashid AI (RAG & LLM Systems), and Creator of the Tanzanandegi (Humor-Driving) Comedy Framework.">
-    
-    <!-- Google Fonts: Inter for text, Fira Code for tech accents -->
-    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Ali Asghar Moazzeni | Media Management PhD Researcher, Applied AI &amp; Formal Humor Modeling</title>
+    <meta name="description" content="Academic research portfolio of Ali Asghar Moazzeni — Interdisciplinary PhD Researcher in Media Management (URD), Applied AI Architect (Bornashid Private RAG &amp; Dify/n8n Workflows), and Creator of the Tanzanandegi 6x6 Formal Comedy Framework.">
+    <link rel="canonical" href="https://aamoazzeni.github.io/">
+    <link rel="icon" type="image/png" href="assets/images/logo/Favicon.png">
+
+    <!-- Open Graph Metadata -->
+    <meta property="og:type" content="profile">
+    <meta property="og:site_name" content="Ali Asghar Moazzeni — Academic Portfolio">
+    <meta property="og:title" content="Ali Asghar Moazzeni | Media Management, Applied AI &amp; Formal Humor Modeling">
+    <meta property="og:description" content="Interdisciplinary PhD Researcher bridging Media Management, Applied AI (Private LLMs, RAG &amp; Agentic Workflows), and Formal Narrative &amp; Humor Modeling.">
+    <meta property="og:url" content="https://aamoazzeni.github.io/">
+    <meta property="og:image" content="https://aamoazzeni.github.io/assets/images/profile/AA-Moazzeni-01.jpg">
+
+    <!-- Twitter Card Metadata -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Ali Asghar Moazzeni | Media Management, Applied AI &amp; Formal Humor Modeling">
+    <meta name="twitter:description" content="PhD Researcher in Media Management (URD), Bornashid Private RAG Architect, and Creator of the Tanzanandegi 6x6 Comedy Framework.">
+    <meta name="twitter:image" content="https://aamoazzeni.github.io/assets/images/profile/AA-Moazzeni-01.jpg">
+
+    <!-- Fonts (Preconnected; can be swapped to local assets/fonts/ woff2 files at any time) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Prevent theme flash before paint -->
     <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: { sans: ['Inter', 'sans-serif'], mono: ['Fira Code', 'monospace'] },
-                    colors: { primary: '#0ea5e9', accent: '#6366f1', dark: '#0f172a', darker: '#0b0f19', card: '#1e293b' }
+        (function () {
+            try {
+                var saved = localStorage.getItem("moazzeni-theme");
+                if (saved === "light" || saved === "dark") {
+                    document.documentElement.setAttribute("data-theme", saved);
                 }
-            }
-        }
+            } catch (e) {}
+        })();
     </script>
 
-    <!-- AOS Animation Library CSS -->
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    
-    <!-- FontAwesome for Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Local Self-Hosted Stylesheet -->
+    <link rel="stylesheet" href="assets/css/styles.css">
 
-    <style>
-        body { background-color: #0b0f19; color: #e2e8f0; }
-        .glass-nav { background: rgba(15, 23, 42, 0.85); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(255,255,255,0.06); }
-        .glow-image { box-shadow: 0 0 40px rgba(14, 165, 233, 0.25); border: 2px solid rgba(14, 165, 233, 0.45); }
-        .text-gradient { background: linear-gradient(to right, #38bdf8, #818cf8); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
-        .card-hover { transition: all 0.3s ease; border: 1px solid rgba(255,255,255,0.06); }
-        .card-hover:hover { transform: translateY(-5px); border-color: rgba(14, 165, 233, 0.5); box-shadow: 0 12px 32px rgba(0,0,0,0.5); }
-        .bg-grid-pattern { background-image: radial-gradient(rgba(14, 165, 233, 0.12) 1px, transparent 1px); background-size: 28px 28px; }
-    </style>
+    <!-- Structured Data (JSON-LD: Person & Featured ScholarlyArticle) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "Person",
+                "@id": "https://aamoazzeni.github.io/#person",
+                "name": "Ali Asghar Moazzeni",
+                "alternateName": "Ali Asghar Moazeni",
+                "url": "https://aamoazzeni.github.io/",
+                "image": "https://aamoazzeni.github.io/assets/images/profile/AA-Moazzeni-01.jpg",
+                "email": "mailto:a.moazzeni@urd.ac.ir",
+                "telephone": "+98-919-295-8992",
+                "jobTitle": "PhD Researcher in Media Management & Applied AI Systems Architect",
+                "description": "Interdisciplinary PhD Researcher bridging Media Management, Applied AI (Private LLMs, RAG & Agentic Workflows), and Formal Narrative & Humor Modeling.",
+                "affiliation": {
+                    "@type": "CollegeOrUniversity",
+                    "name": "University of Religions and Denominations (URD)",
+                    "address": {
+                        "@type": "PostalAddress",
+                        "addressLocality": "Qom",
+                        "addressCountry": "IR"
+                    }
+                },
+                "knowsAbout": [
+                    "Media Management",
+                    "Television Comedy Management",
+                    "Formal Humor Modeling",
+                    "Narratology",
+                    "Retrieval-Augmented Generation (RAG)",
+                    "Applied Artificial Intelligence",
+                    "Workflow Automation (Dify and n8n)",
+                    "Digital Humanities"
+                ],
+                "sameAs": [
+                    "https://orcid.org/0009-0007-1373-3245",
+                    "https://scholar.google.com/citations?user=LuXP1mkAAAAJ&hl=en",
+                    "https://www.linkedin.com/in/ali-asghar-moazzeni"
+                ],
+                "mainEntityOfPage": "https://aamoazzeni.github.io/"
+            },
+            {
+                "@type": "WebSite",
+                "@id": "https://aamoazzeni.github.io/#website",
+                "url": "https://aamoazzeni.github.io/",
+                "name": "Ali Asghar Moazzeni — Academic & Research Portfolio",
+                "about": {
+                    "@id": "https://aamoazzeni.github.io/#person"
+                },
+                "hasPart": [
+                    {
+                        "@type": "WebPage",
+                        "name": "Overview",
+                        "url": "https://aamoazzeni.github.io/"
+                    },
+                    {
+                        "@type": "WebPage",
+                        "name": "Research & CV",
+                        "url": "https://aamoazzeni.github.io/academic.html"
+                    },
+                    {
+                        "@type": "WebPage",
+                        "name": "AI & Systems",
+                        "url": "https://aamoazzeni.github.io/bornashid.html"
+                    },
+                    {
+                        "@type": "WebPage",
+                        "name": "Research-Creation & Media",
+                        "url": "https://aamoazzeni.github.io/portfolio.html"
+                    }
+                ]
+            },
+            {
+                "@type": "ScholarlyArticle",
+                "@id": "https://doi.org/10.22083/scsj.2026.561053.1340",
+                "headline": "A Systematic Review of Humor Research in Iran",
+                "author": [
+                    {
+                        "@id": "https://aamoazzeni.github.io/#person"
+                    },
+                    {
+                        "@type": "Person",
+                        "name": "Hassan Bashir"
+                    }
+                ],
+                "datePublished": "2026",
+                "isPartOf": {
+                    "@type": "Periodical",
+                    "name": "Strategic Cultural Studies Journal (Motale'at-e Rahbordi-ye Farhang)"
+                },
+                "volumeNumber": "6",
+                "issueNumber": "3",
+                "pagination": "303-331",
+                "inLanguage": "fa",
+                "identifier": "https://doi.org/10.22083/scsj.2026.561053.1340",
+                "sameAs": "https://doi.org/10.22083/scsj.2026.561053.1340"
+            }
+        ]
+    }
+    </script>
 </head>
-<body class="antialiased selection:bg-primary selection:text-white">
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
 
     <!-- Navigation Bar -->
-    <nav class="fixed w-full z-50 glass-nav transition-all duration-300">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex items-center justify-between h-20">
-                <div class="flex-shrink-0 font-mono font-bold text-xl text-white tracking-tighter">
-                    <a href="index.html"><span class="text-primary">&lt;</span>MOAZZENI<span class="text-primary">/&gt;</span></a>
-                </div>
-                
-                <!-- Desktop Nav -->
-                <div class="hidden md:block">
-                    <div class="ml-10 flex items-center space-x-6">
-                        <a href="index.html" class="text-primary px-3 py-2 rounded-md text-sm font-semibold">Home</a>
-                        <a href="academic.html" class="text-gray-300 hover:text-white transition px-3 py-2 rounded-md text-sm font-medium">Academic CV</a>
-                        <a href="portfolio.html" class="text-gray-300 hover:text-white transition px-3 py-2 rounded-md text-sm font-medium">Creative &amp; Tanzanandegi</a>
-                        <a href="bornashid.html" class="text-gray-300 hover:text-white transition px-3 py-2 rounded-md text-sm font-medium">AI &amp; Bornashid</a>
-                        <a href="Moazzeni-Academic-CV-EN.pdf" target="_blank" class="bg-primary/15 hover:bg-primary/30 text-primary border border-primary/40 px-4 py-2 rounded-lg text-xs font-mono font-semibold transition flex items-center">
-                            <i class="fas fa-file-pdf mr-2"></i> CV (PDF)
-                        </a>
-                    </div>
-                </div>
+    <header class="site-header">
+        <div class="container">
+            <div class="nav-inner">
+                <a href="index.html" class="brand-link" aria-label="Ali Asghar Moazzeni — Home">
+                    <span class="brand-logo-frame">
+                        <img src="assets/images/logo/moazzeni-logo-dark.svg" alt="Ali Asghar Moazzeni monogram logo" width="34" height="34" class="brand-logo">
+                    </span>
+                    <span class="brand-text">
+                        <span class="brand-name">A. A. Moazzeni</span>
+                        <span class="brand-sub">Media &bull; AI &bull; Humor</span>
+                    </span>
+                </a>
 
-                <!-- Mobile Menu Button -->
-                <div class="md:hidden">
-                    <button id="mobile-menu-btn" class="text-gray-300 hover:text-white focus:outline-none p-2">
-                        <i class="fas fa-bars text-2xl"></i>
+                <!-- Desktop Navigation -->
+                <nav class="nav-desktop" aria-label="Primary navigation">
+                    <a href="index.html" class="nav-link is-active" aria-current="page">Overview</a>
+                    <a href="academic.html" class="nav-link">Research &amp; CV</a>
+                    <a href="bornashid.html" class="nav-link">AI &amp; Systems</a>
+                    <a href="portfolio.html" class="nav-link">Research-Creation &amp; Media</a>
+                </nav>
+
+                <!-- Utility Actions -->
+                <div class="nav-actions">
+                    <button id="theme-toggle" type="button" class="theme-toggle" aria-label="Switch to light mode" aria-pressed="false">
+                        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <circle cx="12" cy="12" r="4"></circle>
+                            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+                        </svg>
+                        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                        </svg>
+                    </button>
+
+                    <a href="Moazzeni-Academic-CV-EN.pdf" target="_blank" rel="noopener noreferrer" class="nav-cv-btn" title="Preview Academic CV (PDF)">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                            <polyline points="14 2 14 8 20 8"></polyline>
+                            <line x1="16" y1="13" x2="8" y2="13"></line>
+                            <line x1="16" y1="17" x2="8" y2="17"></line>
+                        </svg>
+                        <span>CV (PDF)</span>
+                    </a>
+
+                    <button id="mobile-menu-btn" type="button" class="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+                        <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <line x1="3" y1="6" x2="21" y2="6"></line>
+                            <line x1="3" y1="12" x2="21" y2="12"></line>
+                            <line x1="3" y1="18" x2="21" y2="18"></line>
+                        </svg>
                     </button>
                 </div>
             </div>
         </div>
 
         <!-- Mobile Menu Drawer -->
-        <div id="mobile-menu" class="hidden md:hidden bg-dark border-b border-gray-800 px-4 pt-2 pb-6 space-y-2">
-            <a href="index.html" class="block text-primary px-3 py-2 rounded-md text-base font-semibold">Home</a>
-            <a href="academic.html" class="block text-gray-300 hover:text-white px-3 py-2 rounded-md text-base font-medium">Academic CV</a>
-            <a href="portfolio.html" class="block text-gray-300 hover:text-white px-3 py-2 rounded-md text-base font-medium">Creative &amp; Tanzanandegi</a>
-            <a href="bornashid.html" class="block text-gray-300 hover:text-white px-3 py-2 rounded-md text-base font-medium">AI &amp; Bornashid</a>
-            <a href="Moazzeni-Academic-CV-EN.pdf" target="_blank" class="inline-flex items-center mt-2 bg-primary text-white px-4 py-2 rounded-lg text-sm font-medium">
-                <i class="fas fa-file-pdf mr-2"></i> Download Academic CV (PDF)
-            </a>
-        </div>
-    </nav>
+        <nav id="mobile-menu" class="mobile-drawer" aria-label="Mobile navigation">
+            <div class="mobile-nav-list">
+                <a href="index.html" class="mobile-nav-link is-active" aria-current="page">Overview</a>
+                <a href="academic.html" class="mobile-nav-link">Research &amp; CV</a>
+                <a href="bornashid.html" class="mobile-nav-link">AI &amp; Systems</a>
+                <a href="portfolio.html" class="mobile-nav-link">Research-Creation &amp; Media</a>
+                <a href="Moazzeni-Academic-CV-EN.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" style="margin-top: 0.5rem;">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                        <polyline points="14 2 14 8 20 8"></polyline>
+                    </svg>
+                    <span>Preview Academic CV (PDF)</span>
+                </a>
+            </div>
+        </nav>
+    </header>
 
-    <!-- Hero Section -->
-    <section class="relative pt-32 pb-16 lg:pt-44 lg:pb-24 overflow-hidden bg-grid-pattern">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-                
-                <!-- Text Content -->
-                <div class="lg:col-span-7" data-aos="fade-right" data-aos-duration="1000">
-                    <div class="inline-flex flex-wrap items-center gap-2 px-3 py-1.5 rounded-full bg-blue-900/30 border border-blue-800/50 text-blue-400 text-xs font-mono mb-6">
-                        <span class="w-2 h-2 rounded-full bg-blue-400 animate-pulse"></span>
-                        <span>PhD Researcher in Media Management &bull; Exempt from Comprehensive Exam &bull; AI Systems Architect</span>
-                    </div>
-                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight mb-3">
-                        Ali Asghar <span class="text-gradient">Moazzeni</span>
-                    </h1>
-                    <p class="text-xs font-mono text-gray-500 mb-5">Also published / indexed as: Ali Asghar Moazeni &bull; University of Religions and Denominations (URD), Qom, Iran</p>
-                    
-                    <p class="text-lg sm:text-xl text-gray-300 mb-6 font-light leading-relaxed">
-                        Bridging <strong class="text-white font-semibold">Television Comedy Management</strong>, systematic <strong class="text-white font-semibold">Humor Engineering (Tanzanandegi)</strong>, and enterprise <strong class="text-white font-semibold">RAG &amp; Generative AI Architectures (Bornashid)</strong>.
-                    </p>
-
-                    <div class="bg-card/80 border border-gray-800 rounded-xl p-4 mb-8 text-sm text-gray-300 space-y-1.5">
-                        <div class="flex items-start gap-2">
-                            <i class="fas fa-university text-primary mt-1"></i>
-                            <span><strong class="text-white">Doctoral Dissertation:</strong> <em>"A Comedy Management Model for IRIB Comedy Series: From the Current State to the Desired State"</em> (Supervisor: Prof. Hassan Bashir).</span>
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-grid">
+                    <!-- Left: Research Agenda & Academic Standing -->
+                    <div>
+                        <div class="status-pill">
+                            <span class="status-dot" aria-hidden="true"></span>
+                            <span>PhD Researcher in Media Management &bull; Applied AI &amp; Formal Humor Modeling</span>
                         </div>
-                        <div class="flex items-start gap-2">
-                            <i class="fas fa-award text-primary mt-1"></i>
-                            <span><strong class="text-white">Academic Standing:</strong> GPA 18.00/20.00 &mdash; Granted official exemption from the PhD comprehensive exam via Grade-B peer-reviewed journal publication.</span>
-                        </div>
-                    </div>
-                    
-                    <div class="flex flex-wrap gap-3 mb-8">
-                        <a href="academic.html" class="bg-primary hover:bg-blue-600 text-white px-6 py-3 rounded-lg font-medium transition duration-300 shadow-lg shadow-blue-500/25 flex items-center">
-                            <i class="fas fa-graduation-cap mr-2"></i> Academic Profile
-                        </a>
-                        <a href="Moazzeni-Academic-CV-EN.pdf" target="_blank" class="bg-card hover:bg-gray-800 border border-primary/50 text-primary hover:text-white px-6 py-3 rounded-lg font-medium transition duration-300 flex items-center">
-                            <i class="fas fa-file-download mr-2"></i> Download CV (PDF)
-                        </a>
-                        <a href="bornashid.html" class="bg-card hover:bg-gray-800 border border-gray-700 text-gray-200 px-5 py-3 rounded-lg font-medium transition duration-300 flex items-center">
-                            <i class="fas fa-microchip mr-2 text-primary"></i> Bornashid AI
-                        </a>
-                        <a href="portfolio.html" class="bg-card hover:bg-gray-800 border border-gray-700 text-gray-200 px-5 py-3 rounded-lg font-medium transition duration-300 flex items-center">
-                            <i class="fas fa-film mr-2 text-primary"></i> Tanzanandegi &amp; Media
-                        </a>
-                    </div>
 
-                    <!-- Contact & Academic Identifiers -->
-                    <div class="flex flex-wrap items-center gap-6 pt-4 border-t border-gray-800/80 text-sm text-gray-400">
-                        <a href="mailto:a.moazzeni@urd.ac.ir" class="hover:text-primary transition flex items-center gap-2">
-                            <i class="fas fa-envelope text-primary"></i> a.moazzeni@urd.ac.ir
-                        </a>
-                        <a href="tel:+989192958992" class="hover:text-primary transition flex items-center gap-2">
-                            <i class="fas fa-phone text-primary"></i> +98 919 295 8992
-                        </a>
-                        <div class="flex items-center space-x-5 text-xl">
-                            <a href="https://orcid.org/0009-0007-1373-3245" target="_blank" title="ORCID: 0009-0007-1373-3245" class="hover:text-primary transition"><i class="fab fa-orcid"></i></a>
-                            <a href="https://scholar.google.com/citations?user=LuXP1mkAAAAJ&hl=en" target="_blank" title="Google Scholar" class="hover:text-primary transition"><i class="fas fa-graduation-cap"></i></a>
-                            <a href="https://www.linkedin.com/in/ali-asghar-moazzeni" target="_blank" title="LinkedIn" class="hover:text-primary transition"><i class="fab fa-linkedin"></i></a>
-                        </div>
-                    </div>
-                </div>
+                        <h1 class="hero-title">
+                            Ali Asghar <span class="text-gradient">Moazzeni</span>
+                        </h1>
+                        <p class="hero-affiliation">
+                            Faculty of Social Sciences, University of Religions and Denominations (URD), Qom, Iran &bull; PhD Student in Media Management (Sep 2024 – Present)
+                        </p>
 
-                <!-- Profile Image & Quick Identity Card -->
-                <div class="lg:col-span-5 relative" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
-                    <div class="absolute inset-0 bg-primary/20 rounded-full blur-3xl filter transform scale-105"></div>
-                    <div class="relative z-10 mx-auto max-w-sm">
-                        <img src="assets/images/profile/AA-Moazzeni-01.jpg" alt="Ali Asghar Moazzeni (512x768)" class="w-full h-auto rounded-2xl glow-image object-cover">
-                        <div class="mt-4 bg-card/90 backdrop-blur border border-gray-700/80 rounded-xl p-4 shadow-xl">
-                            <div class="flex items-center justify-between text-xs font-mono text-gray-400 mb-1">
-                                <span>ORCID iD</span>
-                                <a href="https://orcid.org/0009-0007-1373-3245" target="_blank" class="text-primary hover:underline">0009-0007-1373-3245</a>
+                        <p class="hero-agenda">
+                            Interdisciplinary PhD Researcher bridging <strong>Media Management</strong>, <strong>Applied AI (Private LLMs, RAG &amp; Agentic Workflows)</strong>, and <strong>Formal Narrative &amp; Humor Modeling</strong> &mdash; uniting empirical comedy engineering (<em>Tanzanandegi</em>) with domain-grounded AI architectures (<em>Bornashid</em>).
+                        </p>
+
+                        <div class="standing-box">
+                            <div class="standing-row">
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                                    <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                                </svg>
+                                <div>
+                                    <strong>Doctoral Dissertation (Preliminary Proposal Approved; Detailed Proposal Pending):</strong>
+                                    <em>"A Comedy Management Model for IRIB Comedy Series: From the Current State to the Desired State"</em> (Supervisor: Prof. Hassan Bashir, Imam Sadiq University &bull; Expected Defense: 2027–2028).
+                                </div>
                             </div>
-                            <div class="flex items-center justify-between text-xs font-mono text-gray-400">
-                                <span>Latest DOI</span>
-                                <a href="https://doi.org/10.22083/scsj.2026.561053.1340" target="_blank" class="text-primary hover:underline">10.22083/scsj.2026.561053.1340</a>
+                            <div class="standing-row">
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <circle cx="12" cy="8" r="6"></circle>
+                                    <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+                                </svg>
+                                <div>
+                                    <strong>Academic Standing:</strong> PhD GPA <strong>18.00 / 20.00</strong> &mdash; Granted official exemption from the PhD comprehensive exam based on Grade-B peer-reviewed journal publication and 18.00 GPA.
+                                </div>
                             </div>
                         </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- Quantitative Academic & Professional Impact Bar -->
-    <section class="py-10 bg-dark border-y border-gray-800">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6 text-center">
-                <div class="p-4 rounded-xl bg-card/50 border border-gray-800" data-aos="fade-up">
-                    <div class="text-3xl font-extrabold text-primary font-mono">18.00<span class="text-lg text-gray-400">/20</span></div>
-                    <div class="text-xs text-gray-300 mt-1 font-medium">PhD GPA &amp; Exam Exemption</div>
-                </div>
-                <div class="p-4 rounded-xl bg-card/50 border border-gray-800" data-aos="fade-up" data-aos-delay="50">
-                    <div class="text-3xl font-extrabold text-primary font-mono">87</div>
-                    <div class="text-xs text-gray-300 mt-1 font-medium">Humor Studies Analyzed (Systematic Review)</div>
-                </div>
-                <div class="p-4 rounded-xl bg-card/50 border border-gray-800" data-aos="fade-up" data-aos-delay="100">
-                    <div class="text-3xl font-extrabold text-primary font-mono">6&times;6</div>
-                    <div class="text-xs text-gray-300 mt-1 font-medium">Tanzanandegi Comedy Matrix (91 Lessons)</div>
-                </div>
-                <div class="p-4 rounded-xl bg-card/50 border border-gray-800" data-aos="fade-up" data-aos-delay="150">
-                    <div class="text-3xl font-extrabold text-primary font-mono">120+</div>
-                    <div class="text-xs text-gray-300 mt-1 font-medium">Comedy &amp; Animation Episodes Produced</div>
-                </div>
-                <div class="p-4 rounded-xl bg-card/50 border border-gray-800" data-aos="fade-up" data-aos-delay="200">
-                    <div class="text-3xl font-extrabold text-primary font-mono">45K+</div>
-                    <div class="text-xs text-gray-300 mt-1 font-medium">Audience Managed (Moazeniom &amp; Tanzmedia)</div>
-                </div>
-                <div class="p-4 rounded-xl bg-card/50 border border-gray-800" data-aos="fade-up" data-aos-delay="250">
-                    <div class="text-3xl font-extrabold text-primary font-mono">RAG+LLM</div>
-                    <div class="text-xs text-gray-300 mt-1 font-medium">Bornashid Cloud AI Platform (Dify + n8n)</div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Core Interdisciplinary Pillars -->
-    <section class="py-20 bg-darker">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16" data-aos="fade-up">
-                <span class="text-xs font-mono uppercase tracking-widest text-primary">Interdisciplinary Research &amp; Practice</span>
-                <h2 class="text-3xl lg:text-4xl font-bold text-white mt-2 mb-4">Three Pillars of Expertise</h2>
-                <p class="text-gray-400 max-w-3xl mx-auto text-sm sm:text-base">
-                    Combining classical humanities and seminary foundations with dramatic literature, empirical comedy engineering, and modern enterprise artificial intelligence.
-                </p>
-                <div class="w-20 h-1 bg-primary mx-auto rounded-full mt-4"></div>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <!-- Card 1: Academic -->
-                <div class="card-hover bg-card p-8 rounded-2xl flex flex-col justify-between" data-aos="fade-up" data-aos-delay="100">
-                    <div>
-                        <div class="w-14 h-14 bg-blue-900/50 rounded-xl flex items-center justify-center text-primary text-2xl mb-6 border border-primary/30">
-                            <i class="fas fa-book-open"></i>
+                        <!-- Focused 2 Primary CTAs (CV preview is in Navbar) -->
+                        <div class="hero-cta-group">
+                            <a href="Moazzeni-Academic-CV-EN.pdf" download class="btn btn-primary">
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                    <polyline points="7 10 12 15 17 10"></polyline>
+                                    <line x1="12" y1="15" x2="12" y2="3"></line>
+                                </svg>
+                                <span>Download Academic CV (PDF)</span>
+                            </a>
+                            <a href="#collaboration" class="btn btn-secondary">
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <line x1="2" y1="12" x2="22" y2="12"></line>
+                                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                                </svg>
+                                <span>Research &amp; Collaboration</span>
+                            </a>
                         </div>
-                        <span class="text-xs font-mono text-primary">01 / MEDIA MANAGEMENT &amp; THEORY</span>
-                        <h3 class="text-xl font-bold text-white mt-1 mb-3">Academic Research &amp; Narratology</h3>
-                        <p class="text-gray-400 text-sm leading-relaxed mb-4">
-                            Doctoral research modeling comedy management for IRIB television series under Prof. Hassan Bashir. First and corresponding author of a systematic review of 87 Iranian humor studies (2026). Award-winning MA thesis comparing narrative structure in <em>Contour</em> software and the <em>Hero's Journey</em> at IRIB University.
-                        </p>
-                    </div>
-                    <a href="academic.html" class="text-primary text-sm font-semibold hover:underline flex items-center pt-4 border-t border-gray-800">
-                        Explore Full Academic CV <i class="fas fa-arrow-right ml-2 text-xs"></i>
-                    </a>
-                </div>
 
-                <!-- Card 2: AI -->
-                <div class="card-hover bg-card p-8 rounded-2xl flex flex-col justify-between" data-aos="fade-up" data-aos-delay="200">
-                    <div>
-                        <div class="w-14 h-14 bg-blue-900/50 rounded-xl flex items-center justify-center text-primary text-2xl mb-6 border border-primary/30">
-                            <i class="fas fa-network-wired"></i>
+                        <!-- Academic Contact & Persistent Identifiers -->
+                        <div class="hero-contact-bar">
+                            <a href="mailto:a.moazzeni@urd.ac.ir" class="contact-link contact-link-primary" title="Primary Academic Email">
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                                </svg>
+                                <span>a.moazzeni@urd.ac.ir</span>
+                            </a>
+                            <a href="tel:+989192958992" class="contact-link" title="Mobile / Phone">
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                </svg>
+                                <span>+98 919 295 8992</span>
+                            </a>
+                            <div class="social-links" aria-label="Academic and professional profiles">
+                                <a href="https://orcid.org/0009-0007-1373-3245" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="ORCID Profile: 0009-0007-1373-3245" title="ORCID">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                        <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2Zm-3.65 5.4a.95.95 0 1 1-.95.95.95.95 0 0 1 .95-.95ZM7.6 10h1.5v6.7H7.6Zm3.6 0h3.15c2.55 0 4.05 1.45 4.05 3.35S16.9 16.7 14.35 16.7H11.2Zm1.5 1.3v4.1h1.55c1.75 0 2.6-.8 2.6-2.05s-.85-2.05-2.6-2.05Z"></path>
+                                    </svg>
+                                </a>
+                                <a href="https://scholar.google.com/citations?user=LuXP1mkAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Google Scholar Profile" title="Google Scholar">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                                        <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                                    </svg>
+                                </a>
+                                <a href="https://www.linkedin.com/in/ali-asghar-moazzeni" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn Profile" title="LinkedIn">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                                        <rect x="2" y="9" width="4" height="12"></rect>
+                                        <circle cx="4" cy="4" r="2"></circle>
+                                    </svg>
+                                </a>
+                            </div>
                         </div>
-                        <span class="text-xs font-mono text-primary">02 / APPLIED AI &amp; AUTOMATION</span>
-                        <h3 class="text-xl font-bold text-white mt-1 mb-3">Bornashid AI &amp; RAG Systems</h3>
-                        <p class="text-gray-400 text-sm leading-relaxed mb-4">
-                            Founder and system architect of <strong>Bornashid</strong> (<code class="text-xs text-blue-300">bornashid.ir</code>). Designing private organizational LLM &amp; RAG answering ecosystems powered by cloud-hosted <strong>Dify</strong> and <strong>n8n</strong> workflows, integrated via a custom dual-dashboard WordPress plugin, plus generative video AI and specialized vertical AI advisors.
-                        </p>
                     </div>
-                    <a href="bornashid.html" class="text-primary text-sm font-semibold hover:underline flex items-center pt-4 border-t border-gray-800">
-                        Explore AI Architecture <i class="fas fa-arrow-right ml-2 text-xs"></i>
-                    </a>
-                </div>
 
-                <!-- Card 3: Creative -->
-                <div class="card-hover bg-card p-8 rounded-2xl flex flex-col justify-between" data-aos="fade-up" data-aos-delay="300">
-                    <div>
-                        <div class="w-14 h-14 bg-blue-900/50 rounded-xl flex items-center justify-center text-primary text-2xl mb-6 border border-primary/30">
-                            <i class="fas fa-theater-masks"></i>
+                    <!-- Right: Profile Photo & Persistent Identifiers Card -->
+                    <div class="profile-column">
+                        <div class="profile-glow" aria-hidden="true"></div>
+                        <div class="profile-frame">
+                            <img src="assets/images/profile/AA-Moazzeni-01.jpg"
+                                 alt="Portrait of Ali Asghar Moazzeni, PhD Researcher in Media Management and Applied AI Systems Architect"
+                                 width="512"
+                                 height="768"
+                                 fetchpriority="high"
+                                 class="profile-photo">
+
+                            <div class="identity-card">
+                                <div class="identity-row">
+                                    <span class="identity-label">ORCID iD</span>
+                                    <a href="https://orcid.org/0009-0007-1373-3245" target="_blank" rel="noopener noreferrer" class="identity-value">0009-0007-1373-3245</a>
+                                </div>
+                                <div class="identity-row">
+                                    <span class="identity-label">Latest DOI</span>
+                                    <a href="https://doi.org/10.22083/scsj.2026.561053.1340" target="_blank" rel="noopener noreferrer" class="identity-value">10.22083/scsj.2026.561053.1340</a>
+                                </div>
+                                <div class="identity-note">
+                                    Also indexed in academic databases as <strong>Ali Asghar Moazeni</strong>.
+                                </div>
+                            </div>
                         </div>
-                        <span class="text-xs font-mono text-primary">03 / EMPIRICAL COMEDY &amp; ANIMATION</span>
-                        <h3 class="text-xl font-bold text-white mt-1 mb-3">Tanzanandegi &amp; Media Production</h3>
-                        <p class="text-gray-400 text-sm leading-relaxed mb-4">
-                            Reverse-engineered Iranian and American comedies into the <strong>Tanzanandegi (Humor-Driving)</strong> 6&times;6 framework (91 video lessons; taught at 5 universities). Founder of <em>Mehrab Animation Art-House</em>, lead of <em>Ideh-Negar</em> Screenwriting Group, and creator of <em>Khas-Tani</em>, <em>Sam Dar-sad</em> (100+ episodes), <em>Roohat Shad</em>, <em>Fa-leza</em>, and <em>Alimo</em>.
-                        </p>
                     </div>
-                    <a href="portfolio.html" class="text-primary text-sm font-semibold hover:underline flex items-center pt-4 border-t border-gray-800">
-                        Watch Videos &amp; Portfolio <i class="fas fa-arrow-right ml-2 text-xs"></i>
-                    </a>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Featured Research & Academic Highlights Snapshot -->
-    <section class="py-16 bg-dark border-t border-gray-800">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-                <div class="lg:col-span-8 bg-card p-8 rounded-2xl border border-gray-700" data-aos="fade-right">
-                    <div class="inline-block px-3 py-1 bg-primary/10 text-primary border border-primary/30 rounded-full text-xs font-mono mb-4">
-                        FEATURED PEER-REVIEWED PUBLICATION (GRADE-B JOURNAL)
+        <!-- Balanced Quantitative Impact Bar -->
+        <section class="section-tight section-surface" aria-label="Key academic, AI, and media metrics">
+            <div class="container">
+                <div class="metrics-grid">
+                    <div class="metric-card reveal">
+                        <div class="metric-value">18.00<small>/20</small></div>
+                        <div class="metric-label">PhD GPA &amp; Exam Exemption</div>
+                        <div class="metric-sub">URD Media Management</div>
                     </div>
-                    <h3 class="text-2xl font-bold text-white mb-2">
-                        A Systematic Review of Humor Research in Iran
-                    </h3>
-                    <p class="text-sm text-gray-400 mb-4 font-mono">
-                        Moazzeni, A. A., &amp; Bashir, H. (2026). <em>Strategic Cultural Studies Journal (Motale’at-e Rahbordi-ye Farhang)</em>, Vol. 6, Issue 3 (Serial No. 23), Autumn 1405 SH, pp. 303–331. [In Persian]
+                    <div class="metric-card reveal">
+                        <div class="metric-value">87</div>
+                        <div class="metric-label">Humor Studies Analyzed</div>
+                        <div class="metric-sub">First &amp; Corresponding Author (2026)</div>
+                    </div>
+                    <div class="metric-card reveal">
+                        <div class="metric-value">RAG</div>
+                        <div class="metric-label">Bornashid AI Systems</div>
+                        <div class="metric-sub">Dify + n8n + Private LLMs</div>
+                    </div>
+                    <div class="metric-card reveal">
+                        <div class="metric-value">6&times;6</div>
+                        <div class="metric-label">Tanzanandegi Matrix</div>
+                        <div class="metric-sub">91 Lessons (1–6 min each)</div>
+                    </div>
+                    <div class="metric-card reveal">
+                        <div class="metric-value">120+</div>
+                        <div class="metric-label">Episodes Produced</div>
+                        <div class="metric-sub">Since 2013 (~100 Sam Dar-sad)</div>
+                    </div>
+                    <div class="metric-card reveal">
+                        <div class="metric-value">~45K</div>
+                        <div class="metric-label">Avg Audience (~75K Peak)</div>
+                        <div class="metric-sub">Eitaa: Tanzmedia &rarr; Moazeniom</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive 3-Pillar Convergence Diagram -->
+        <section class="section" aria-labelledby="convergence-heading">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-kicker">Unified Research Agenda</span>
+                    <h2 id="convergence-heading" class="section-title">Interdisciplinary Convergence</h2>
+                    <p class="section-subtitle">
+                        Rather than disconnected skills, my work integrates institutional media strategy, domain-grounded AI architectures, and formal comedy modeling into one coherent research trajectory. Select a domain below to inspect its role.
                     </p>
-                    <p class="text-gray-300 text-sm leading-relaxed mb-6">
-                        As first and corresponding author, conducted a comprehensive bibliometric and thematic analysis of 87 scholarly articles on Iranian humor. The study identified <strong>incongruity theory</strong> as the predominant theoretical lens while revealing significant methodological gaps in quantitative and mixed-methods comedy research—forming the analytical foundation for my doctoral dissertation on IRIB comedy management.
-                    </p>
-                    <div class="flex flex-wrap gap-4">
-                        <a href="https://doi.org/10.22083/scsj.2026.561053.1340" target="_blank" class="inline-flex items-center px-4 py-2 bg-primary hover:bg-blue-600 text-white rounded-lg text-sm font-medium transition">
-                            <i class="fas fa-external-link-alt mr-2"></i> DOI: 10.22083/scsj.2026.561053.1340
-                        </a>
-                        <a href="https://scholar.google.com/citations?user=LuXP1mkAAAAJ&hl=en" target="_blank" class="inline-flex items-center px-4 py-2 bg-darker hover:bg-gray-800 text-gray-300 border border-gray-700 rounded-lg text-sm font-medium transition">
-                            <i class="fas fa-graduation-cap mr-2 text-primary"></i> Google Scholar Profile
-                        </a>
-                    </div>
+                    <div class="section-divider"></div>
                 </div>
 
-                <div class="lg:col-span-4 bg-gradient-to-br from-card to-darker p-8 rounded-2xl border border-gray-800" data-aos="fade-left">
-                    <h4 class="text-lg font-bold text-white mb-4 flex items-center">
-                        <i class="fas fa-globe-americas text-primary mr-2"></i> Academic Collaboration
-                    </h4>
-                    <p class="text-sm text-gray-400 leading-relaxed mb-6">
-                        Open to international visiting scholar positions, doctoral research collaborations, and interdisciplinary projects in <strong>Media Management</strong>, <strong>Humor &amp; Narrative Studies</strong>, and <strong>Applied RAG / Generative AI in Media</strong>.
-                    </p>
-                    <div class="space-y-3 text-xs font-mono text-gray-300">
-                        <div class="flex justify-between border-b border-gray-800 pb-2">
-                            <span class="text-gray-500">Born:</span>
-                            <span>August 1986</span>
+                <div id="convergence-diagram" class="convergence-shell reveal">
+                    <!-- Interactive SVG Diagram + Accessible Tab Controls -->
+                    <div class="diagram-visual">
+                        <svg class="convergence-svg" viewBox="0 0 380 330" role="img" aria-label="Venn diagram showing the convergence of Media Management, Applied AI, and Formal Humor Modeling">
+                            <defs>
+                                <linearGradient id="centerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#38bdf8" />
+                                    <stop offset="100%" stop-color="#818cf8" />
+                                </linearGradient>
+                            </defs>
+
+                            <!-- Node 1: Media Management (Top) -->
+                            <g class="diagram-node" data-target="media" tabindex="0" role="button" aria-label="Inspect Media Management domain">
+                                <circle cx="190" cy="112" r="88" fill="var(--brand-primary)" stroke="var(--brand-primary)" />
+                                <text x="190" y="76" text-anchor="middle" fill="currentColor" font-size="13" font-weight="700" font-family="Inter, sans-serif">Media</text>
+                                <text x="190" y="94" text-anchor="middle" fill="currentColor" font-size="13" font-weight="700" font-family="Inter, sans-serif">Management</text>
+                                <text x="190" y="112" text-anchor="middle" fill="var(--brand-primary)" font-size="10" font-weight="600" font-family="Fira Code, monospace">URD PhD &bull; Policy</text>
+                            </g>
+
+                            <!-- Node 2: Applied AI (Bottom Left) -->
+                            <g class="diagram-node" data-target="ai" tabindex="0" role="button" aria-label="Inspect Applied AI domain">
+                                <circle cx="122" cy="218" r="88" fill="var(--brand-accent)" stroke="var(--brand-accent)" />
+                                <text x="95" y="220" text-anchor="middle" fill="currentColor" font-size="13" font-weight="700" font-family="Inter, sans-serif">Applied AI</text>
+                                <text x="95" y="238" text-anchor="middle" fill="currentColor" font-size="11.5" font-weight="600" font-family="Inter, sans-serif">&amp; RAG Systems</text>
+                                <text x="95" y="256" text-anchor="middle" fill="var(--brand-accent)" font-size="10" font-weight="600" font-family="Fira Code, monospace">Dify + n8n</text>
+                            </g>
+
+                            <!-- Node 3: Formal Humor Modeling (Bottom Right) -->
+                            <g class="diagram-node" data-target="humor" tabindex="0" role="button" aria-label="Inspect Formal Humor Modeling domain">
+                                <circle cx="258" cy="218" r="88" fill="var(--brand-emerald)" stroke="var(--brand-emerald)" />
+                                <text x="285" y="220" text-anchor="middle" fill="currentColor" font-size="13" font-weight="700" font-family="Inter, sans-serif">Formal Humor</text>
+                                <text x="285" y="238" text-anchor="middle" fill="currentColor" font-size="11.5" font-weight="600" font-family="Inter, sans-serif">&amp; Narrative</text>
+                                <text x="285" y="256" text-anchor="middle" fill="var(--brand-emerald)" font-size="10" font-weight="600" font-family="Fira Code, monospace">6x6 Matrix</text>
+                            </g>
+
+                            <!-- Center Node: Unified Convergence -->
+                            <g class="diagram-node is-active" data-target="convergence" tabindex="0" role="button" aria-label="Inspect Unified Research Convergence">
+                                <circle cx="190" cy="180" r="40" fill="url(#centerGrad)" stroke="var(--brand-primary)" />
+                                <text x="190" y="177" text-anchor="middle" fill="currentColor" font-size="11" font-weight="800" font-family="Inter, sans-serif">UNIFIED</text>
+                                <text x="190" y="191" text-anchor="middle" fill="currentColor" font-size="10" font-weight="600" font-family="Fira Code, monospace">AGENDA</text>
+                            </g>
+                        </svg>
+
+                        <div class="diagram-tabs" role="tablist" aria-label="Research convergence domains">
+                            <button type="button" class="diagram-tab" role="tab" id="tab-convergence" aria-selected="true" aria-controls="panel-convergence" data-target="convergence">Unified Core</button>
+                            <button type="button" class="diagram-tab" role="tab" id="tab-media" aria-selected="false" aria-controls="panel-media" data-target="media" tabindex="-1">Media Management</button>
+                            <button type="button" class="diagram-tab" role="tab" id="tab-ai" aria-selected="false" aria-controls="panel-ai" data-target="ai" tabindex="-1">Applied AI</button>
+                            <button type="button" class="diagram-tab" role="tab" id="tab-humor" aria-selected="false" aria-controls="panel-humor" data-target="humor" tabindex="-1">Humor Modeling</button>
                         </div>
-                        <div class="flex justify-between border-b border-gray-800 pb-2">
-                            <span class="text-gray-500">Location:</span>
-                            <span>Qom, Iran</span>
+                    </div>
+
+                    <!-- Dynamic Detail Panels -->
+                    <div>
+                        <div id="panel-convergence" class="diagram-panel" role="tabpanel" aria-labelledby="tab-convergence" data-panel="convergence">
+                            <span class="panel-badge">UNIFIED RESEARCH TRAJECTORY</span>
+                            <h3>Computational Media &amp; Formal Comedy Management</h3>
+                            <p>
+                                My research asks how institutional media organizations can move from ad-hoc creative intuition to systematic, culturally grounded models for comedy production, knowledge retrieval, and audience strategy.
+                            </p>
+                            <ul class="panel-list">
+                                <li><strong>Core Academic Anchor:</strong> Doctoral modeling of IRIB television comedy management, grounded in a systematic review of 87 scholarly humor studies.</li>
+                                <li><strong>Computational &amp; AI Edge:</strong> Domain-grounded RAG, agentic workflow orchestration (<code>Dify + n8n</code>), and generative video pipelines applied to media knowledge and production.</li>
+                                <li><strong>Scholar-Practitioner Validation:</strong> Over a decade of real-world production (120+ episodes since 2013) and formal pedagogical modeling (91 modular lessons).</li>
+                            </ul>
+                            <a href="academic.html" class="btn btn-secondary btn-sm">Inspect Full Research Agenda &rarr;</a>
                         </div>
-                        <div class="flex justify-between border-b border-gray-800 pb-2">
-                            <span class="text-gray-500">Expected PhD Defense:</span>
-                            <span>2027–2028 (12–18 Mos.)</span>
+
+                        <div id="panel-media" class="diagram-panel" role="tabpanel" aria-labelledby="tab-media" data-panel="media" hidden>
+                            <span class="panel-badge">01 / CORE ACADEMIC ANCHOR</span>
+                            <h3>Media Management &amp; Broadcast Comedy Strategy</h3>
+                            <p>
+                                Focused on how broadcast networks govern creative pipelines, editorial standards, and audience reception in serialized television comedy.
+                            </p>
+                            <ul class="panel-list">
+                                <li><strong>Doctoral Dissertation:</strong> Modeling the transition from current to desired comedy management states for IRIB series (Preliminary Proposal Approved; Detailed Proposal Pending).</li>
+                                <li><strong>Bibliometric Foundation:</strong> First and corresponding author of a Grade-B peer-reviewed systematic review mapping 87 Iranian humor studies (<em>Strategic Cultural Studies Journal</em>, Autumn 2026).</li>
+                                <li><strong>Interdisciplinary Humanities Base:</strong> MA in Dramatic Literature/Screenwriting (IRIB University, Award-Winning Thesis), dual BA in Islamic History &amp; Jurisprudence, and Qom Seminary Level 1 textual analysis.</li>
+                            </ul>
+                            <a href="academic.html" class="btn btn-secondary btn-sm">Explore Research &amp; CV &rarr;</a>
                         </div>
-                        <div class="flex justify-between">
-                            <span class="text-gray-500">Languages:</span>
-                            <span>Persian (Native), English (Working)</span>
+
+                        <div id="panel-ai" class="diagram-panel" role="tabpanel" aria-labelledby="tab-ai" data-panel="ai" hidden>
+                            <span class="panel-badge panel-badge-accent">02 / COMPUTATIONAL &amp; APPLIED AI EDGE</span>
+                            <h3>Private RAG, Workflow Orchestration &amp; Media AI</h3>
+                            <p>
+                                Designing practical, domain-grounded AI ecosystems that mitigate hallucination through structured retrieval and integrate cleanly into organizational workflows.
+                            </p>
+                            <ul class="panel-list">
+                                <li><strong>Bornashid Architecture:</strong> Cloud-hosted <code>Dify</code> + <code>n8n</code> orchestration bridged to WordPress via a custom Dual-Dashboard (Admin/Customer) integration plugin.</li>
+                                <li><strong>Transparent Maturity:</strong> Operational RAG assistants and multilingual website add-ons deployed for organizations, with customer portal/billing automation currently in active development.</li>
+                                <li><strong>Digital Humanities &amp; Creative AI:</strong> Exploring Hermeneutic Corpus RAG for specialized textual domains alongside AI-assisted generative video production workflows (2025–present).</li>
+                            </ul>
+                            <a href="bornashid.html" class="btn btn-secondary btn-sm">Explore AI &amp; Systems &rarr;</a>
+                        </div>
+
+                        <div id="panel-humor" class="diagram-panel" role="tabpanel" aria-labelledby="tab-humor" data-panel="humor" hidden>
+                            <span class="panel-badge panel-badge-emerald">03 / SCHOLAR-PRACTITIONER CREDIBILITY</span>
+                            <h3>Formal Humor Modeling &amp; Research-Creation</h3>
+                            <p>
+                                Reverse-engineering comedic structures across Iranian and American productions into formal, teachable taxonomies tested through iterative field production.
+                            </p>
+                            <ul class="panel-list">
+                                <li><strong>Tanzanandegi 6&times;6 Matrix:</strong> Cross-maps 6 parent comedic patterns against 6 narrative/production layers across <strong>91 modular video lessons (1–6 min each, 2022–2023)</strong>.</li>
+                                <li><strong>University Workshops:</strong> Delivered across 5 Iranian universities (Kerman, Gorgan, Zanjan, Shahrekord, Qom) in 2022–2023.</li>
+                                <li><strong>Field Production Track Record:</strong> 120+ comedy and animation episodes produced since 2013 (including ~100 episodes of <em>Sam Dar-sad</em>, 2022–2024) and prior management (2022–2024) of a ~45K-avg / ~75K-peak Eitaa channel.</li>
+                            </ul>
+                            <a href="portfolio.html" class="btn btn-secondary btn-sm">Explore Research-Creation &amp; Media &rarr;</a>
                         </div>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
+
+        <!-- Reviewer Quick-Path Section -->
+        <section class="section-tight section-surface" aria-labelledby="reviewer-path-heading">
+            <div class="container">
+                <div class="section-header reveal" style="margin-bottom: 2.25rem;">
+                    <span class="section-kicker">Reviewer Quick-Path</span>
+                    <h2 id="reviewer-path-heading" class="section-title">Tailored Entry Points for Faculty &amp; Committees</h2>
+                    <p class="section-subtitle">
+                        Reviewing for a visiting scholar invitation, doctoral collaboration, or interdisciplinary lab? Start with the track closest to your department.
+                    </p>
+                </div>
+
+                <div class="quickpath-grid">
+                    <!-- Path 1: Media, Communication & Cultural Studies -->
+                    <article class="quickpath-card reveal">
+                        <div>
+                            <div class="quickpath-head">
+                                <div class="icon-box" aria-hidden="true">
+                                    <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                                        <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3>For Media, Communication &amp; Cultural Studies Faculty</h3>
+                                    <p>
+                                        Inspect the IRIB comedy management doctoral framework, the 87-study systematic review (DOI &amp; citations), comparative narratology (<em>Contour</em> vs. <em>Hero's Journey</em>), and the 6&times;6 <em>Tanzanandegi</em> corpus.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="quickpath-actions">
+                            <a href="academic.html" class="btn btn-primary btn-sm">Research &amp; CV</a>
+                            <a href="portfolio.html" class="btn btn-secondary btn-sm">Research-Creation &amp; Media</a>
+                        </div>
+                    </article>
+
+                    <!-- Path 2: Applied AI & Digital Humanities Labs -->
+                    <article class="quickpath-card reveal">
+                        <div>
+                            <div class="quickpath-head">
+                                <div class="icon-box icon-box-accent" aria-hidden="true">
+                                    <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                                        <rect x="9" y="9" width="6" height="6"></rect>
+                                        <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"></path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3>For Applied AI, Knowledge Systems &amp; Digital Humanities Labs</h3>
+                                    <p>
+                                        Review the <em>Bornashid</em> private RAG &amp; agentic workflow architecture (<code>Dify + n8n</code> + custom WordPress dual-dashboard integration), domain-corpus retrieval use cases, and AI-assisted media production.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="quickpath-actions">
+                            <a href="bornashid.html" class="btn btn-primary btn-sm">AI &amp; Systems</a>
+                            <a href="Moazzeni-Academic-CV-EN.pdf" download class="btn btn-secondary btn-sm">Download CV (PDF)</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Balanced Featured Outputs Across All 3 Pillars -->
+        <section class="section" aria-labelledby="featured-heading">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-kicker">Selected Evidence &amp; Outputs</span>
+                    <h2 id="featured-heading" class="section-title">Three Pillars in Practice</h2>
+                    <p class="section-subtitle">
+                        Concrete scholarly, technical, and research-creation milestones anchoring each dimension of my profile.
+                    </p>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="cards-3">
+                    <!-- Featured 1: Peer-Reviewed Publication -->
+                    <article class="card reveal">
+                        <div>
+                            <div class="icon-box" aria-hidden="true">
+                                <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                    <polyline points="14 2 14 8 20 8"></polyline>
+                                    <line x1="16" y1="13" x2="8" y2="13"></line>
+                                    <line x1="16" y1="17" x2="8" y2="17"></line>
+                                </svg>
+                            </div>
+                            <span class="card-kicker">01 / PEER-REVIEWED RESEARCH (GRADE-B JOURNAL)</span>
+                            <h3>A Systematic Review of Humor Research in Iran</h3>
+                            <p class="card-meta">
+                                Moazzeni, A. A. (First &amp; Corresponding Author), &amp; Bashir, H. (2026). <em>Strategic Cultural Studies Journal</em> (<em>Motale’at-e Rahbordi-ye Farhang</em>), Vol. 6, Issue 3 (No. 23), Autumn 2026, pp. 303–331. [In Persian]
+                            </p>
+                            <p>
+                                Bibliometric and thematic synthesis of <strong>87 scholarly humor studies</strong>, identifying incongruity theory as the dominant paradigm while highlighting quantitative and mixed-methods gaps that frame my doctoral research on IRIB comedy management.
+                            </p>
+                            <div class="pill-list">
+                                <span class="tag-pill">First &amp; Corresponding Author</span>
+                                <span class="tag-pill">87 Studies</span>
+                                <span class="tag-pill">Autumn 2026</span>
+                            </div>
+                        </div>
+                        <div class="featured-actions">
+                            <a href="https://doi.org/10.22083/scsj.2026.561053.1340" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">DOI Record &nearr;</a>
+                            <a href="academic.html" class="btn btn-secondary btn-sm">Full Research &amp; CV</a>
+                        </div>
+                    </article>
+
+                    <!-- Featured 2: Bornashid Applied AI Architecture -->
+                    <article class="card reveal">
+                        <div>
+                            <div class="icon-box icon-box-accent" aria-hidden="true">
+                                <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12" cy="5" r="3"></circle>
+                                    <circle cx="5" cy="19" r="3"></circle>
+                                    <circle cx="19" cy="19" r="3"></circle>
+                                    <line x1="12" y1="8" x2="5" y2="16"></line>
+                                    <line x1="12" y1="8" x2="19" y2="16"></line>
+                                </svg>
+                            </div>
+                            <span class="card-kicker">02 / APPLIED AI &amp; WORKFLOW ARCHITECTURE</span>
+                            <h3>Bornashid Private RAG &amp; Agentic Platform</h3>
+                            <p class="card-meta">
+                                Cloud-hosted <strong>Dify</strong> + <strong>n8n</strong> orchestration &bull; Custom Dual-Dashboard WordPress Plugin &bull; Domain-Grounded Knowledge Retrieval
+                            </p>
+                            <p>
+                                Operational standalone RAG assistants and embeddable multilingual website add-ons deployed for organizations, paired with an in-development customer/admin/billing portal and conceptual vertical RAG use cases (education, organizational leadership, and hermeneutic/textual corpora).
+                            </p>
+                            <div class="pill-list">
+                                <span class="tag-pill">Dify + n8n</span>
+                                <span class="tag-pill">Private RAG</span>
+                                <span class="tag-pill">Dual-Dashboard WP</span>
+                            </div>
+                        </div>
+                        <div class="featured-actions">
+                            <a href="bornashid.html" class="btn btn-primary btn-sm">Inspect Architecture</a>
+                            <a href="https://bornashid.ir" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Live Site (Persian) &nearr;</a>
+                        </div>
+                    </article>
+
+                    <!-- Featured 3: Tanzanandegi & Research-Creation -->
+                    <article class="card reveal">
+                        <div>
+                            <div class="icon-box icon-box-emerald" aria-hidden="true">
+                                <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18"></rect>
+                                    <line x1="7" y1="2" x2="7" y2="22"></line>
+                                    <line x1="17" y1="2" x2="17" y2="22"></line>
+                                    <line x1="2" y1="12" x2="22" y2="12"></line>
+                                </svg>
+                            </div>
+                            <span class="card-kicker">03 / RESEARCH-CREATION &amp; FORMAL COMEDY</span>
+                            <h3>Tanzanandegi 6&times;6 Matrix &amp; Media Production</h3>
+                            <p class="card-meta">
+                                <strong>91 modular video lessons (1–6 min each, 2022–2023)</strong> &bull; 5 University Workshops &bull; 120+ Produced Episodes (Since 2013)
+                            </p>
+                            <p>
+                                Empirical comedy framework reverse-engineered from Iranian and American series and validated across 120+ produced comedy and animation episodes (including ~100 episodes of <em>Sam Dar-sad</em>, 2022–2024) plus a formerly managed channel (2022–2024) on Eitaa, a major Iranian messaging platform (<em>Tanzmedia &rarr; Moazeniom</em>, ~45K avg / ~75K peak).
+                            </p>
+                            <div class="pill-list">
+                                <span class="tag-pill">6&times;6 Matrix</span>
+                                <span class="tag-pill">91 Lessons</span>
+                                <span class="tag-pill">120+ Produced</span>
+                            </div>
+                        </div>
+                        <div class="featured-actions">
+                            <a href="portfolio.html" class="btn btn-primary btn-sm">Watch Videos &amp; Matrix</a>
+                            <a href="academic.html" class="btn btn-secondary btn-sm">Teaching Record</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Academic Collaboration & Visiting Scholar Section -->
+        <section id="collaboration" class="section section-surface" aria-labelledby="collab-heading">
+            <div class="container">
+                <div class="collab-grid">
+                    <div class="collab-card reveal">
+                        <span class="section-kicker">International Academic Exchange</span>
+                        <h3 id="collab-heading">Visiting Scholar &amp; Research Collaboration</h3>
+                        <p>
+                            I welcome invitations for <strong>international visiting scholar positions</strong>, joint journal publications, and interdisciplinary lab collaborations at the intersection of <strong>Media Management</strong>, <strong>Formal Humor &amp; Narrative Modeling</strong>, and <strong>Applied RAG / Generative AI in Media &amp; Digital Humanities</strong>.
+                        </p>
+                        <p>
+                            For academic inquiries, syllabus exchange, or research proposals, please reach out primarily via my institutional university email or inspect the complete English CV below.
+                        </p>
+                        <div class="hero-cta-group" style="margin-bottom: 0;">
+                            <a href="mailto:a.moazzeni@urd.ac.ir" class="btn btn-primary btn-sm">
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                                </svg>
+                                <span>Email: a.moazzeni@urd.ac.ir</span>
+                            </a>
+                            <a href="Moazzeni-Academic-CV-EN.pdf" download class="btn btn-secondary btn-sm">
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                    <polyline points="7 10 12 15 17 10"></polyline>
+                                    <line x1="12" y1="15" x2="12" y2="3"></line>
+                                </svg>
+                                <span>Download CV (PDF)</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <aside class="collab-card reveal" aria-label="Academic profile summary">
+                        <span class="section-kicker">At a Glance</span>
+                        <h3 style="margin-bottom: 1.1rem;">Academic &amp; Contact Reference</h3>
+                        <div class="kv-list">
+                            <div class="kv-row">
+                                <span class="kv-key">Affiliation</span>
+                                <span class="kv-val">University of Religions and Denominations (URD), Qom, Iran</span>
+                            </div>
+                            <div class="kv-row">
+                                <span class="kv-key">PhD Milestone</span>
+                                <span class="kv-val">Preliminary Proposal Approved; Detailed Proposal Pending</span>
+                            </div>
+                            <div class="kv-row">
+                                <span class="kv-key">Expected Defense</span>
+                                <span class="kv-val">2027–2028</span>
+                            </div>
+                            <div class="kv-row">
+                                <span class="kv-key">Academic Email</span>
+                                <span class="kv-val"><a href="mailto:a.moazzeni@urd.ac.ir">a.moazzeni@urd.ac.ir</a></span>
+                            </div>
+                            <div class="kv-row">
+                                <span class="kv-key">Mobile / Phone</span>
+                                <span class="kv-val"><a href="tel:+989192958992">+98 919 295 8992</a></span>
+                            </div>
+                            <div class="kv-row">
+                                <span class="kv-key">ORCID / Scholar</span>
+                                <span class="kv-val">
+                                    <a href="https://orcid.org/0009-0007-1373-3245" target="_blank" rel="noopener noreferrer">ORCID</a> &bull;
+                                    <a href="https://scholar.google.com/citations?user=LuXP1mkAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+                                </span>
+                            </div>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+    </main>
 
     <!-- Footer -->
-    <footer class="bg-darker py-10 border-t border-gray-800">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-4">
-            <div>
-                <p class="text-gray-400 font-mono text-sm">
-                    &copy; 2026 Ali Asghar Moazzeni (Moazeni). Designed for International Academic &amp; Research Collaboration.
-                </p>
-                <p class="text-gray-500 text-xs mt-1">
-                    a.moazzeni@urd.ac.ir &bull; +98 919 295 8992 &bull; <a href="https://aamoazzeni.github.io" class="text-primary hover:underline">aamoazzeni.github.io</a>
-                </p>
-            </div>
-            <div class="flex items-center space-x-4 text-sm font-mono">
-                <a href="Moazzeni-Academic-CV-EN.pdf" target="_blank" class="text-primary hover:underline"><i class="fas fa-file-pdf mr-1"></i> Academic CV (PDF)</a>
-                <span class="text-gray-700">|</span>
-                <a href="https://orcid.org/0009-0007-1373-3245" target="_blank" class="text-gray-400 hover:text-white">ORCID</a>
-                <span class="text-gray-700">|</span>
-                <a href="https://scholar.google.com/citations?user=LuXP1mkAAAAJ&hl=en" target="_blank" class="text-gray-400 hover:text-white">Scholar</a>
-                <span class="text-gray-700">|</span>
-                <a href="https://www.linkedin.com/in/ali-asghar-moazzeni" target="_blank" class="text-gray-400 hover:text-white">LinkedIn</a>
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-inner">
+                <div>
+                    <p class="footer-copy">
+                        &copy; 2026 Ali Asghar Moazzeni. Interdisciplinary Academic &amp; Research Portfolio.
+                    </p>
+                    <p class="footer-meta">
+                        <a href="mailto:a.moazzeni@urd.ac.ir">a.moazzeni@urd.ac.ir</a> &bull;
+                        <a href="tel:+989192958992">+98 919 295 8992</a> &bull;
+                        <a href="https://aamoazzeni.github.io/">aamoazzeni.github.io</a>
+                    </p>
+                </div>
+
+                <div class="footer-links">
+                    <a href="Moazzeni-Academic-CV-EN.pdf" target="_blank" rel="noopener noreferrer">Academic CV (PDF)</a>
+                    <span class="footer-sep" aria-hidden="true">|</span>
+                    <a href="https://orcid.org/0009-0007-1373-3245" target="_blank" rel="noopener noreferrer">ORCID</a>
+                    <span class="footer-sep" aria-hidden="true">|</span>
+                    <a href="https://scholar.google.com/citations?user=LuXP1mkAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+                    <span class="footer-sep" aria-hidden="true">|</span>
+                    <a href="https://www.linkedin.com/in/ali-asghar-moazzeni" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                </div>
             </div>
         </div>
     </footer>
 
-    <!-- Scripts -->
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script>
-        AOS.init({ once: true, offset: 50 });
-        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
-            document.getElementById('mobile-menu').classList.toggle('hidden');
-        });
-    </script>
+    <!-- Local Self-Hosted Script -->
+    <script src="assets/js/main.js" defer></script>
 </body>
 </html>
