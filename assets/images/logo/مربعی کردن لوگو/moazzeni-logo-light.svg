@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-0.5 -95 354 354" width="354" height="354" role="img" aria-labelledby="moazzeni-light-title">
+  <title id="moazzeni-light-title">Ali Asghar Moazzeni</title>
+  <g fill="#0F172A">
+    <!-- AM monogram -->
+    <path d="M0 163.5 113.5 .5 225 163.5h-38.5l-73-107-75 107Z"/>
+    <path d="M180.5 .5 259.8 93 353 .5v163h-32V78.7L259.5 140l-79-91.2Z"/>
+  </g>
+  <g fill="#0284C7">
+    <path d="M66.8 163.5 113 97h12.8l22.9 33.5h-20.6l-23.1 33Z"/>
+  </g>
+</svg>
