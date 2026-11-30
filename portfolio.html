@@ -479,7 +479,7 @@
                         </article>
 
                         <!-- Video 06 -->
-                        <article class="video-card">
+                        <article id="video-06-bad-luck" class="video-card">
                             <div class="video-frame">
                                 <video controls preload="none" playsinline aria-label="Video 06: The Fourth Type of Humorous Bad Luck">
                                     <source src="https://github.com/aamoazzeni/aamoazzeni.github.io/releases/download/v1.0.0/06-Tanzanandegi_The.fourth.type.of.humorous.bad.luck.mp4" type="video/mp4">
@@ -673,21 +673,36 @@
 
                     <!-- Dynamic Structural Readout -->
                     <div class="matrix-inspector" aria-live="polite">
-                        <div>
+                        <div class="matrix-inspector-main">
                             <span class="matrix-inspector-kicker">Selected Structural Intersection</span>
                             <h3 id="matrix-inspector-title">Surprise &times; Plot</h3>
-                            <p id="matrix-inspector-summary">
-                                Applying the Surprise parent pattern at the Plot layer channels comedic tension through this specific structural dimension. Branches into specific child patterns—such as the four comedic types of &lsquo;Bad Luck&rsquo; demonstrated in Lesson Sample 06.
-                            </p>
+                            <p id="matrix-inspector-summary"></p>
+
+                            <div id="matrix-video-callout" class="matrix-video-callout">
+                                <div class="matrix-video-callout-head">
+                                    <span class="matrix-callout-badge">Lesson Sample 06 &bull; Bad Luck Sub-Pattern</span>
+                                    <a href="#video-06-bad-luck" class="matrix-callout-link">Jump to Video 06 &uarr;</a>
+                                </div>
+                                <p class="matrix-callout-note">Four comedic types of &ldquo;Bad Luck&rdquo; under Surprise:</p>
+                                <ol id="matrix-badluck-list" class="matrix-badluck-list"></ol>
+                            </div>
                         </div>
                         <div class="matrix-inspector-meta">
                             <div class="matrix-detail-box">
                                 <h4 id="matrix-pattern-heading">Parent Pattern: Surprise</h4>
-                                <p id="matrix-pattern-desc">Establishes a predictable trajectory and abruptly pivots into an unexpected yet retroactively coherent outcome.</p>
+                                <p id="matrix-pattern-desc"></p>
+                                <div class="matrix-subpatterns-wrap">
+                                    <span id="matrix-subpatterns-label" class="matrix-sub-label">First-Level Sub-Patterns</span>
+                                    <ul id="matrix-subpatterns-list" class="matrix-subpatterns-list"></ul>
+                                </div>
                             </div>
                             <div class="matrix-detail-box is-layer">
                                 <h4 id="matrix-layer-heading">Comedy Layer: Plot</h4>
-                                <p id="matrix-layer-desc">Macro-level narrative causality, premise setup, turning points, and structural payoffs across a scene or episode.</p>
+                                <p id="matrix-layer-desc"></p>
+                                <div id="matrix-layer-components-wrap" class="matrix-components-wrap" hidden>
+                                    <span class="matrix-sub-label">Layer Components</span>
+                                    <ul id="matrix-layer-components" class="matrix-components-list"></ul>
+                                </div>
                             </div>
                         </div>
                     </div>

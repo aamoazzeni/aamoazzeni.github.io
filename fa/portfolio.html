@@ -593,7 +593,7 @@
                         </article>
 
                         <!-- Video 06 -->
-                        <article class="video-card">
+                        <article id="video-06-bad-luck" class="video-card">
                             <div class="video-frame">
                                 <video controls preload="none" playsinline aria-label="ویدیوی ۰۶: نوع چهارم بدشانسی طنزآمیز">
                                     <source src="https://github.com/aamoazzeni/aamoazzeni.github.io/releases/download/v1.0.0/06-Tanzanandegi_The.fourth.type.of.humorous.bad.luck.mp4" type="video/mp4">
@@ -787,21 +787,36 @@
 
                     <!-- Dynamic Structural Readout -->
                     <div class="matrix-inspector" aria-live="polite">
-                        <div>
+                        <div class="matrix-inspector-main">
                             <span class="matrix-inspector-kicker">تقاطع ساختاری انتخاب‌شده</span>
                             <h3 id="matrix-inspector-title-fa">غافلگیری &times; طرح داستان</h3>
-                            <p id="matrix-inspector-summary-fa">
-                                به‌کارگیری ابرالگوی «غافلگیری» در لایهٔ «طرح داستان»، تنش کمیک را از طریق همین بُعد ساختاری هدایت می‌کند. این ابرالگو به زیرالگوهای دقیقی منشعب می‌شود؛ از جمله چهار گونهٔ کمیک «بدشانسی» که در نمونهٔ درسی ۰۶ تشریح شده است.
-                            </p>
+                            <p id="matrix-inspector-summary-fa"></p>
+
+                            <div id="matrix-video-callout-fa" class="matrix-video-callout">
+                                <div class="matrix-video-callout-head">
+                                    <span class="matrix-callout-badge">نمونهٔ درسی ۰۶ &bull; زیرالگوی بدشانسی</span>
+                                    <a href="#video-06-bad-luck" class="matrix-callout-link">مشاهدهٔ ویدیوی ۰۶ &uarr;</a>
+                                </div>
+                                <p class="matrix-callout-note">چهار گونهٔ کمیک «بدشانسی» در ذیل ابرالگوی غافلگیری:</p>
+                                <ol id="matrix-badluck-list-fa" class="matrix-badluck-list"></ol>
+                            </div>
                         </div>
                         <div class="matrix-inspector-meta">
                             <div class="matrix-detail-box">
                                 <h4 id="matrix-pattern-heading-fa">ابرالگو: غافلگیری</h4>
-                                <p id="matrix-pattern-desc-fa">مسیری قابل پیش‌بینی می‌سازد و به‌طور ناگهانی به نتیجه‌ای غیرمنتظره اما پسینی‌منطقی و منسجم می‌چرخد.</p>
+                                <p id="matrix-pattern-desc-fa"></p>
+                                <div class="matrix-subpatterns-wrap">
+                                    <span id="matrix-subpatterns-label-fa" class="matrix-sub-label">زیرشاخه‌های سطح اول</span>
+                                    <ul id="matrix-subpatterns-list-fa" class="matrix-subpatterns-list"></ul>
+                                </div>
                             </div>
                             <div class="matrix-detail-box is-layer">
                                 <h4 id="matrix-layer-heading-fa">لایهٔ کمدی: طرح داستان</h4>
-                                <p id="matrix-layer-desc-fa">علیت روایی کلان، زمینه‌چینی موقعیت، نقاط عطف و جمع‌بندی‌های ساختاری در سطح یک صحنه یا یک قسمت کامل.</p>
+                                <p id="matrix-layer-desc-fa"></p>
+                                <div id="matrix-layer-components-wrap-fa" class="matrix-components-wrap" hidden>
+                                    <span class="matrix-sub-label">مؤلفه‌های این لایه</span>
+                                    <ul id="matrix-layer-components-fa" class="matrix-components-list"></ul>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -1494,156 +1509,6 @@
                     attributes: true,
                     attributeFilter: ["data-theme"]
                 });
-            }
-
-            /* 2. Interactive 6x6 Tanzanandegi Comedy Matrix (Persian) */
-            var matrixRoot = document.getElementById("tanzanandegi-matrix-widget-fa");
-            if (matrixRoot) {
-                var patternDataFa = {
-                    contrast: {
-                        name: "تضاد",
-                        role: "انتظارها، لحن‌ها، مقیاس‌ها یا ارزش‌های اجتماعی ناسازگار را در کنار هم می‌نشاند تا تنش حاصل به رهایی کمیک بینجامد.",
-                        note: "یکی از موتورهای اصلی طنز اجتماعی و تاریخی در مجموعه‌های نمایشی محسوب می‌شود."
-                    },
-                    exaggeration: {
-                        name: "مبالغه",
-                        role: "ویژگی، پیامد یا نقص رفتاری آشنا را فراتر از مرزهای واقع‌گرایانه بزرگ‌نمایی می‌کند تا منطق پنهان آن خنده‌دار شود.",
-                        note: "زمانی بیشترین کارایی را دارد که پیش از تشدید، بر یک مشاهدهٔ ملموس و روزمره استوار باشد."
-                    },
-                    surprise: {
-                        name: "غافلگیری",
-                        role: "مسیری قابل پیش‌بینی می‌سازد و به‌طور ناگهانی به نتیجه‌ای غیرمنتظره اما پسینی‌منطقی و منسجم می‌چرخد.",
-                        note: "این ابرالگو به زیرالگوهای دقیقی منشعب می‌شود؛ از جمله چهار گونهٔ کمیک «بدشانسی» که در نمونهٔ درسی ۰۶ تشریح شده است."
-                    },
-                    ignorance: {
-                        name: "حماقت و تجاهل",
-                        role: "از ساده‌لوحی لفظی، اعتمادبه‌نفس بی‌جا، نقاط کور منطقی یا ناآگاهی ساختگی موقعیت کمیک می‌سازد.",
-                        note: "به نویسنده اجازه می‌دهد پیش‌فرض‌های نادرست را بدون افتادن در دام نصیحت مستقیم آشکار کند."
-                    },
-                    norm: {
-                        name: "هنجارشکنی",
-                        role: "آداب اجتماعی، تشریفات نهادی یا قراردادهای ژانری را در یک قاب امن کمیک به‌صورت بازیگوشانه بر هم می‌زند.",
-                        note: "متکی بر هنجارهای مشترک فرهنگی است تا انحراف از قاعده برای مخاطب فوراً خوانا باشد."
-                    },
-                    repetition: {
-                        name: "تکرار",
-                        role: "از رهگذر ضرب‌های تکرارشونده، ارجاع‌های بازگشتی (Callback) و تنوع‌های تشدیدشونده (مانند قاعدهٔ سه‌تایی) انتظار ریتمیک می‌آفریند.",
-                        note: "در قسمت‌های کوتاه دیجیتال و قوس‌های چندقسمتی، انسجام ساختاری قدرتمندی ایجاد می‌کند."
-                    }
-                };
-
-                var layerDataFa = {
-                    plot: {
-                        name: "طرح داستان",
-                        role: "علیت روایی کلان، زمینه‌چینی موقعیت، نقاط عطف و جمع‌بندی‌های ساختاری در سطح یک صحنه یا یک قسمت کامل."
-                    },
-                    setting: {
-                        name: "مکان و زمان",
-                        role: "بستر مکانی، زمانی و فرهنگی؛ جایی که دورهٔ تاریخی، لوکیشن یا محیط پیرامونی به‌طور فعال در ساخت شوخی مشارکت می‌کند."
-                    },
-                    characterization: {
-                        name: "شخصیت‌پردازی",
-                        role: "نقص‌های پایدار، وسواس‌ها، شکاف‌های جایگاهی و امضاهای رفتاری نهادینه‌شده در پرسونا یا جمع شخصیت‌های کمدی."
-                    },
-                    verbal: {
-                        name: "شوخی‌های کلامی و تکیه‌کلام‌ها",
-                        role: "زمان‌بندی دیالوگ، بازی‌های زبانی، سطوح لحن، چرخش‌های بلاغی و عبارات امضادار تکرارشونده."
-                    },
-                    interstitials: {
-                        name: "میانی‌ها",
-                        role: "ضرب‌های انتقالی، میان‌برش‌ها (Cutaway)، مکث‌های ساختاری و پل‌های ریتمیک که ضرب‌آهنگ کمدی را نقطه‌گذاری می‌کنند."
-                    },
-                    visuals: {
-                        name: "بصری",
-                        role: "قاب‌بندی، لایه‌های گرافیکی، شوخی‌های دیداری، زمان‌بندی انیمیشن و ضربه‌های نهایی تصویری (در تقابل با طنز کلامی در «بیم‌بک و اوش‌ممز»)."
-                    }
-                };
-
-                var matrixCells = Array.prototype.slice.call(matrixRoot.querySelectorAll(".matrix-cell"));
-                var rowBtns = Array.prototype.slice.call(matrixRoot.querySelectorAll(".matrix-row-btn"));
-                var colBtns = Array.prototype.slice.call(matrixRoot.querySelectorAll(".matrix-col-btn"));
-
-                var titleEl = document.getElementById("matrix-inspector-title-fa");
-                var summaryEl = document.getElementById("matrix-inspector-summary-fa");
-                var patternTitleEl = document.getElementById("matrix-pattern-heading-fa");
-                var patternDescEl = document.getElementById("matrix-pattern-desc-fa");
-                var layerTitleEl = document.getElementById("matrix-layer-heading-fa");
-                var layerDescEl = document.getElementById("matrix-layer-desc-fa");
-
-                var activePattern = "surprise";
-                var activeLayer = "plot";
-
-                function updateMatrixFa(pKey, lKey) {
-                    if (!patternDataFa[pKey] || !layerDataFa[lKey]) return;
-                    activePattern = pKey;
-                    activeLayer = lKey;
-
-                    var pInfo = patternDataFa[pKey];
-                    var lInfo = layerDataFa[lKey];
-
-                    matrixCells.forEach(function (cell) {
-                        var cp = cell.getAttribute("data-pattern");
-                        var cl = cell.getAttribute("data-layer");
-                        var isSelected = cp === pKey && cl === lKey;
-                        var isCross = (cp === pKey || cl === lKey) && !isSelected;
-                        cell.classList.toggle("is-selected", isSelected);
-                        cell.classList.toggle("is-crosshair", isCross);
-                        cell.setAttribute("aria-pressed", isSelected ? "true" : "false");
-                    });
-
-                    rowBtns.forEach(function (btn) {
-                        btn.classList.toggle("is-highlighted", btn.getAttribute("data-pattern") === pKey);
-                    });
-
-                    colBtns.forEach(function (btn) {
-                        btn.classList.toggle("is-highlighted", btn.getAttribute("data-layer") === lKey);
-                    });
-
-                    if (titleEl) {
-                        titleEl.textContent = pInfo.name + " \u00d7 " + lInfo.name;
-                    }
-                    if (summaryEl) {
-                        summaryEl.textContent =
-                            "به‌کارگیری ابرالگوی «" +
-                            pInfo.name +
-                            "» در لایهٔ «" +
-                            lInfo.name +
-                            "»، تنش کمیک را از طریق همین بُعد ساختاری هدایت می‌کند. " +
-                            pInfo.note;
-                    }
-                    if (patternTitleEl) {
-                        patternTitleEl.textContent = "ابرالگو: " + pInfo.name;
-                    }
-                    if (patternDescEl) {
-                        patternDescEl.textContent = pInfo.role;
-                    }
-                    if (layerTitleEl) {
-                        layerTitleEl.textContent = "لایهٔ کمدی: " + lInfo.name;
-                    }
-                    if (layerDescEl) {
-                        layerDescEl.textContent = lInfo.role;
-                    }
-                }
-
-                matrixCells.forEach(function (cell) {
-                    cell.addEventListener("click", function () {
-                        updateMatrixFa(cell.getAttribute("data-pattern"), cell.getAttribute("data-layer"));
-                    });
-                });
-
-                rowBtns.forEach(function (btn) {
-                    btn.addEventListener("click", function () {
-                        updateMatrixFa(btn.getAttribute("data-pattern"), activeLayer);
-                    });
-                });
-
-                colBtns.forEach(function (btn) {
-                    btn.addEventListener("click", function () {
-                        updateMatrixFa(activePattern, btn.getAttribute("data-layer"));
-                    });
-                });
-
-                updateMatrixFa(activePattern, activeLayer);
             }
 
             /* 3. Accessible Visual Archive Lightbox (Persian & RTL Keyboard Navigation) */
