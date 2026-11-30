@@ -1,7 +1,9 @@
 /* ==========================================================================
    Ali Asghar Moazzeni — Shared Client Scripts
    Zero external dependencies: Theme Switcher, Accessible Mobile Menu,
-   Scroll Reveal, and Interactive 3-Pillar Convergence Diagram
+   Scroll Reveal, Interactive 3-Pillar Convergence Diagram, Citations,
+   Tabs, 6x6 Comedy Matrix, Catalog Filter, and Gallery Lightbox
+   Bilingual & RTL-aware (English / Persian via <html lang="fa" dir="rtl">)
    ========================================================================== */
 
 (function () {
@@ -9,6 +11,20 @@
 
     var root = document.documentElement;
     root.classList.add("js-ready");
+
+    var langAttr = (root.getAttribute("lang") || "en").toLowerCase();
+    var isFa = langAttr.indexOf("fa") === 0;
+    var isRtl = root.getAttribute("dir") === "rtl" || isFa;
+
+    var nextArrowKey = isRtl ? "ArrowLeft" : "ArrowRight";
+    var prevArrowKey = isRtl ? "ArrowRight" : "ArrowLeft";
+
+    function toFaDigits(value) {
+        var digits = ["۰", "۱", "۲", "۳", "۴", "۵", "۶", "۷", "۸", "۹"];
+        return String(value).replace(/\d/g, function (d) {
+            return digits[Number(d)];
+        });
+    }
 
     /* ----------------------------------------------------------------------
        1. Theme Switcher (Light / Dark Mode with localStorage persistence)
@@ -20,9 +36,15 @@
         var resolved = theme === "light" ? "light" : "dark";
         root.setAttribute("data-theme", resolved);
         if (themeToggleBtn) {
-            var nextMode = resolved === "dark" ? "light" : "dark";
-            themeToggleBtn.setAttribute("aria-label", "Switch to " + nextMode + " mode");
-            themeToggleBtn.setAttribute("title", "Switch to " + nextMode + " mode");
+            var labelText;
+            if (isFa) {
+                labelText = resolved === "dark" ? "تغییر به حالت روشن" : "تغییر به حالت تیره";
+            } else {
+                var nextMode = resolved === "dark" ? "light" : "dark";
+                labelText = "Switch to " + nextMode + " mode";
+            }
+            themeToggleBtn.setAttribute("aria-label", labelText);
+            themeToggleBtn.setAttribute("title", labelText);
             themeToggleBtn.setAttribute("aria-pressed", resolved === "light" ? "true" : "false");
         }
     }
@@ -112,9 +134,9 @@
 
             tab.addEventListener("keydown", function (event) {
                 var nextIndex = null;
-                if (event.key === "ArrowRight" || event.key === "ArrowDown") {
+                if (event.key === nextArrowKey || event.key === "ArrowDown") {
                     nextIndex = (index + 1) % tabs.length;
-                } else if (event.key === "ArrowLeft" || event.key === "ArrowUp") {
+                } else if (event.key === prevArrowKey || event.key === "ArrowUp") {
                     nextIndex = (index - 1 + tabs.length) % tabs.length;
                 } else if (event.key === "Home") {
                     nextIndex = 0;
@@ -205,10 +227,14 @@
             });
             tab.addEventListener("keydown", function (event) {
                 var nextIdx = null;
-                if (event.key === "ArrowRight" || event.key === "ArrowDown") {
+                if (event.key === nextArrowKey || event.key === "ArrowDown") {
                     nextIdx = (index + 1) % citeTabs.length;
-                } else if (event.key === "ArrowLeft" || event.key === "ArrowUp") {
+                } else if (event.key === prevArrowKey || event.key === "ArrowUp") {
                     nextIdx = (index - 1 + citeTabs.length) % citeTabs.length;
+                } else if (event.key === "Home") {
+                    nextIdx = 0;
+                } else if (event.key === "End") {
+                    nextIdx = citeTabs.length - 1;
                 }
                 if (nextIdx !== null) {
                     event.preventDefault();
@@ -236,10 +262,12 @@
                             btn.setAttribute("data-original-label", originalLabel);
                         }
                         if (labelEl) {
-                            labelEl.textContent = "Copied!";
+                            labelEl.textContent = isFa ? "کپی شد!" : "Copied!";
                         }
                         if (statusEl) {
-                            statusEl.textContent = fmt.toUpperCase() + " citation copied to clipboard.";
+                            statusEl.textContent = isFa
+                                ? "استناد " + fmt.toUpperCase() + " در حافظهٔ کلیپ‌بورد کپی شد."
+                                : fmt.toUpperCase() + " citation copied to clipboard.";
                         }
                         window.setTimeout(function () {
                             btn.classList.remove("is-copied");
@@ -253,7 +281,9 @@
                     })
                     .catch(function () {
                         if (statusEl) {
-                            statusEl.textContent = "Unable to copy automatically. Please select the text manually.";
+                            statusEl.textContent = isFa
+                                ? "کپی خودکار انجام نشد. لطفاً متن را به‌صورت دستی انتخاب و کپی کنید."
+                                : "Unable to copy automatically. Please select the text manually.";
                         }
                     });
             });
@@ -298,9 +328,9 @@
 
             tab.addEventListener("keydown", function (event) {
                 var nextIdx = null;
-                if (event.key === "ArrowRight" || event.key === "ArrowDown") {
+                if (event.key === nextArrowKey || event.key === "ArrowDown") {
                     nextIdx = (index + 1) % widgetTabs.length;
-                } else if (event.key === "ArrowLeft" || event.key === "ArrowUp") {
+                } else if (event.key === prevArrowKey || event.key === "ArrowUp") {
                     nextIdx = (index - 1 + widgetTabs.length) % widgetTabs.length;
                 } else if (event.key === "Home") {
                     nextIdx = 0;
@@ -351,65 +381,164 @@
        ---------------------------------------------------------------------- */
     var matrixRoot = document.getElementById("tanzanandegi-matrix-widget");
     if (matrixRoot) {
-        var patternData = {
-            contrast: {
-                name: "Contrast",
-                role: "Juxtaposes incompatible expectations, registers, scales, or social values so the tension resolves into comic release.",
-                note: "Forms a primary engine for social and historical irony across scripted series."
+        var matrixCatalog = {
+            en: {
+                patterns: {
+                    contrast: {
+                        name: "Contrast",
+                        role: "Juxtaposes incompatible expectations, registers, scales, or social values so the tension resolves into comic release.",
+                        note: "Forms a primary engine for social and historical irony across scripted series."
+                    },
+                    exaggeration: {
+                        name: "Exaggeration",
+                        role: "Amplifies a recognizable trait, consequence, or behavioral flaw past realistic thresholds until its underlying logic becomes comical.",
+                        note: "Effective when anchored to an authentic everyday observation before escalating."
+                    },
+                    surprise: {
+                        name: "Surprise",
+                        role: "Establishes a predictable trajectory and abruptly pivots into an unexpected yet retroactively coherent outcome.",
+                        note: "Branches into specific child patterns—such as the four comedic types of 'Bad Luck' demonstrated in Lesson Sample 06."
+                    },
+                    ignorance: {
+                        name: "Ignorance / Absurdity",
+                        role: "Generates humor from naive literalism, misplaced confidence, logical blind spots, or feigned unawareness.",
+                        note: "Allows writers to expose flawed assumptions without resorting to didactic lecturing."
+                    },
+                    norm: {
+                        name: "Norm Violation",
+                        role: "Playfully disrupts social etiquette, institutional rituals, or genre conventions within a safe comedic frame.",
+                        note: "Relies on shared cultural norms so the deviation is immediately legible to the audience."
+                    },
+                    repetition: {
+                        name: "Repetition",
+                        role: "Builds rhythmic anticipation through recurring beats, callbacks, and escalating variations (such as the comedic rule of three).",
+                        note: "Creates structural cohesion across short-form digital episodes and multi-episode arcs."
+                    }
+                },
+                layers: {
+                    plot: {
+                        name: "Plot",
+                        role: "Macro-level narrative causality, premise setup, turning points, and structural payoffs across a scene or episode."
+                    },
+                    setting: {
+                        name: "Setting",
+                        role: "Spatial, temporal, and cultural context—where historical era, location, or environment actively participates in the joke."
+                    },
+                    characterization: {
+                        name: "Characterization",
+                        role: "Consistent flaws, obsessions, status gaps, and behavioral signatures embedded in the comedic persona or cast."
+                    },
+                    verbal: {
+                        name: "Verbal Humor & Catchphrases",
+                        role: "Dialogue timing, wordplay, tonal registers, rhetorical pivots, and recurring signature expressions."
+                    },
+                    interstitials: {
+                        name: "Interstitials",
+                        role: "Transitional beats, cutaway inserts, structural pauses, and pacing bridges that punctuate comedic rhythm."
+                    },
+                    visuals: {
+                        name: "Visuals",
+                        role: "Framing, graphic overlays, physical sight gags, animation timing, and expressive visual payoffs (contrasted with verbal humor in BimBak & Ooshmamaz)."
+                    }
+                },
+                formatSummary: function (pInfo, lInfo) {
+                    return (
+                        "Applying the " +
+                        pInfo.name +
+                        " parent pattern at the " +
+                        lInfo.name +
+                        " layer channels comedic tension through this specific structural dimension. " +
+                        pInfo.note
+                    );
+                },
+                formatPatternHeading: function (pInfo) {
+                    return "Parent Pattern: " + pInfo.name;
+                },
+                formatLayerHeading: function (lInfo) {
+                    return "Comedy Layer: " + lInfo.name;
+                }
             },
-            exaggeration: {
-                name: "Exaggeration",
-                role: "Amplifies a recognizable trait, consequence, or behavioral flaw past realistic thresholds until its underlying logic becomes comical.",
-                note: "Effective when anchored to an authentic everyday observation before escalating."
-            },
-            surprise: {
-                name: "Surprise",
-                role: "Establishes a predictable trajectory and abruptly pivots into an unexpected yet retroactively coherent outcome.",
-                note: "Branches into specific child patterns—such as the four comedic types of 'Bad Luck' demonstrated in Lesson Sample 06."
-            },
-            ignorance: {
-                name: "Ignorance / Absurdity",
-                role: "Generates humor from naive literalism, misplaced confidence, logical blind spots, or feigned unawareness.",
-                note: "Allows writers to expose flawed assumptions without resorting to didactic lecturing."
-            },
-            norm: {
-                name: "Norm Violation",
-                role: "Playfully disrupts social etiquette, institutional rituals, or genre conventions within a safe comedic frame.",
-                note: "Relies on shared cultural norms so the deviation is immediately legible to the audience."
-            },
-            repetition: {
-                name: "Repetition",
-                role: "Builds rhythmic anticipation through recurring beats, callbacks, and escalating variations (such as the comedic rule of three).",
-                note: "Creates structural cohesion across short-form digital episodes and multi-episode arcs."
+            fa: {
+                patterns: {
+                    contrast: {
+                        name: "تضاد",
+                        role: "انتظارها، لحن‌ها، مقیاس‌ها یا ارزش‌های اجتماعی ناسازگار را در کنار هم قرار می‌دهد تا تنش حاصل به رهایی کمیک بینجامد.",
+                        note: "یکی از موتورهای اصلی طنز اجتماعی و تاریخی در مجموعه‌های نمایشی است."
+                    },
+                    exaggeration: {
+                        name: "اغراق",
+                        role: "یک ویژگی شناخته‌شده، پیامد یا نقص رفتاری را فراتر از مرز واقع‌گرایی برجسته می‌کند تا منطق پنهان آن کمیک شود.",
+                        note: "زمانی بیشترین اثرگذاری را دارد که پیش از تشدید، بر یک مشاهدهٔ واقعی و روزمره استوار باشد."
+                    },
+                    surprise: {
+                        name: "غافلگیری",
+                        role: "مسیری قابل پیش‌بینی می‌سازد و به‌طور ناگهانی به نتیجه‌ای غیرمنتظره اما از نظر منطقی سازگار با مقدمات می‌چرخد.",
+                        note: "به الگوهای فرزند مشخصی منشعب می‌شود؛ مانند چهار گونهٔ کمیک «بدشانسی» که در نمونه درس ۰۶ نمایش داده شده است."
+                    },
+                    ignorance: {
+                        name: "جهل و بی‌منطقی",
+                        role: "از ساده‌لوحی، برداشت تحت‌اللفظی، اعتمادبه‌نفس نابجا، نقاط کور منطقی یا تجاهل نمایشی طنز می‌آفریند.",
+                        note: "به نویسنده اجازه می‌دهد فرض‌های نادرست را بدون افتادن در دام نصیحت‌گویی مستقیم آشکار کند."
+                    },
+                    norm: {
+                        name: "هنجارشکنی",
+                        role: "آداب اجتماعی، مناسک نهادی یا قراردادهای ژانری را در چارچوبی ایمن و کمیک به‌صورت بازیگوشانه به هم می‌زند.",
+                        note: "متکی بر هنجارهای فرهنگی مشترک است تا انحراف از آن‌ها فوراً برای مخاطب قابل درک باشد."
+                    },
+                    repetition: {
+                        name: "تکرار",
+                        role: "از طریق ضرباهنگ‌های تکرارشونده، ارجاع‌های بازگشتی و تغییرهای فزاینده (مانند قاعدهٔ سه‌تایی کمدی) انتظار ریتمیک ایجاد می‌کند.",
+                        note: "در قسمت‌های کوتاه دیجیتال و قوس‌های داستانی چندقسمتی انسجام ساختاری می‌آفریند."
+                    }
+                },
+                layers: {
+                    plot: {
+                        name: "پی‌رنگ (پلات)",
+                        role: "علیت کلان روایت، چیدمان موقعیت اولیه، نقاط عطف و گره‌گشایی‌های ساختاری در سطح صحنه یا قسمت."
+                    },
+                    setting: {
+                        name: "بستر و فضاسازی",
+                        role: "زمینهٔ مکانی، زمانی و فرهنگی؛ جایی که دورهٔ تاریخی، لوکیشن یا محیط به‌طور فعال در ساخت شوخی مشارکت می‌کند."
+                    },
+                    characterization: {
+                        name: "شخصیت‌پردازی",
+                        role: "نقص‌های پایدار، وسواس‌ها، شکاف‌های جایگاهی و امضاهای رفتاری نهفته در پرسونا یا گروه شخصیت‌های کمیک."
+                    },
+                    verbal: {
+                        name: "طنز کلامی و تکیه‌کلام‌ها",
+                        role: "زمان‌بندی دیالوگ، بازی‌های زبانی، لحن‌گردانی، چرخش‌های بلاغی و عبارت‌های شاخص تکرارشونده."
+                    },
+                    interstitials: {
+                        name: "میان‌پرده‌ها",
+                        role: "ضرب‌های انتقالی، برش‌های میانی، مکث‌های ساختاری و پل‌های ریتم‌ساز که ضرباهنگ کمدی را تنظیم می‌کنند."
+                    },
+                    visuals: {
+                        name: "جلوه‌های بصری",
+                        role: "قاب‌بندی، نوشتار و گرافیک روی تصویر، شوخی‌های فیزیکی و دیداری، زمان‌بندی انیمیشن و گره‌گشایی‌های تصویری (در تقابل با طنز کلامی در «بیم‌باک» و «اوش‌ممز»)."
+                    }
+                },
+                formatSummary: function (pInfo, lInfo) {
+                    return (
+                        "به‌کارگیری الگوی مادر «" +
+                        pInfo.name +
+                        "» در لایهٔ «" +
+                        lInfo.name +
+                        "»، تنش کمیک را از مسیر همین بُعد ساختاری هدایت می‌کند. " +
+                        pInfo.note
+                    );
+                },
+                formatPatternHeading: function (pInfo) {
+                    return "الگوی مادر: " + pInfo.name;
+                },
+                formatLayerHeading: function (lInfo) {
+                    return "لایهٔ کمدی: " + lInfo.name;
+                }
             }
         };
 
-        var layerData = {
-            plot: {
-                name: "Plot",
-                role: "Macro-level narrative causality, premise setup, turning points, and structural payoffs across a scene or episode."
-            },
-            setting: {
-                name: "Setting",
-                role: "Spatial, temporal, and cultural context—where historical era, location, or environment actively participates in the joke."
-            },
-            characterization: {
-                name: "Characterization",
-                role: "Consistent flaws, obsessions, status gaps, and behavioral signatures embedded in the comedic persona or cast."
-            },
-            verbal: {
-                name: "Verbal Humor & Catchphrases",
-                role: "Dialogue timing, wordplay, tonal registers, rhetorical pivots, and recurring signature expressions."
-            },
-            interstitials: {
-                name: "Interstitials",
-                role: "Transitional beats, cutaway inserts, structural pauses, and pacing bridges that punctuate comedic rhythm."
-            },
-            visuals: {
-                name: "Visuals",
-                role: "Framing, graphic overlays, physical sight gags, animation timing, and expressive visual payoffs (contrasted with verbal humor in BimBak & Ooshmamaz)."
-            }
-        };
+        var matrixCopy = isFa ? matrixCatalog.fa : matrixCatalog.en;
+        var patternData = matrixCopy.patterns;
+        var layerData = matrixCopy.layers;
 
         var matrixCells = Array.prototype.slice.call(matrixRoot.querySelectorAll(".matrix-cell"));
         var rowBtns = Array.prototype.slice.call(matrixRoot.querySelectorAll(".matrix-row-btn"));
@@ -455,22 +584,16 @@
                 titleEl.textContent = pInfo.name + " \u00d7 " + lInfo.name;
             }
             if (summaryEl) {
-                summaryEl.textContent =
-                    "Applying the " +
-                    pInfo.name +
-                    " parent pattern at the " +
-                    lInfo.name +
-                    " layer channels comedic tension through this specific structural dimension. " +
-                    pInfo.note;
+                summaryEl.textContent = matrixCopy.formatSummary(pInfo, lInfo);
             }
             if (patternTitleEl) {
-                patternTitleEl.textContent = "Parent Pattern: " + pInfo.name;
+                patternTitleEl.textContent = matrixCopy.formatPatternHeading(pInfo);
             }
             if (patternDescEl) {
                 patternDescEl.textContent = pInfo.role;
             }
             if (layerTitleEl) {
-                layerTitleEl.textContent = "Comedy Layer: " + lInfo.name;
+                layerTitleEl.textContent = matrixCopy.formatLayerHeading(lInfo);
             }
             if (layerDescEl) {
                 layerDescEl.textContent = lInfo.role;
@@ -549,7 +672,8 @@
             activeIndex = (index + total) % total;
             var trigger = galleryTriggers[activeIndex];
             var src = trigger.getAttribute("data-lightbox-src") || "";
-            var alt = trigger.getAttribute("data-lightbox-alt") || "Enlarged archival image";
+            var defaultAlt = isFa ? "نمای بزرگ‌تر تصویر آرشیوی" : "Enlarged archival image";
+            var alt = trigger.getAttribute("data-lightbox-alt") || defaultAlt;
             var caption = trigger.getAttribute("data-lightbox-caption") || "";
             var meta = trigger.getAttribute("data-lightbox-meta") || "";
 
@@ -564,7 +688,9 @@
                 lbCaption.textContent = caption;
             }
             if (lbCounter) {
-                lbCounter.textContent = "Item " + (activeIndex + 1) + " of " + total;
+                lbCounter.textContent = isFa
+                    ? "تصویر " + toFaDigits(activeIndex + 1) + " از " + toFaDigits(total)
+                    : "Item " + (activeIndex + 1) + " of " + total;
             }
         }
 
@@ -620,10 +746,10 @@
             if (lightboxEl.hasAttribute("hidden")) return;
             if (event.key === "Escape") {
                 closeLightbox();
-            } else if (event.key === "ArrowLeft") {
+            } else if (event.key === prevArrowKey) {
                 event.preventDefault();
                 renderLightbox(activeIndex - 1);
-            } else if (event.key === "ArrowRight") {
+            } else if (event.key === nextArrowKey) {
                 event.preventDefault();
                 renderLightbox(activeIndex + 1);
             }

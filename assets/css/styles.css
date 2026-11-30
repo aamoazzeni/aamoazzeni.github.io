@@ -331,6 +331,36 @@ code,
     color: var(--brand-primary);
     border-color: var(--border-primary);
 }
+.lang-switch {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.35rem;
+    height: 2.35rem;
+    min-width: 2.6rem;
+    padding-inline: 0.65rem;
+    border-radius: 0.55rem;
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    color: var(--text-secondary);
+    font-family: "Fira Code", ui-monospace, monospace;
+    font-size: 0.76rem;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
+}
+
+.lang-switch:hover {
+    color: var(--brand-primary);
+    border-color: var(--border-primary);
+    background: var(--bg-badge);
+}
+
+.lang-switch[lang="fa"] {
+    font-family: "Vazirmatn", "Segoe UI", Tahoma, sans-serif;
+    font-size: 0.8rem;
+    letter-spacing: 0;
+}
 
 .icon-sun,
 .icon-moon {
