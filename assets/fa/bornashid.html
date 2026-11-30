@@ -1,0 +1,1093 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>هوش مصنوعی و سامانه‌ها — معماری برناشید و هوش مصنوعی کاربردی | علی‌اصغر موذنی</title>
+    <meta name="description" content="سامانه‌های هوش مصنوعی کاربردی، معماری RAG خصوصی (Dify + n8n + پلاگین وردپرس با داشبورد دوگانه)، جریان‌های کاری ویدیوی هوش مصنوعی مولد و پیشینهٔ مهندسی وب از علی‌اصغر موذنی.">
+    <link rel="canonical" href="https://aamoazzeni.github.io/fa/bornashid.html">
+    <link rel="alternate" hreflang="en" href="https://aamoazzeni.github.io/bornashid.html">
+    <link rel="alternate" hreflang="fa" href="https://aamoazzeni.github.io/fa/bornashid.html">
+    <link rel="alternate" hreflang="x-default" href="https://aamoazzeni.github.io/bornashid.html">
+    <link rel="icon" type="image/png" href="../assets/images/logo/Favicon.png">
+
+    <!-- Open Graph Metadata -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fa_IR">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:site_name" content="علی‌اصغر موذنی — پورتفولیوی علمی و پژوهشی">
+    <meta property="og:title" content="هوش مصنوعی و سامانه‌ها — معماری برناشید و هوش مصنوعی کاربردی | علی‌اصغر موذنی">
+    <meta property="og:description" content="ارکستراسیون RAG خصوصی (Dify + n8n)، یکپارچه‌سازی اختصاصی وردپرس با داشبورد دوگانه، سناریوهای مفهومی عمودی RAG و هوش مصنوعی مولد ویدیو از علی‌اصغر موذنی.">
+    <meta property="og:url" content="https://aamoazzeni.github.io/fa/bornashid.html">
+    <meta property="og:image" content="https://aamoazzeni.github.io/assets/images/profile/AA-Moazzeni-01.jpg">
+
+    <!-- Twitter Card Metadata -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="هوش مصنوعی و سامانه‌ها — معماری برناشید و هوش مصنوعی کاربردی | علی‌اصغر موذنی">
+    <meta name="twitter:description" content="مهندسی هوش مصنوعی کاربردی، زیست‌بوم RAG خصوصی با Dify و n8n، پایپلاین‌های ویدیوی مولد هوش مصنوعی و مسیر فنی (۱۳۹۲ تا ۱۴۰۵).">
+    <meta name="twitter:image" content="https://aamoazzeni.github.io/assets/images/profile/AA-Moazzeni-01.jpg">
+
+    <!-- Fonts (Preconnected; swappable to local ../assets/fonts/ woff2 files) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Prevent theme flash before paint -->
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem("moazzeni-theme");
+                if (saved === "light" || saved === "dark") {
+                    document.documentElement.setAttribute("data-theme", saved);
+                }
+            } catch (e) {}
+        })();
+    </script>
+
+    <!-- Local Self-Hosted Stylesheet -->
+    <link rel="stylesheet" href="../assets/css/styles.css">
+
+    <!-- RTL & Persian Typography Overrides for bornashid.html -->
+    <style>
+        html[dir="rtl"] body {
+            font-family: "Vazirmatn", -apple-system, BlinkMacSystemFont, "Segoe UI", Tahoma, sans-serif;
+            line-height: 1.85;
+        }
+
+        html[dir="rtl"] h1,
+        html[dir="rtl"] h2,
+        html[dir="rtl"] h3,
+        html[dir="rtl"] h4,
+        html[dir="rtl"] h5 {
+            line-height: 1.4;
+            letter-spacing: 0;
+        }
+
+        html[dir="rtl"] .section-kicker,
+        html[dir="rtl"] .brand-sub,
+        html[dir="rtl"] .status-pill,
+        html[dir="rtl"] .badge,
+        html[dir="rtl"] .card-kicker,
+        html[dir="rtl"] .nav-cv-btn,
+        html[dir="rtl"] .ai-metric-label,
+        html[dir="rtl"] .ai-metric-note,
+        html[dir="rtl"] .arch-node-sub,
+        html[dir="rtl"] .arch-spec-list,
+        html[dir="rtl"] .arch-flow-label,
+        html[dir="rtl"] .inspector-tab,
+        html[dir="rtl"] .inspector-card-kicker,
+        html[dir="rtl"] .ai-tag,
+        html[dir="rtl"] .ai-vertical-foot,
+        html[dir="rtl"] .trajectory-date {
+            font-family: "Vazirmatn", -apple-system, BlinkMacSystemFont, "Segoe UI", Tahoma, sans-serif;
+            letter-spacing: 0;
+            text-transform: none;
+        }
+
+        html[dir="rtl"] code,
+        html[dir="rtl"] .font-mono,
+        html[dir="rtl"] .inspector-path {
+            font-family: "Fira Code", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            direction: ltr;
+            unicode-bidi: isolate;
+        }
+
+        html[dir="rtl"] .skip-link {
+            left: auto;
+            right: 1rem;
+        }
+
+        html[dir="rtl"] .ai-metrics-grid {
+            text-align: right;
+        }
+
+        html[dir="rtl"] .inspector-chrome {
+            direction: ltr;
+        }
+
+        html[dir="rtl"] .ai-concept-banner {
+            border-left: 1px solid var(--border-subtle);
+            border-right: 3px solid var(--brand-accent);
+        }
+
+        html[dir="rtl"] .nav-lang-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            height: 2.35rem;
+            padding-inline: 0.7rem;
+            border-radius: 0.55rem;
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            color: var(--text-secondary);
+            font-family: "Fira Code", ui-monospace, monospace;
+            font-size: 0.76rem;
+            font-weight: 600;
+            transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
+        }
+
+        html[dir="rtl"] .nav-lang-btn:hover {
+            color: var(--brand-primary);
+            border-color: var(--border-primary);
+        }
+
+        html[dir="rtl"] .ltr-inline {
+            direction: ltr;
+            unicode-bidi: isolate;
+            display: inline-block;
+        }
+    </style>
+
+    <!-- Structured Data (JSON-LD: Person, WebPage & SoftwareApplication) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "Person",
+                "@id": "https://aamoazzeni.github.io/#person",
+                "name": "علی‌اصغر موذنی",
+                "alternateName": ["Ali Asghar Moazzeni", "Ali Asghar Moazeni"],
+                "url": "https://aamoazzeni.github.io/fa/",
+                "image": "https://aamoazzeni.github.io/assets/images/profile/AA-Moazzeni-01.jpg",
+                "email": "mailto:a.moazzeni@urd.ac.ir",
+                "telephone": "+98-919-295-8992",
+                "jobTitle": "پژوهشگر دکتری مدیریت رسانه و معمار سامانه‌های هوش مصنوعی کاربردی",
+                "description": "پژوهشگر میان‌رشته‌ای دکتری در پیوند میان مدیریت رسانه، هوش مصنوعی کاربردی (مدل‌های زبانی خصوصی، RAG و جریان‌های کاری عامل‌محور) و مدل‌سازی ساختاری روایت و طنز.",
+                "affiliation": {
+                    "@type": "CollegeOrUniversity",
+                    "name": "دانشگاه ادیان و مذاهب (URD)"
+                },
+                "sameAs": [
+                    "https://orcid.org/0009-0007-1373-3245",
+                    "https://scholar.google.com/citations?user=LuXP1mkAAAAJ&hl=en",
+                    "https://www.linkedin.com/in/ali-asghar-moazzeni"
+                ]
+            },
+            {
+                "@type": "WebPage",
+                "@id": "https://aamoazzeni.github.io/fa/bornashid.html",
+                "url": "https://aamoazzeni.github.io/fa/bornashid.html",
+                "inLanguage": "fa",
+                "name": "هوش مصنوعی و سامانه‌ها — معماری برناشید و هوش مصنوعی کاربردی",
+                "about": {
+                    "@id": "https://aamoazzeni.github.io/bornashid.html#bornashid"
+                },
+                "author": {
+                    "@id": "https://aamoazzeni.github.io/#person"
+                }
+            },
+            {
+                "@type": "SoftwareApplication",
+                "@id": "https://aamoazzeni.github.io/bornashid.html#bornashid",
+                "name": "برناشید (Bornashid)",
+                "applicationCategory": "BusinessApplication",
+                "operatingSystem": "Web, Cloud",
+                "url": "https://bornashid.ir",
+                "inLanguage": "fa",
+                "description": "زیست‌بوم RAG خصوصی دامنه‌محور و اتوماسیون جریان کار با یکپارچه‌سازی Dify، n8n و پلاگین اختصاصی وردپرس با داشبورد دوگانه (پورتال در حال توسعهٔ فعال؛ پایلوت‌های عملیاتی RAG مستقر شده‌اند).",
+                "creator": {
+                    "@id": "https://aamoazzeni.github.io/#person"
+                }
+            }
+        ]
+    }
+    </script>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">پرش به محتوای اصلی</a>
+
+    <!-- Navigation Bar -->
+    <header class="site-header">
+        <div class="container">
+            <div class="nav-inner">
+                <a href="index.html" class="brand-link" aria-label="علی‌اصغر موذنی — صفحه اصلی">
+                    <span class="brand-logo-frame">
+                        <img src="../assets/images/logo/moazzeni-logo-dark.svg" alt="نشان مونوگرام علی‌اصغر موذنی" width="34" height="34" class="brand-logo">
+                    </span>
+                    <span class="brand-text">
+                        <span class="brand-name">علی‌اصغر موذنی</span>
+                        <span class="brand-sub">رسانه &bull; هوش مصنوعی &bull; طنز</span>
+                    </span>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="nav-desktop" aria-label="ناوبری اصلی">
+                    <a href="index.html" class="nav-link">نمای کلی</a>
+                    <a href="academic.html" class="nav-link">پژوهش و رزومه</a>
+                    <a href="bornashid.html" class="nav-link is-active" aria-current="page">هوش مصنوعی و سامانه‌ها</a>
+                    <a href="portfolio.html" class="nav-link">پژوهش‌ـ‌آفرینش و رسانه</a>
+                </nav>
+
+                <!-- Utility Actions -->
+                <div class="nav-actions">
+                    <a href="../bornashid.html" hreflang="en" lang="en" class="nav-lang-btn" title="Switch to English version" aria-label="Switch to English version">EN</a>
+
+                    <button id="theme-toggle" type="button" class="theme-toggle" aria-label="تغییر به حالت روشن" aria-pressed="false">
+                        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <circle cx="12" cy="12" r="4"></circle>
+                            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+                        </svg>
+                        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                        </svg>
+                    </button>
+
+                    <a href="../Moazzeni-Academic-CV-EN.pdf" target="_blank" rel="noopener noreferrer" class="nav-cv-btn" title="پیش‌نمایش رزومه علمی (PDF — نسخه انگلیسی)">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                            <polyline points="14 2 14 8 20 8"></polyline>
+                            <line x1="16" y1="13" x2="8" y2="13"></line>
+                            <line x1="16" y1="17" x2="8" y2="17"></line>
+                        </svg>
+                        <span>رزومه (PDF)</span>
+                    </a>
+
+                    <button id="mobile-menu-btn" type="button" class="mobile-menu-btn" aria-label="باز و بسته کردن منوی ناوبری" aria-expanded="false" aria-controls="mobile-menu">
+                        <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <line x1="3" y1="6" x2="21" y2="6"></line>
+                            <line x1="3" y1="12" x2="21" y2="12"></line>
+                            <line x1="3" y1="18" x2="21" y2="18"></line>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Drawer -->
+        <nav id="mobile-menu" class="mobile-drawer" aria-label="ناوبری موبایل">
+            <div class="mobile-nav-list">
+                <a href="index.html" class="mobile-nav-link">نمای کلی</a>
+                <a href="academic.html" class="mobile-nav-link">پژوهش و رزومه</a>
+                <a href="bornashid.html" class="mobile-nav-link is-active" aria-current="page">هوش مصنوعی و سامانه‌ها</a>
+                <a href="portfolio.html" class="mobile-nav-link">پژوهش‌ـ‌آفرینش و رسانه</a>
+                <a href="../bornashid.html" hreflang="en" lang="en" class="mobile-nav-link">English Version (نسخه انگلیسی)</a>
+                <a href="../Moazzeni-Academic-CV-EN.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" style="margin-top: 0.5rem;">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                        <polyline points="14 2 14 8 20 8"></polyline>
+                    </svg>
+                    <span>پیش‌نمایش رزومه علمی (PDF انگلیسی)</span>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="page-hero">
+            <div class="container">
+                <div class="page-hero-inner reveal">
+                    <div class="status-pill">
+                        <span class="status-dot" aria-hidden="true"></span>
+                        <span>سامانه‌های هوش مصنوعی کاربردی، RAG خصوصی و رسانهٔ مولد (۱۴۰۴ تاکنون / 2025–Present)</span>
+                    </div>
+
+                    <h1 class="page-hero-title">
+                        معماری هوش مصنوعی کاربردی و <span class="text-gradient">برناشید</span>
+                    </h1>
+
+                    <p class="page-hero-lead">
+                        <strong>پژوهشگر میان‌رشته‌ای دکتری در پیوند میان مدیریت رسانه، هوش مصنوعی کاربردی (مدل‌های زبانی خصوصی، RAG و جریان‌های کاری عامل‌محور) و مدل‌سازی ساختاری روایت و طنز.</strong>
+                        <em>برناشید</em>—نامی فارسی برگرفته از مفهوم نوسازی، شادابی و احیا که توسط علی‌اصغر موذنی بنیان‌گذاری و معماری شده است—یک زیست‌بوم هوش مصنوعی کاربردی است که ارکستراسیون RAG خصوصی خودمیزبان مبتنی بر <strong>Dify + n8n</strong> را با یک <strong>پلاگین اختصاصی وردپرس با داشبورد دوگانه</strong> پیوند می‌دهد.
+                    </p>
+
+                    <!-- Architectural Summary Metrics -->
+                    <div class="ai-metrics-grid">
+                        <div class="ai-metric-card">
+                            <span class="ai-metric-label">هستهٔ ابری</span>
+                            <span class="ai-metric-value"><span class="ltr-inline">Dify + n8n</span></span>
+                            <span class="ai-metric-note">RAG دامنه‌محور</span>
+                        </div>
+                        <div class="ai-metric-card">
+                            <span class="ai-metric-label">پل کنترلی</span>
+                            <span class="ai-metric-value">داشبورد دوگانه</span>
+                            <span class="ai-metric-note ai-metric-note-accent">پورتال در حال توسعه</span>
+                        </div>
+                        <div class="ai-metric-card">
+                            <span class="ai-metric-label">کاوش دامنه‌ای</span>
+                            <span class="ai-metric-value">۳ سناریوی عمودی</span>
+                            <span class="ai-metric-note ai-metric-note-emerald">مدل‌های مفهومی RAG</span>
+                        </div>
+                        <div class="ai-metric-card">
+                            <span class="ai-metric-label">تحقیق و توسعهٔ مولد</span>
+                            <span class="ai-metric-value">پایپلاین ویدیوی AI</span>
+                            <span class="ai-metric-note">سنتز عصبی (۱۴۰۴ به بعد)</span>
+                        </div>
+                    </div>
+
+                    <div class="page-hero-actions">
+                        <a href="https://bornashid.ir" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <line x1="2" y1="12" x2="22" y2="12"></line>
+                                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                            </svg>
+                            <span>مشاهدهٔ پلتفرم آنلاین برناشید</span>
+                        </a>
+                        <a href="#architecture" class="btn btn-secondary">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <circle cx="12" cy="5" r="3"></circle>
+                                <circle cx="5" cy="19" r="3"></circle>
+                                <circle cx="19" cy="19" r="3"></circle>
+                                <line x1="12" y1="8" x2="5" y2="16"></line>
+                                <line x1="12" y1="8" x2="19" y2="16"></line>
+                            </svg>
+                            <span>بررسی نقشهٔ معماری فنی</span>
+                        </a>
+                    </div>
+
+                    <nav class="anchor-nav" aria-label="پرش به بخش‌های هوش مصنوعی و سامانه‌ها">
+                        <a href="#deployment-status" class="anchor-pill">سطح بلوغ و دامنهٔ پروژه</a>
+                        <a href="#architecture" class="anchor-pill">معماری ابر ترکیبی</a>
+                        <a href="#plugin-inspector" class="anchor-pill">بررسی‌گر داشبورد دوگانه</a>
+                        <a href="#ecosystem" class="anchor-pill">لایه‌های RAG و سناریوهای عمودی</a>
+                        <a href="#trajectory" class="anchor-pill">مسیر فنی (۱۳۹۲ تا ۱۴۰۵)</a>
+                    </nav>
+                </div>
+            </div>
+        </section>
+
+        <!-- Transparent Status & Scope Separation -->
+        <section id="deployment-status" class="section section-tight" aria-labelledby="status-heading">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-kicker">وضعیت شفاف مهندسی</span>
+                    <h2 id="status-heading" class="section-title">تفکیک بخش‌های عملیاتی، در حال توسعه و مفهومی</h2>
+                    <p class="section-subtitle">
+                        برای ارائهٔ تصویری روشن، صادقانه و قابل‌راستی‌آزمایی به داوران علمی و مهندسی، اجزای فعلی پروژهٔ برناشید در سه سطح بلوغ مجزا تفکیک شده‌اند.
+                    </p>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="ai-status-grid">
+                    <article class="ai-status-card ai-status-card-live reveal">
+                        <div>
+                            <span class="badge badge-emerald">۰۱ &bull; عملیاتی (پایلوت‌های غیررسمی)</span>
+                        </div>
+                        <h3>دستیارهای RAG مستقر و افزونه‌های چندزبانه</h3>
+                        <p>
+                            ربات‌های پاسخگوی خصوصی و دامنه‌محور ساخته‌شده بر بستر <strong>Dify + n8n</strong>—شامل هر دو ردهٔ <strong>دستیارها و ربات‌های مستقل هوش مصنوعی</strong> و <strong>افزونه‌های چندزبانهٔ قابل‌جاسازی در وب‌سایت</strong>—به‌صورت غیررسمی راه‌اندازی شده و برای چند مجموعه در حال بهره‌برداری هستند.
+                        </p>
+                    </article>
+
+                    <article class="ai-status-card ai-status-card-dev reveal">
+                        <div>
+                            <span class="badge badge-amber">۰۲ &bull; در حال توسعهٔ فعال</span>
+                        </div>
+                        <h3>پورتال SaaS، صورتحساب و پذیرش خودکار</h3>
+                        <p>
+                            رابط کاربری فارسی وب‌سایت در نشانی <a href="https://bornashid.ir" target="_blank" rel="noopener noreferrer" class="font-mono" style="color: var(--brand-primary);">bornashid.ir</a> آنلاین است، اما <strong>داشبورد مشتریان</strong>، <strong>پنل مدیریت</strong>، ماژول‌های مالی/فاکتور/پیش‌فاکتور، جریان‌های قرارداد و انتقال خودکار پایگاه دانش مشتریان همچنان در حال تکمیل مهندسی پیش از راه‌اندازی تجاری کامل هستند.
+                        </p>
+                    </article>
+
+                    <article class="ai-status-card ai-status-card-concept reveal">
+                        <div>
+                            <span class="badge badge-accent">۰۳ &bull; سناریوهای مفهومی کاربردی</span>
+                        </div>
+                        <h3>کاربردهای عمودی RAG مبتنی بر دامنه</h3>
+                        <p>
+                            سه کاربرد عمودی—<em>معلم هوش مصنوعی ۲۴ ساعته</em>، <em>مشاور مدیریت موازی</em> و <em>مشاور دینی، خانواده و تربیت</em>—<strong>محصولات فعال یا در حال راه‌اندازی نیستند</strong>؛ این سه مورد در ادامه صرفاً به عنوان سناریوهای مفهومی دامنه‌محور مستند شده‌اند تا نشان دهند این معماری RAG چگونه با پیکره‌های متنی تخصصی تطبیق می‌یابد.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 1: End-to-End Hybrid Cloud & Plugin Architecture -->
+        <section id="architecture" class="section section-surface" aria-labelledby="architecture-heading">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-kicker">نقشهٔ مهندسی سامانه</span>
+                    <h2 id="architecture-heading" class="section-title">معماری ابر ترکیبی و پلاگین برناشید</h2>
+                    <p class="section-subtitle">
+                        یک معماری چندمستأجره و تفکیک‌شده که ارکستراسیون هوش مصنوعی ابری و اتوماسیون جریان کار (<strong>Dify + n8n</strong> روی سرور ابری VPS) را از مدیریت مستأجران، امور مالی و کنترل یکپارچه‌سازی در یک <strong>پلاگین اختصاصی وردپرس با داشبورد دوگانه</strong> جدا می‌کند.
+                    </p>
+                    <div class="section-divider"></div>
+                </div>
+
+                <!-- 3-Tier Visual Pipeline -->
+                <div class="arch-pipeline">
+                    <!-- Tier 1: Cloud AI Engine -->
+                    <article class="arch-node reveal">
+                        <div>
+                            <div class="arch-node-top">
+                                <span class="badge badge-primary">لایه ۰۱ &bull; سرور ابری VPS</span>
+                                <svg class="icon-lg" style="color: var(--brand-primary);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
+                                </svg>
+                            </div>
+                            <h3 class="arch-node-title">موتور هوش مصنوعی و اتوماسیون</h3>
+                            <p class="arch-node-sub">پشتهٔ خودمیزبان <span class="ltr-inline">Dify + n8n</span></p>
+                            <p class="arch-node-desc">
+                                میزبانی‌شده بر روی سرور ابری اختصاصی. <strong>Dify</strong> پایپلاین‌های پرامپت، پارامترهای بازیابی و پایگاه‌های دانش برداری <strong>RAG</strong> خصوصی را مدیریت می‌کند، در حالی که <strong>n8n</strong> وب‌هوک‌های چندمرحله‌ای، مسیریابی پیام‌ها و رخدادهای بین‌سامانه‌ای را ارکستراسیون می‌نماید.
+                            </p>
+                        </div>
+                        <ul class="arch-spec-list">
+                            <li>
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                                    <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                                    <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                                </svg>
+                                <span>RAG خصوصی و نمایه‌سازی اسناد</span>
+                            </li>
+                            <li>
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <polyline points="16 18 22 12 16 6"></polyline>
+                                    <polyline points="8 6 2 12 8 18"></polyline>
+                                </svg>
+                                <span>ارکستراسیون پرامپت دامنه‌محور</span>
+                            </li>
+                            <li>
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                                </svg>
+                                <span>اتوماسیون جریان کار رویدادمحور با n8n</span>
+                            </li>
+                            <li>
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M21.21 15.89A10 10 0 1 1 8 2.83"></path>
+                                    <path d="M22 12A10 10 0 0 0 12 2v10z"></path>
+                                </svg>
+                                <span>تله‌متری مصرف توکن و سهمیه</span>
+                            </li>
+                        </ul>
+                    </article>
+
+                    <!-- Bidirectional Connector 1 -->
+                    <div class="arch-connector" aria-hidden="true">
+                        <div class="arch-flow-badge">
+                            <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="17 2 21 6 17 10"></polyline>
+                                <path d="M3 6h18"></path>
+                                <polyline points="7 14 3 18 7 22"></polyline>
+                                <path d="M21 18H3"></path>
+                            </svg>
+                            <span class="arch-flow-label">REST API و وب‌هوک‌ها</span>
+                        </div>
+                    </div>
+
+                    <!-- Tier 2: Custom WordPress Bridge Plugin -->
+                    <article class="arch-node arch-node-featured reveal">
+                        <div>
+                            <div class="arch-node-top">
+                                <span class="badge badge-accent">لایه ۰۲ &bull; پل مرکزی (در حال توسعه)</span>
+                                <svg class="icon-lg" style="color: var(--brand-accent);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M12 22v-5"></path>
+                                    <path d="M9 8V2"></path>
+                                    <path d="M15 8V2"></path>
+                                    <path d="M18 8v5a6 6 0 0 1-12 0V8z"></path>
+                                </svg>
+                            </div>
+                            <h3 class="arch-node-title">پلاگین اختصاصی وردپرس برناشید</h3>
+                            <p class="arch-node-sub arch-node-sub-accent">میان‌افزار یکپارچه‌ساز با داشبورد دوگانه (<span class="font-mono">bornashid.ir</span>)</p>
+                            <p class="arch-node-desc">
+                                بک‌اند یکپارچه‌ساز میان <strong>Dify</strong>، <strong>n8n</strong>، وب‌سایت مشتریان، حساب‌های پیام‌رسان مشتریان و <strong>درگاه پرداخت یکپارچه</strong>—ترکیب‌کنندهٔ راهبری چندمستأجره، مدیریت توکن/بسته/تیکت/پرداخت و ربات‌های اختصاصی خود مجموعهٔ برناشید.
+                            </p>
+                        </div>
+                        <div class="arch-subpanels">
+                            <div class="arch-subpanel">
+                                <strong>رابط الف: داشبورد مشتریان</strong>
+                                وضعیت ربات، پایش مصرف توکن، بسته‌های خدماتی، فاکتورها و پرداخت‌ها، تیکت‌های پشتیبانی و اتصال کانال‌ها.
+                            </div>
+                            <div class="arch-subpanel">
+                                <strong>رابط ب: پنل مدیریت</strong>
+                                تدارک چندمستأجره، نظارت بر قراردادها و امور مالی، ورود خودکار پایگاه دانش و مدیریت ناوگان ربات‌های اختصاصی.
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Bidirectional Connector 2 -->
+                    <div class="arch-connector" aria-hidden="true">
+                        <div class="arch-flow-badge arch-flow-badge-accent">
+                            <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="17 2 21 6 17 10"></polyline>
+                                <path d="M3 6h18"></path>
+                                <polyline points="7 14 3 18 7 22"></polyline>
+                                <path d="M21 18H3"></path>
+                            </svg>
+                            <span class="arch-flow-label">همگام‌سازی چندکاناله</span>
+                        </div>
+                    </div>
+
+                    <!-- Tier 3: Omnichannel Deployment & Gateways -->
+                    <article class="arch-node reveal">
+                        <div>
+                            <div class="arch-node-top">
+                                <span class="badge badge-emerald">لایه ۰۳ &bull; نقاط پایانی</span>
+                                <svg class="icon-lg" style="color: var(--brand-emerald);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                                </svg>
+                            </div>
+                            <h3 class="arch-node-title">کانال‌ها، وب‌سایت‌ها و پرداخت</h3>
+                            <p class="arch-node-sub arch-node-sub-emerald">نقاط تماس مشتریان و اتصالات بیرونی</p>
+                            <p class="arch-node-desc">
+                                دستیارهای عملیاتی RAG مبتنی بر Dify را به وب‌سایت‌ها و پلتفرم‌های پیام‌رسان مشتریان متصل می‌کند و هم‌زمان تسویهٔ پرداخت و دستیار اختصاصی راهنمای مشتریان برناشید را پشتیبانی می‌نماید.
+                            </p>
+                        </div>
+                        <ul class="arch-spec-list arch-spec-list-emerald">
+                            <li>
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <line x1="2" y1="12" x2="22" y2="12"></line>
+                                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                                </svg>
+                                <span>وب‌سایت مشتریان و ویجت‌های قابل‌جاسازی</span>
+                            </li>
+                            <li>
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                                </svg>
+                                <span>حساب‌های پیام‌رسان مشتریان</span>
+                            </li>
+                            <li>
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect>
+                                    <line x1="1" y1="10" x2="23" y2="10"></line>
+                                </svg>
+                                <span>درگاه پرداخت یکپارچه</span>
+                            </li>
+                            <li>
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M3 18v-6a9 9 0 0 1 18 0v6"></path>
+                                    <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"></path>
+                                </svg>
+                                <span>ربات اختصاصی فروش و پشتیبانی برناشید</span>
+                            </li>
+                        </ul>
+                    </article>
+                </div>
+
+                <!-- Interactive Dual-Dashboard Plugin Inspector (Accessible ARIA Tabs) -->
+                <div id="plugin-inspector" class="inspector-shell reveal" data-tabs-widget>
+                    <div class="inspector-bar">
+                        <div class="inspector-chrome">
+                            <span class="inspector-dot inspector-dot-red" aria-hidden="true"></span>
+                            <span class="inspector-dot inspector-dot-amber" aria-hidden="true"></span>
+                            <span class="inspector-dot inspector-dot-green" aria-hidden="true"></span>
+                            <span class="inspector-path">bornashid-core-plugin://dual-dashboard-inspector</span>
+                        </div>
+
+                        <div class="inspector-tablist" role="tablist" aria-label="ماژول‌های داشبورد پلاگین برناشید">
+                            <button
+                                type="button"
+                                role="tab"
+                                id="tab-client"
+                                class="inspector-tab"
+                                data-tab-target="client"
+                                aria-selected="true"
+                                aria-controls="panel-client"
+                                tabindex="0"
+                            >
+                                <span>۱. داشبورد مشتریان</span>
+                            </button>
+                            <button
+                                type="button"
+                                role="tab"
+                                id="tab-admin"
+                                class="inspector-tab"
+                                data-tab-target="admin"
+                                aria-selected="false"
+                                aria-controls="panel-admin"
+                                tabindex="-1"
+                            >
+                                <span>۲. پنل مدیریت</span>
+                            </button>
+                            <button
+                                type="button"
+                                role="tab"
+                                id="tab-internal"
+                                class="inspector-tab"
+                                data-tab-target="internal"
+                                aria-selected="false"
+                                aria-controls="panel-internal"
+                                tabindex="-1"
+                            >
+                                <span>۳. ربات‌های اختصاصی و پژوهشی</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Tab Panel 1: Customer Dashboard -->
+                    <div
+                        id="panel-client"
+                        class="inspector-panel"
+                        role="tabpanel"
+                        aria-labelledby="tab-client"
+                        data-tab-panel="client"
+                    >
+                        <div class="inspector-panel-head">
+                            <div>
+                                <span class="section-kicker" style="margin-bottom: 0;">رابط کاربری الف &bull; پورتال مشتریان</span>
+                                <h3>داشبورد سلف‌سرویس مشتری و تله‌متری ربات</h3>
+                                <p>طراحی‌شده برای ارائهٔ دید یکپارچه به سازمان‌های مشتری دربارهٔ میزان مصرف توکن، اتصالات کانال‌ها، سوابق مالی و پشتیبانی فنی.</p>
+                            </div>
+                            <span class="badge badge-amber">ماژول پورتال &bull; در حال توسعهٔ فعال</span>
+                        </div>
+                        <div class="inspector-cards">
+                            <div class="inspector-card">
+                                <div class="inspector-card-kicker">
+                                    <span>سنجش بسته و مصرف توکن</span>
+                                    <svg class="icon" style="color: var(--brand-primary);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <path d="M12 20V10"></path>
+                                        <path d="M18 20V4"></path>
+                                        <path d="M6 20v-4"></path>
+                                    </svg>
+                                </div>
+                                <h4>سهمیهٔ دستیار RAG خصوصی</h4>
+                                <div class="inspector-meter" aria-hidden="true">
+                                    <div class="inspector-meter-fill"></div>
+                                </div>
+                                <p>توکن‌های مصرفی را از تله‌متری Dify، سطح بستهٔ فعال دستیار و افزونه‌های متصل‌شده مانند پاسخگوی چندزبانهٔ قابل‌جاسازی رصد می‌کند.</p>
+                            </div>
+
+                            <div class="inspector-card">
+                                <div class="inspector-card-kicker">
+                                    <span>پل‌های چندکاناله</span>
+                                    <svg class="icon" style="color: var(--brand-accent);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+                                        <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+                                    </svg>
+                                </div>
+                                <h4>همگام‌سازی وب‌سایت و پیام‌رسان</h4>
+                                <p>تنظیمات اتصال میان دستیار دانش Dify هر سازمان، ویجت‌های گفت‌وگوی جاسازی‌شده در وب‌سایت و حساب‌های پیام‌رسان مسیریابی‌شده از طریق n8n را متمرکز می‌کند.</p>
+                            </div>
+
+                            <div class="inspector-card">
+                                <div class="inspector-card-kicker">
+                                    <span>امور مالی و میز پشتیبانی</span>
+                                    <svg class="icon" style="color: var(--brand-emerald);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect>
+                                        <line x1="1" y1="10" x2="23" y2="10"></line>
+                                    </svg>
+                                </div>
+                                <h4>پرداخت‌ها، فاکتورها و تیکت‌ها</h4>
+                                <p>معماری سامانه شامل درگاه پرداخت یکپارچه برای تمدید بسته‌ها، سوابق پیش‌فاکتور و فاکتور، قراردادهای خدماتی و میز تیکت پشتیبانی ساختاریافته است.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tab Panel 2: Admin Control Panel -->
+                    <div
+                        id="panel-admin"
+                        class="inspector-panel"
+                        role="tabpanel"
+                        aria-labelledby="tab-admin"
+                        data-tab-panel="admin"
+                        hidden
+                    >
+                        <div class="inspector-panel-head">
+                            <div>
+                                <span class="section-kicker" style="margin-bottom: 0; color: var(--brand-accent);">رابط کاربری ب &bull; مدیریت پلتفرم</span>
+                                <h3>راهبری چندمستأجره و کنترل جریان‌های کاری</h3>
+                                <p>مهندسی‌شده برای مدیر سامانهٔ برناشید جهت نظارت بر نمونه‌های مشتریان، استانداردسازی پذیرش و ممیزی مصرف سامانه در سطح مستأجران.</p>
+                            </div>
+                            <span class="badge badge-amber">ماژول مدیریت &bull; در حال توسعهٔ فعال</span>
+                        </div>
+                        <div class="inspector-cards">
+                            <div class="inspector-card">
+                                <div class="inspector-card-kicker">
+                                    <span>چرخهٔ عمر مستأجر و دانش</span>
+                                </div>
+                                <h4>تدارک سامانه و انتقال پایگاه دانش</h4>
+                                <p>فضاهای کاری Dify و پایپلاین‌های وب‌هوک n8n را به حساب‌های اختصاصی مشتریان روی <span class="font-mono">bornashid.ir</span> متصل می‌کند؛ پایپلاین‌های خودکار انتقال پایگاه دانش مشتریان در دست توسعهٔ فعال است.</p>
+                            </div>
+
+                            <div class="inspector-card">
+                                <div class="inspector-card-kicker">
+                                    <span>ممیزی مالی و سهمیه</span>
+                                </div>
+                                <h4>قراردادها، فاکتورها و دفتر کل</h4>
+                                <p>مصرف تجمیعی توکن‌ها، سطوح بسته‌های خدماتی، تسویه‌های درگاه پرداخت یکپارچه، صدور پیش‌فاکتور و فاکتور و سوابق قراردادها را پایش می‌کند.</p>
+                            </div>
+
+                            <div class="inspector-card">
+                                <div class="inspector-card-kicker">
+                                    <span>اتوماسیون عملیاتی</span>
+                                </div>
+                                <h4>مسیریابی وب‌هوک و تیکت‌ها</h4>
+                                <p>پیکربندی ربات‌ها، اتصال وب‌هوک پیام‌رسان‌ها و ارجاع تیکت‌های پشتیبانی را میان میان‌افزار وردپرس و پشتهٔ سرور ابری VPS تسهیل می‌کند.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tab Panel 3: First-Party & Research Bots -->
+                    <div
+                        id="panel-internal"
+                        class="inspector-panel"
+                        role="tabpanel"
+                        aria-labelledby="tab-internal"
+                        data-tab-panel="internal"
+                        hidden
+                    >
+                        <div class="inspector-panel-head">
+                            <div>
+                                <span class="section-kicker" style="margin-bottom: 0; color: var(--brand-emerald);">ماژول اختصاصی &bull; هوش مصنوعی داخلی و آزمایشگاهی</span>
+                                <h3>دستیارهای اختصاصی برناشید و آزمایشگاه پژوهشی شخصی</h3>
+                                <p>بخشی مجزا در لایهٔ مدیریت برای بهره‌برداری از دستیارهای اختصاصی خود برناشید در کنار آزمایش‌های کنترل‌شدهٔ پژوهشی RAG.</p>
+                            </div>
+                            <span class="badge badge-emerald">هستهٔ عملیاتی &bull; محیط آزمایشی فعال</span>
+                        </div>
+                        <div class="inspector-cards inspector-cards-two">
+                            <div class="inspector-card">
+                                <div class="inspector-card-kicker">
+                                    <span>بهره‌برداری داخلی (First-Party)</span>
+                                </div>
+                                <h4>ربات راهنما و مشاورهٔ مشتریان برناشید</h4>
+                                <p>این دستیار اختصاصی با تکیه بر زیرساخت Dify + RAG خود برناشید، به‌صورت ۲۴ ساعته با سازمان‌های بازدیدکننده از <span class="font-mono">bornashid.ir</span> تعامل می‌کند، به پرسش‌های فنی یکپارچه‌سازی پاسخ می‌دهد و انتخاب سرویس مناسب را راهنمایی می‌نماید.</p>
+                            </div>
+
+                            <div class="inspector-card">
+                                <div class="inspector-card-kicker">
+                                    <span>محیط آزمایشی پژوهش</span>
+                                </div>
+                                <h4>نمونه‌سازی RAG دانشگاهی و پیکره‌ای</h4>
+                                <p>بستری ایزوله درون همان پشتهٔ ابری فراهم می‌کند تا راهبردهای تکه‌بندی اسناد (Chunking)، دقت ارجاع به منبع و محافظ‌های پرامپت روی پیکره‌های علمی و علوم انسانی ارزیابی شوند.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Operational RAG Tiers & Conceptual Vertical Use Cases -->
+        <section id="ecosystem" class="section" aria-labelledby="ecosystem-heading">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-kicker">معماری ماژولار و کاوش دامنه‌ای</span>
+                    <h2 id="ecosystem-heading" class="section-title">لایه‌های عملیاتی RAG و سناریوهای مفهومی عمودی</h2>
+                    <p class="section-subtitle">
+                        هستهٔ فنی برناشید از دو لایهٔ عملیاتی خدمات RAG—<strong>دستیارهای مستقل هوش مصنوعی</strong> و <strong>افزونه‌های چندزبانهٔ قابل‌جاسازی در وب‌سایت</strong>—تشکیل شده که زیربنای سه سناریوی مفهومی عمودی مبتنی بر دامنه هستند.
+                    </p>
+                    <div class="section-divider"></div>
+                </div>
+
+                <!-- Layer A: Foundational Operational Tiers -->
+                <div class="ai-layer-head reveal">
+                    <div>
+                        <span class="section-kicker" style="margin-bottom: 0;">لایه الف &bull; رده‌های زیرساختی عملیاتی</span>
+                        <h3 class="ai-layer-title">دستیارهای پایهٔ RAG و افزونه‌های کارکردی</h3>
+                    </div>
+                    <span class="badge badge-emerald">مستقر در پایلوت‌های سازمانی غیررسمی</span>
+                </div>
+
+                <div class="ai-foundation-grid">
+                    <!-- Tier 1: Standalone AI Assistants -->
+                    <article class="ai-layer-card reveal">
+                        <div>
+                            <div class="ai-layer-card-head">
+                                <div class="icon-box" aria-hidden="true">
+                                    <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="3" y="11" width="18" height="10" rx="2"></rect>
+                                        <circle cx="12" cy="5" r="2"></circle>
+                                        <path d="M12 7v4"></path>
+                                        <line x1="8" y1="16" x2="8" y2="16"></line>
+                                        <line x1="16" y1="16" x2="16" y2="16"></line>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <span class="card-kicker" style="margin-top: 0;">رده ۰۱ &bull; استقرار پایه</span>
+                                    <h4>دستیارها و ربات‌های مستقل هوش مصنوعی</h4>
+                                </div>
+                            </div>
+                            <p style="margin-top: 1rem;">
+                                هر دستیار مستقل در محیط خودمیزبان <strong>Dify</strong> پیکربندی و مستقر می‌شود و سازمان را به یک سامانهٔ پاسخگویی خصوصی و دامنه‌محور مجهز می‌کند که بر اسناد، آیین‌نامه‌های اجرایی و پرسش‌های متداول همان مجموعه نمایه‌سازی شده و از طریق <strong>n8n</strong> به پیام‌رسان‌ها متصل می‌گردد.
+                            </p>
+                        </div>
+                        <div class="ai-tag-row">
+                            <span class="ai-tag">پایگاه دانش برداری خصوصی</span>
+                            <span class="ai-tag">محافظ‌های بازیابی (Guardrails)</span>
+                            <span class="ai-tag">استقرار در پیام‌رسان و وب</span>
+                        </div>
+                    </article>
+
+                    <!-- Tier 2: Embeddable Multilingual Website Add-ons -->
+                    <article class="ai-layer-card reveal">
+                        <div>
+                            <div class="ai-layer-card-head">
+                                <div class="icon-box icon-box-accent" aria-hidden="true">
+                                    <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M19.439 7.85c-.049.322.059.648.289.878l1.568 1.568c.47.47.706 1.087.706 1.704s-.235 1.233-.706 1.704l-1.611 1.611a.98.98 0 0 1-.837.276c-.47-.07-.802-.48-.968-.925a2.501 2.501 0 1 0-3.214 3.214c.446.166.855.497.925.968a.979.979 0 0 1-.276.837l-1.61 1.61a2.404 2.404 0 0 1-1.705.707 2.402 2.402 0 0 1-1.704-.706l-1.568-1.568a1.026 1.026 0 0 0-.877-.29c-.493.074-.84.504-1.02.968a2.5 2.5 0 1 1-3.237-3.237c.464-.18.894-.527.967-1.02a1.026 1.026 0 0 0-.289-.877l-1.568-1.568A2.402 2.402 0 0 1 1.998 12c0-.617.236-1.234.706-1.704L4.23 8.77c.24-.24.581-.353.917-.303.515.077.877.528 1.073 1.01a2.5 2.5 0 1 0 3.259-3.259c-.482-.196-.933-.558-1.01-1.073-.05-.336.062-.676.303-.917l1.525-1.525A2.402 2.402 0 0 1 12 1.998c.617 0 1.234.236 1.704.706l1.568 1.568c.23.23.556.338.877.29.493-.074.84-.504 1.02-.968a2.5 2.5 0 1 1 3.237 3.237c-.464.18-.894.527-.967 1.02z"></path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <span class="card-kicker" style="margin-top: 0;">رده ۰۲ &bull; توسعهٔ کارکردی</span>
+                                    <h4>افزونه‌های چندزبانهٔ قابل‌جاسازی در وب‌سایت</h4>
+                                </div>
+                            </div>
+                            <p style="margin-top: 1rem;">
+                                قابلیت‌های ماژولاری که بر روی دستیارهای پایهٔ RAG افزوده می‌شوند—به‌ویژه <strong>افزونهٔ پاسخگوی بینازبانی وب‌سایت</strong>، که به دستیار جاسازی‌شدهٔ سازمان امکان می‌دهد با بازدیدکنندگان بین‌المللی به زبان‌های گوناگون روان گفت‌وگو کند، در حالی که پاسخ‌های مستند را از یک پایگاه دانش اصلی واحد بازیابی می‌نماید.
+                            </p>
+                        </div>
+                        <div class="ai-tag-row">
+                            <span class="ai-tag">بازیابی RAG بینازبانی</span>
+                            <span class="ai-tag">همگام‌سازی دانش تک‌منبعی</span>
+                            <span class="ai-tag">ویجت وب قابل‌جاسازی</span>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Layer B: Conceptual Domain-Specific Use Cases -->
+                <div class="ai-layer-head reveal">
+                    <div>
+                        <span class="section-kicker" style="margin-bottom: 0; color: var(--brand-accent);">
+                            لایه ب &bull; ظرفیت‌های عمودی RAG
+                        </span>
+                        <h3 class="ai-layer-title">۳ سناریوی مفهومی کاربردی مبتنی بر دامنه</h3>
+                    </div>
+                    <span class="badge badge-accent">سناریوهای تشریحی معماری &bull; محصولات فعال نیستند</span>
+                </div>
+
+                <div class="ai-concept-banner reveal">
+                    <strong>شفاف‌سازی فنی:</strong> سه محور عمودی زیر <strong>سناریوهای مفهومی دامنه‌محور</strong> هستند و نه محصولات تجاری مستقر یا مدل‌های زبانی اختصاصاً آموزش‌داده‌شده. هر یک نشان می‌دهد که چگونه <strong>RAG دامنه‌محور</strong> برناشید، <strong>ارکستراسیون Dify + n8n</strong> و پایگاه‌های دانش خصوصیِ گزینش‌شده می‌توانند بدون آموزش مدل پایه از صفر، به حوزه‌های معرفتی تخصصی خدمت‌رسانی کنند.
+                </div>
+
+                <div class="ai-vertical-grid">
+                    <!-- Vertical 1: 24/7 AI Teacher -->
+                    <article class="ai-vertical-card reveal">
+                        <div>
+                            <div class="ai-vertical-top">
+                                <div class="icon-box" aria-hidden="true">
+                                    <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                                        <path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"></path>
+                                    </svg>
+                                </div>
+                                <span class="badge badge-primary">دامنه: مدارس غیردولتی</span>
+                            </div>
+                            <h4>معلم هوش مصنوعی ۲۴ ساعته</h4>
+                            <p>
+                                یک دستیار مفهومی آموزشی طراحی‌شده برای مدارس غیردولتی و غیرانتفاعی. این مدل با اتکای دقیق بر کتاب‌های درسی رسمی و طرح‌درس‌های تأییدشدهٔ معلمان از طریق <strong>RAG دامنه‌محور</strong> و ارکستراسیون پرامپت در <strong>Dify</strong>، همراهی شبانه‌روزی در تکالیف و تثبیت مفاهیم هم‌راستا با برنامهٔ درسی مدرسه را الگوسازی می‌کند.
+                            </p>
+                        </div>
+                        <div class="ai-vertical-foot">
+                            <span>RAG مبتنی بر برنامهٔ درسی</span>
+                            <span style="color: var(--brand-primary);">مفهوم فناوری آموزشی</span>
+                        </div>
+                    </article>
+
+                    <!-- Vertical 2: Parallel Management Advisor -->
+                    <article class="ai-vertical-card reveal">
+                        <div>
+                            <div class="ai-vertical-top">
+                                <div class="icon-box icon-box-accent" aria-hidden="true">
+                                    <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                                        <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                                    </svg>
+                                </div>
+                                <span class="badge badge-accent">دامنه: راهبری سازمانی</span>
+                            </div>
+                            <h4>مشاور مدیریت موازی / سازمانی</h4>
+                            <p>
+                                یک دستیار مفهومی پشتیبان تصمیم‌گیری برای <strong>راهبری سازمانی و کسب‌وکارها</strong>. با نمایه‌سازی اسناد راهبردی، بخشنامه‌های داخلی و سوابق عملیاتی در یک پایگاه دانش ایزوله که با <strong>Dify + n8n</strong> ارکستراسیون می‌شود، الگوی مشاورهٔ موازی ساختارمند را در جریان‌های مدیریتی به نمایش می‌گذارد.
+                            </p>
+                        </div>
+                        <div class="ai-vertical-foot">
+                            <span>RAG پایگاه دانش سازمانی</span>
+                            <span style="color: var(--brand-accent);">مفهوم مدیریتی</span>
+                        </div>
+                    </article>
+
+                    <!-- Vertical 3: Religious, Family & Upbringing Advisor -->
+                    <article class="ai-vertical-card reveal">
+                        <div>
+                            <div class="ai-vertical-top">
+                                <div class="icon-box icon-box-emerald" aria-hidden="true">
+                                    <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                                        <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                                    </svg>
+                                </div>
+                                <span class="badge badge-emerald">RAG علوم انسانی دیجیتال</span>
+                            </div>
+                            <h4>مشاور دینی، خانواده و تربیت</h4>
+                            <p>
+                                یک دستیار مفهومیِ مقید به پیکرهٔ متنی برای مؤسسات دینی و فرهنگی، مستند به آثار علمی و اندیشه‌ای گزینش‌شده—مانند پیکرهٔ فکری <strong>استاد علی صفایی حائری</strong>—در حوزه‌های اخلاق، پویایی خانواده و تعلیم و تربیت.
+                            </p>
+                            <div class="ai-vertical-research">
+                                <strong>زاویهٔ پژوهشی (علوم انسانی دیجیتال و هوش مصنوعی فرهنگی):</strong> کاوش در <em>RAG پیکرهٔ هرمنوتیکی (Hermeneutic Corpus RAG)</em>—اینکه چگونه بازیابی مستند به منبع، ردیابی اصالت ارجاع و مهار توهم مدل می‌توانند وفاداری تفسیری را در مجموعه‌های متنی تخصصی، کلاسیک و دینی حفظ کنند.
+                            </div>
+                        </div>
+                        <div class="ai-vertical-foot">
+                            <span>RAG پیکرهٔ هرمنوتیکی</span>
+                            <span style="color: var(--brand-emerald);">بازنمایی دانش</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Technical Trajectory (2013–2026) -->
+        <section id="trajectory" class="section section-surface" aria-labelledby="trajectory-heading">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-kicker">مسیر فنی (۱۳۹۲ تا ۱۴۰۵ / 2013–2026)</span>
+                    <h2 id="trajectory-heading" class="section-title">از پویانمایی و مهندسی وب تا هوش مصنوعی مولد</h2>
+                    <p class="section-subtitle">
+                        برناشید و فعالیت‌های من در هوش مصنوعی کاربردی بر ۱۳ سال تجربهٔ فنی پیوسته بنا شده است؛ از پایپلاین‌های پویانمایی دوبعدی و سه‌بعدی (از ۱۳۹۲) و مهندسی وردپرس و سئو تا کارآفرینی در پارک علم و فناوری، مدیریت کانال‌های پرمخاطب دیجیتال و هوش مصنوعی مولد ویدیو.
+                    </p>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="trajectory-grid">
+                    <!-- Column 1: Applied AI, Generative Video & Production Engineering -->
+                    <article class="trajectory-col reveal">
+                        <div>
+                            <div class="trajectory-col-head">
+                                <div class="icon-box icon-box-accent" aria-hidden="true">
+                                    <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <polygon points="23 7 16 12 23 17 23 7"></polygon>
+                                        <rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <span class="card-kicker" style="margin-top: 0;">تحقیق و توسعهٔ AI و فناوری تولید بصری (۱۳۹۲ تا ۱۴۰۵)</span>
+                                    <h3>ویدیوی مولد AI، RAG خصوصی و فعالیت‌های فناورانه</h3>
+                                </div>
+                            </div>
+                            <p class="trajectory-lead">
+                                در کنار ارکستراسیون RAG خصوصی، تمرکز اخیر من در تحقیق و توسعهٔ کاربردی بر <strong>پایپلاین‌های هوش مصنوعی مولد ویدیو</strong> است—تلفیق سنتز عصبی ویدیو، کنترل نما از طریق پرامپت و جریان‌های کاری چندمرحله‌ای بصری با بیش از یک دهه تجربهٔ عملی در پویانمایی، کارگردانی و فیلمنامه‌نویسی.
+                            </p>
+                        </div>
+
+                        <div class="trajectory-list">
+                            <div class="trajectory-row">
+                                <div class="trajectory-row-top">
+                                    <h4>سامانه‌های LLM و RAG خصوصی و سازمانی (برناشید)</h4>
+                                    <span class="trajectory-date">۱۴۰۴ تاکنون</span>
+                                </div>
+                                <p>معماری پایپلاین‌های بازیابی خودمیزبان <strong>Dify + n8n</strong>، ربات‌های عملیاتی پایلوت و میان‌افزار یکپارچه‌ساز پلاگین وردپرس با داشبورد دوگانه.</p>
+                            </div>
+
+                            <div class="trajectory-row">
+                                <div class="trajectory-row-top">
+                                    <h4>پایپلاین‌های تولید ویدیوی هوش مصنوعی مولد</h4>
+                                    <span class="trajectory-date">۱۴۰۴ تاکنون</span>
+                                </div>
+                                <p>ادغام جریان‌های کاری نوین تولید عصبی ویدیو با استوری‌بورد روایی، زمان‌بندی، کامپوزیت و حس کارگردانی شکل‌گرفته در بیش از ۱۲۰ قسمت تولیدشدهٔ پویانمایی و کمدی.</p>
+                            </div>
+
+                            <div class="trajectory-row">
+                                <div class="trajectory-row-top">
+                                    <h4>بنیان‌گذار و مدیر — هنرگه پویانمای محراب / محفل ابداع محراب</h4>
+                                    <span class="trajectory-date trajectory-date-muted">۱۳۹۸ (2019)</span>
+                                </div>
+                                <p>تأسیس و مدیریت واحد فناور ثبت‌شده در حوزهٔ پویانمایی و رسانهٔ دیجیتال در <strong>پارک علم و فناوری استان قم</strong>.</p>
+                            </div>
+
+                            <div class="trajectory-row">
+                                <div class="trajectory-row-top">
+                                    <h4>مهندسی پایپلاین پویانمایی دوبعدی/سه‌بعدی و موشن‌گرافیک</h4>
+                                    <span class="trajectory-date trajectory-date-muted">۱۳۹۲ تاکنون</span>
+                                </div>
+                                <p>اجرای عملی جریان‌های تولید با <strong>3ds Max، Maya، Anime Studio (Moho) و After Effects</strong>—که زیربنای تجربی و بصری پژوهش و توسعهٔ امروز در رسانه‌های مولد را تشکیل می‌دهد.</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Column 2: Web Engineering, SEO & Digital Media Operations -->
+                    <article class="trajectory-col reveal">
+                        <div>
+                            <div class="trajectory-col-head">
+                                <div class="icon-box" aria-hidden="true">
+                                    <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                                        <line x1="8" y1="21" x2="16" y2="21"></line>
+                                        <line x1="12" y1="17" x2="12" y2="21"></line>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <span class="card-kicker" style="margin-top: 0;">وب، سئو و سامانه‌های مخاطب (۱۳۹۶ تا ۱۴۰۳)</span>
+                                    <h3>مهندسی وردپرس، سئو و مقیاس‌دهی کانال‌ها</h3>
+                                </div>
+                            </div>
+                            <p class="trajectory-lead">
+                                میان‌افزار پلاگین وردپرس برناشید مستقیماً بر تجربهٔ پیشین در مهندسی کامل وب برای وب‌سایت‌های فروشگاهی، شرکتی و خبری، سئوی فنی، برندینگ دیجیتال و مدیریت مخاطبان گسترده در رسانه‌های دیجیتال تکیه دارد.
+                            </p>
+                        </div>
+
+                        <div class="trajectory-list">
+                            <div class="trajectory-row">
+                                <div class="trajectory-row-top">
+                                    <h4>مدیریت کانال دیجیتال — طنزمدیا &larr; موذنیوم</h4>
+                                    <span class="trajectory-date trajectory-date-muted">۱۴۰۱ تا ۱۴۰۳</span>
+                                </div>
+                                <p><strong>سابقهٔ مدیریت سابق</strong> یک کانال واحد طنز (با تغییر نام از <em>طنزمدیا</em> به <em>موذنیوم</em>) در پیام‌رسان <strong>ایتا</strong>، با میانگین <strong>حدود ۴۵٬۰۰۰ عضو</strong> و اوج <strong>حدود ۷۵٬۰۰۰ عضو</strong>.</p>
+                            </div>
+
+                            <div class="trajectory-row">
+                                <div class="trajectory-row-top">
+                                    <h4>وب‌سایت‌های فروشگاهی، شرکتی و خبری وردپرسی</h4>
+                                    <span class="trajectory-date trajectory-date-muted">۱۳۹۶ تا ۱۳۹۸</span>
+                                </div>
+                                <p>طراحی، سفارشی‌سازی و نگهداری فروشگاه‌های اینترنتی، وب‌سایت‌های سازمانی و پایگاه‌های خبری بر بستر وردپرس همراه با سئوی فنی محصول‌محور.</p>
+                            </div>
+
+                            <div class="trajectory-row">
+                                <div class="trajectory-row-top">
+                                    <h4>بازاریابی دیجیتال، مشاورهٔ ویدیویی و برندینگ آنلاین</h4>
+                                    <span class="trajectory-date trajectory-date-muted">۱۳۹۶ تا ۱۳۹۸</span>
+                                </div>
+                                <p>مشاوره به تیم‌های فرهنگی و تجاری در زمینهٔ رشد مخاطب در شبکه‌های اجتماعی، قیف‌های بازاریابی ویدیویی و جایگاه‌یابی برند آنلاین.</p>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Research-to-Practice Synergy Callout -->
+                <aside class="synergy-callout reveal" aria-labelledby="synergy-heading">
+                    <div class="synergy-callout-body">
+                        <span class="section-kicker" style="margin-bottom: 0;">هم‌افزایی پژوهش و اجرا</span>
+                        <h3 id="synergy-heading">چرا برناشید برای پژوهش‌های مدیریت رسانه و ارتباطات اهمیت دارد؟</h3>
+                        <p>
+                            در سراسر پژوهش دکتری من در <em>مدیریت رسانه</em> و کار ساختاری‌ام در داستان‌پردازی (ماتریس <em>طنزانندگی</em> و معماری روایی <em>کانتور</em>)، ارتباط انسانی از دریچهٔ قواعد صریح، لایه‌های شناختی و جریان‌های کاری نهادی مطالعه می‌شود. <strong>برناشید</strong> همان لنز ساختاری را در <strong>ارتباطات محاسباتی و هوش مصنوعی کاربردی</strong> عملیاتی می‌کند—و پیکره‌های متنیِ ساختارنیافتهٔ سازمانی، آموزشی و علوم انسانی را به سامانه‌های RAG قابل‌ممیزی و مستند به منبع تبدیل می‌نماید.
+                        </p>
+                    </div>
+                    <div class="synergy-callout-actions">
+                        <a href="academic.html" class="btn btn-primary btn-sm">مشاهدهٔ پژوهش و رزومه &larr;</a>
+                        <a href="portfolio.html" class="btn btn-secondary btn-sm">مشاهدهٔ پژوهش‌ـ‌آفرینش و رسانه &larr;</a>
+                    </div>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-inner">
+                <div>
+                    <p class="footer-copy">
+                        &copy; ۱۴۰۵ (2026) علی‌اصغر موذنی. پورتفولیوی میان‌رشته‌ای علمی و پژوهشی.
+                    </p>
+                    <p class="footer-meta">
+                        <a href="mailto:a.moazzeni@urd.ac.ir" class="ltr-inline">a.moazzeni@urd.ac.ir</a> &bull;
+                        <a href="tel:+989192958992" class="ltr-inline">+98 919 295 8992</a> &bull;
+                        <a href="https://aamoazzeni.github.io/fa/" class="ltr-inline">aamoazzeni.github.io</a>
+                    </p>
+                </div>
+
+                <div class="footer-links">
+                    <a href="../Moazzeni-Academic-CV-EN.pdf" target="_blank" rel="noopener noreferrer">رزومه علمی (PDF)</a>
+                    <span class="footer-sep" aria-hidden="true">|</span>
+                    <a href="https://orcid.org/0009-0007-1373-3245" target="_blank" rel="noopener noreferrer">ORCID</a>
+                    <span class="footer-sep" aria-hidden="true">|</span>
+                    <a href="https://scholar.google.com/citations?user=LuXP1mkAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">گوگل اسکولار</a>
+                    <span class="footer-sep" aria-hidden="true">|</span>
+                    <a href="https://www.linkedin.com/in/ali-asghar-moazzeni" target="_blank" rel="noopener noreferrer">لینکدین</a>
+                    <span class="footer-sep" aria-hidden="true">|</span>
+                    <a href="https://bornashid.ir" target="_blank" rel="noopener noreferrer">bornashid.ir</a>
+                    <span class="footer-sep" aria-hidden="true">|</span>
+                    <a href="../bornashid.html" hreflang="en" lang="en">English</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Local Self-Hosted Script -->
+    <script src="../assets/js/main.js" defer></script>
+</body>
+</html>

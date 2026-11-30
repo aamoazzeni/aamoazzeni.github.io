@@ -1,0 +1,1263 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>پژوهش و رزومه علمی | علی اصغر موذنی — مدیریت رسانه، هوش مصنوعی کاربردی و مدل‌سازی صوری طنز</title>
+    <meta name="description" content="رزومه کامل دانشگاهی و کارنامه پژوهشی علی اصغر موذنی — دانشجوی دکتری مدیریت رسانه (دانشگاه ادیان و مذاهب، معدل ۱۸)، مقاله علمی-پژوهشی در حوزه طنز، تدریس، دوره‌های تخصصی و ۱۴ مهارت میان‌رشته‌ای.">
+    <link rel="canonical" href="https://aamoazzeni.github.io/fa/academic.html">
+    <link rel="alternate" hreflang="fa" href="https://aamoazzeni.github.io/fa/academic.html">
+    <link rel="alternate" hreflang="en" href="https://aamoazzeni.github.io/academic.html">
+    <link rel="alternate" hreflang="x-default" href="https://aamoazzeni.github.io/academic.html">
+    <link rel="icon" type="image/png" href="../assets/images/logo/Favicon.png">
+
+    <!-- Open Graph Metadata -->
+    <meta property="og:type" content="profile">
+    <meta property="og:locale" content="fa_IR">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:site_name" content="علی اصغر موذنی — وب‌سایت علمی و پژوهشی">
+    <meta property="og:title" content="پژوهش و رزومه علمی | علی اصغر موذنی">
+    <meta property="og:description" content="پژوهشگر میان‌رشته‌ای دکتری در پیوند مدیریت رسانه، هوش مصنوعی کاربردی (مدل‌های زبانی خصوصی، RAG و جریان‌های کاری عامل‌محور) و مدل‌سازی صوری روایت و طنز.">
+    <meta property="og:url" content="https://aamoazzeni.github.io/fa/academic.html">
+    <meta property="og:image" content="https://aamoazzeni.github.io/assets/images/profile/AA-Moazzeni-01.jpg">
+
+    <!-- Twitter Card Metadata -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="پژوهش و رزومه علمی | علی اصغر موذنی">
+    <meta name="twitter:description" content="سوابق تحصیلی، مقاله علمی-پژوهشی رتبه ب (با استناد APA و BibTeX)، وضعیت رساله دکتری، تدریس، دوره‌های تخصصی و ۱۴ مهارت میان‌رشته‌ای.">
+    <meta name="twitter:image" content="https://aamoazzeni.github.io/assets/images/profile/AA-Moazzeni-01.jpg">
+
+    <!-- Fonts: Vazirmatn for Persian + Inter & Fira Code for Latin/Code -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Prevent theme flash before paint -->
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem("moazzeni-theme");
+                if (saved === "light" || saved === "dark") {
+                    document.documentElement.setAttribute("data-theme", saved);
+                }
+            } catch (e) {}
+        })();
+    </script>
+
+    <!-- Local Self-Hosted Stylesheet -->
+    <link rel="stylesheet" href="../assets/css/styles.css">
+
+    <!-- RTL & Persian Typography Overrides -->
+    <style>
+        html[dir="rtl"],
+        html[dir="rtl"] body {
+            font-family: "Vazirmatn", "Inter", system-ui, -apple-system, sans-serif;
+            letter-spacing: 0;
+        }
+
+        html[dir="rtl"] h1,
+        html[dir="rtl"] h2,
+        html[dir="rtl"] h3,
+        html[dir="rtl"] .brand-name,
+        html[dir="rtl"] .brand-sub,
+        html[dir="rtl"] .section-kicker,
+        html[dir="rtl"] .section-title,
+        html[dir="rtl"] .cv-block-title,
+        html[dir="rtl"] .cv-block-count,
+        html[dir="rtl"] .badge,
+        html[dir="rtl"] .timeline-date,
+        html[dir="rtl"] .skill-year,
+        html[dir="rtl"] .lang-level,
+        html[dir="rtl"] .nav-cv-btn,
+        html[dir="rtl"] .card-kicker,
+        html[dir="rtl"] .citation-tab,
+        html[dir="rtl"] .copy-btn,
+        html[dir="rtl"] .citation-status {
+            font-family: "Vazirmatn", "Inter", system-ui, sans-serif;
+            letter-spacing: 0;
+            text-transform: none;
+        }
+
+        html[dir="rtl"] .font-mono,
+        html[dir="rtl"] .citation-code[dir="ltr"],
+        html[dir="rtl"] .doi-link {
+            font-family: "Fira Code", ui-monospace, monospace;
+        }
+
+        html[dir="rtl"] .skip-link {
+            left: auto;
+            right: 1rem;
+        }
+
+        /* Mirror Education Timeline for RTL */
+        html[dir="rtl"] .timeline {
+            padding-left: 0;
+            padding-right: 1.85rem;
+            border-left: none;
+            border-right: 2px solid var(--border-strong);
+            margin-left: 0;
+            margin-right: 0.5rem;
+        }
+
+        html[dir="rtl"] .timeline-dot {
+            left: auto;
+            right: -2.35rem;
+        }
+
+        /* Mirror Merit Banner accent border for RTL */
+        html[dir="rtl"] .merit-banner {
+            border-left: 1px solid var(--border-primary);
+            border-right: 4px solid var(--brand-emerald);
+        }
+
+        /* Mirror Key-Value Sidebar alignment for RTL */
+        html[dir="rtl"] .kv-val {
+            text-align: left;
+        }
+
+        /* Keep LTR code/citation blocks readable */
+        html[dir="rtl"] .citation-code[dir="ltr"] {
+            direction: ltr;
+            text-align: left;
+        }
+
+        html[dir="rtl"] .citation-code[dir="rtl"] {
+            font-family: "Vazirmatn", system-ui, sans-serif;
+            font-size: 0.82rem;
+            line-height: 1.8;
+            text-align: right;
+        }
+
+        .lang-switch-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            height: 2.35rem;
+            padding: 0 0.65rem;
+            border-radius: 0.55rem;
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            color: var(--text-secondary);
+            font-family: "Inter", "Fira Code", sans-serif;
+            font-size: 0.76rem;
+            font-weight: 700;
+            letter-spacing: 0.03em;
+            transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
+        }
+
+        .lang-switch-btn:hover {
+            color: var(--brand-primary);
+            border-color: var(--border-primary);
+        }
+    </style>
+
+    <!-- Structured Data (JSON-LD: Person, ProfilePage & ScholarlyArticle) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "Person",
+                "@id": "https://aamoazzeni.github.io/#person",
+                "name": "علی اصغر موذنی",
+                "alternateName": ["Ali Asghar Moazzeni", "Ali Asghar Moazeni"],
+                "url": "https://aamoazzeni.github.io/fa/",
+                "image": "https://aamoazzeni.github.io/assets/images/profile/AA-Moazzeni-01.jpg",
+                "email": "mailto:a.moazzeni@urd.ac.ir",
+                "telephone": "+98-919-295-8992",
+                "jobTitle": "دانشجوی دکتری مدیریت رسانه و معمار سامانه‌های هوش مصنوعی کاربردی",
+                "description": "پژوهشگر میان‌رشته‌ای دکتری در پیوند مدیریت رسانه، هوش مصنوعی کاربردی (مدل‌های زبانی خصوصی، RAG و جریان‌های کاری عامل‌محور) و مدل‌سازی صوری روایت و طنز.",
+                "affiliation": {
+                    "@type": "CollegeOrUniversity",
+                    "name": "دانشگاه ادیان و مذاهب",
+                    "address": {
+                        "@type": "PostalAddress",
+                        "addressLocality": "قم",
+                        "addressCountry": "IR"
+                    }
+                },
+                "alumniOf": [
+                    {
+                        "@type": "CollegeOrUniversity",
+                        "name": "دانشگاه صداوسیمای جمهوری اسلامی ایران"
+                    },
+                    {
+                        "@type": "CollegeOrUniversity",
+                        "name": "دانشگاه علوم اسلامی رضوی"
+                    }
+                ],
+                "sameAs": [
+                    "https://orcid.org/0009-0007-1373-3245",
+                    "https://scholar.google.com/citations?user=LuXP1mkAAAAJ&hl=en",
+                    "https://www.linkedin.com/in/ali-asghar-moazzeni"
+                ]
+            },
+            {
+                "@type": "ProfilePage",
+                "@id": "https://aamoazzeni.github.io/fa/academic.html",
+                "url": "https://aamoazzeni.github.io/fa/academic.html",
+                "inLanguage": "fa",
+                "name": "پژوهش و رزومه علمی — علی اصغر موذنی",
+                "mainEntity": {
+                    "@id": "https://aamoazzeni.github.io/#person"
+                }
+            },
+            {
+                "@type": "ScholarlyArticle",
+                "@id": "https://doi.org/10.22083/scsj.2026.561053.1340",
+                "headline": "مرور نظام‌مند پژوهش‌های طنز در ایران",
+                "alternativeHeadline": "A Systematic Review of Humor Research in Iran",
+                "author": [
+                    {
+                        "@id": "https://aamoazzeni.github.io/#person"
+                    },
+                    {
+                        "@type": "Person",
+                        "name": "حسن بشیر"
+                    }
+                ],
+                "datePublished": "2026",
+                "isPartOf": {
+                    "@type": "Periodical",
+                    "name": "نشریه مطالعات راهبردی فرهنگ"
+                },
+                "volumeNumber": "6",
+                "issueNumber": "3",
+                "pagination": "303-331",
+                "inLanguage": "fa",
+                "abstract": "مرور نظام‌مند کتاب‌سنجی و مضمونی بر ۸۷ پژوهش علمی-پژوهشی ایرانی در حوزه طنز؛ شناسایی نظریه ناهماهنگی به‌عنوان چارچوب غالب تحلیلی و آشکارسازی شکاف روش‌شناختی در پژوهش‌های کمّی، آمیخته و مدیریت نهادی سریال‌های کمدی تلویزیونی.",
+                "identifier": "https://doi.org/10.22083/scsj.2026.561053.1340",
+                "sameAs": "https://doi.org/10.22083/scsj.2026.561053.1340"
+            }
+        ]
+    }
+    </script>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">پرش به محتوای اصلی</a>
+
+    <!-- Navigation Bar -->
+    <header class="site-header">
+        <div class="container">
+            <div class="nav-inner">
+                <a href="index.html" class="brand-link" aria-label="علی اصغر موذنی — صفحه اصلی">
+                    <span class="brand-logo-frame">
+                        <img src="../assets/images/logo/moazzeni-logo-dark.svg" alt="نشان مونوگرام علی اصغر موذنی" width="34" height="34" class="brand-logo">
+                    </span>
+                    <span class="brand-text">
+                        <span class="brand-name">علی اصغر موذنی</span>
+                        <span class="brand-sub">رسانه &bull; هوش مصنوعی &bull; طنز</span>
+                    </span>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="nav-desktop" aria-label="ناوبری اصلی">
+                    <a href="index.html" class="nav-link">نمای کلی</a>
+                    <a href="academic.html" class="nav-link is-active" aria-current="page">پژوهش و رزومه</a>
+                    <a href="bornashid.html" class="nav-link">هوش مصنوعی و سامانه‌ها</a>
+                    <a href="portfolio.html" class="nav-link">پژوهش-آفرینی و رسانه</a>
+                </nav>
+
+                <!-- Utility Actions -->
+                <div class="nav-actions">
+                    <a href="../academic.html" class="lang-switch-btn" hreflang="en" lang="en" title="Switch to English version" aria-label="Switch to English version">EN</a>
+
+                    <button id="theme-toggle" type="button" class="theme-toggle" aria-label="تغییر به حالت روشن" aria-pressed="false">
+                        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <circle cx="12" cy="12" r="4"></circle>
+                            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+                        </svg>
+                        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                        </svg>
+                    </button>
+
+                    <a href="../Moazzeni-Academic-CV-FA.pdf" target="_blank" rel="noopener noreferrer" class="nav-cv-btn" title="مشاهده رزومه علمی (PDF)">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                            <polyline points="14 2 14 8 20 8"></polyline>
+                            <line x1="16" y1="13" x2="8" y2="13"></line>
+                            <line x1="16" y1="17" x2="8" y2="17"></line>
+                        </svg>
+                        <span>رزومه (PDF)</span>
+                    </a>
+
+                    <button id="mobile-menu-btn" type="button" class="mobile-menu-btn" aria-label="باز و بسته کردن منوی ناوبری" aria-expanded="false" aria-controls="mobile-menu">
+                        <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <line x1="3" y1="6" x2="21" y2="6"></line>
+                            <line x1="3" y1="12" x2="21" y2="12"></line>
+                            <line x1="3" y1="18" x2="21" y2="18"></line>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Drawer -->
+        <nav id="mobile-menu" class="mobile-drawer" aria-label="ناوبری موبایل">
+            <div class="mobile-nav-list">
+                <a href="index.html" class="mobile-nav-link">نمای کلی</a>
+                <a href="academic.html" class="mobile-nav-link is-active" aria-current="page">پژوهش و رزومه</a>
+                <a href="bornashid.html" class="mobile-nav-link">هوش مصنوعی و سامانه‌ها</a>
+                <a href="portfolio.html" class="mobile-nav-link">پژوهش-آفرینی و رسانه</a>
+                <a href="../academic.html" class="mobile-nav-link" hreflang="en" lang="en">English Version (EN)</a>
+                <a href="../Moazzeni-Academic-CV-FA.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" style="margin-top: 0.5rem;">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                        <polyline points="14 2 14 8 20 8"></polyline>
+                    </svg>
+                    <span>مشاهده رزومه علمی (PDF)</span>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <!-- Subpage Hero Header -->
+        <section class="page-hero">
+            <div class="container">
+                <div class="page-hero-inner reveal">
+                    <span class="section-kicker">رزومه دانشگاهی و کارنامه پژوهشی</span>
+                    <h1 class="page-hero-title">پژوهش و <span class="text-gradient">رزومه علمی</span></h1>
+                    <p class="page-hero-lead">
+                        <strong>پژوهشگر میان‌رشته‌ای دکتری در پیوند مدیریت رسانه، هوش مصنوعی کاربردی (مدل‌های زبانی خصوصی، RAG و جریان‌های کاری عامل‌محور) و مدل‌سازی صوری روایت و طنز.</strong>
+                        فعالیت علمی من مرور نظام‌مند ادبیات، مدیریت نهادی رسانه ملی و مهندسی ساختاری کمدی را با سامانه‌های دانش محاسباتی و بیش از یک دهه تجربهٔ میدانی در تولید رسانه پیوند می‌دهد.
+                    </p>
+
+                    <div class="page-hero-actions">
+                        <a href="../Moazzeni-Academic-CV-FA.pdf" download class="btn btn-primary">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                <polyline points="7 10 12 15 17 10"></polyline>
+                                <line x1="12" y1="15" x2="12" y2="3"></line>
+                            </svg>
+                            <span>دانلود رزومه علمی (PDF)</span>
+                        </a>
+                        <a href="../Moazzeni-Academic-CV-FA.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                <polyline points="15 3 21 3 21 9"></polyline>
+                                <line x1="10" y1="14" x2="21" y2="3"></line>
+                            </svg>
+                            <span>مشاهده رزومه در مرورگر</span>
+                        </a>
+                    </div>
+
+                    <nav class="anchor-nav" aria-label="پرش به بخش‌های رزومه">
+                        <a href="#education" class="anchor-pill">سوابق تحصیلی (۵)</a>
+                        <a href="#publications" class="anchor-pill">انتشارات و پژوهش‌ها</a>
+                        <a href="#honors" class="anchor-pill">افتخارات</a>
+                        <a href="#teaching" class="anchor-pill">تدریس و کارگاه‌ها (۶)</a>
+                        <a href="#training" class="anchor-pill">دوره‌های تخصصی (۸)</a>
+                        <a href="#skills" class="anchor-pill">۱۴ مهارت تخصصی</a>
+                        <a href="#languages" class="anchor-pill">زبان‌ها</a>
+                    </nav>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Academic Record Grid -->
+        <section class="section">
+            <div class="container">
+                <div class="academic-layout">
+                    <!-- Main Column (8 cols) -->
+                    <div class="academic-main">
+
+                        <!-- 1. Education (5 Entries) -->
+                        <section id="education" class="cv-block reveal" aria-labelledby="education-heading">
+                            <div class="cv-block-header">
+                                <h2 id="education-heading" class="cv-block-title">
+                                    <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                                        <path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"></path>
+                                    </svg>
+                                    <span>سوابق تحصیلی</span>
+                                </h2>
+                                <span class="cv-block-count">۵ مدرک دانشگاهی و حوزوی</span>
+                            </div>
+
+                            <div class="timeline">
+                                <!-- 1. PhD -->
+                                <article class="timeline-item">
+                                    <span class="timeline-dot timeline-dot-active" aria-hidden="true"></span>
+                                    <div class="timeline-head">
+                                        <span class="timeline-date">شهریور ۱۴۰۳ – ادامه دارد (سپتامبر ۲۰۲۴ – اکنون)</span>
+                                        <span class="badge badge-emerald">معدل: ۱۸.۰۰ از ۲۰</span>
+                                    </div>
+                                    <h3>دکتری مدیریت رسانه</h3>
+                                    <p class="timeline-inst">دانشکده علوم اجتماعی، دانشگاه ادیان و مذاهب، قم</p>
+                                    <div class="detail-box">
+                                        <p>
+                                            <strong>عنوان رساله:</strong> <em>«الگوی مدیریت طنز در سریال‌های طنز رسانه ملی: از وضعیت موجود تا وضعیت مطلوب»</em>.
+                                        </p>
+                                        <p>
+                                            <strong>استاد راهنما:</strong> دکتر حسن بشیر (دانشگاه امام صادق علیه‌السلام).
+                                        </p>
+                                        <p>
+                                            <strong>وضعیت تحصیلی دکتری:</strong> بهره‌مندی از <strong>معافیت رسمی از آزمون جامع دکتری</strong> به استناد <strong>معدل ۱۸.۰۰ از ۲۰</strong> و انتشار یک مقالهٔ علمی-پژوهشی با رتبه «ب» به‌عنوان نویسندهٔ اول و مسئول.
+                                        </p>
+                                        <div class="detail-box-badges">
+                                            <span class="badge badge-primary">پروپوزال اجمالی مصوب؛ پیش از تصویب پروپوزال تفصیلی</span>
+                                            <span class="badge badge-accent">دفاع پیش‌بینی‌شده: ۱۴۰۶–۱۴۰۷ (۲۰۲۷–۲۰۲۸)</span>
+                                        </div>
+                                    </div>
+                                </article>
+
+                                <!-- 2. MA -->
+                                <article class="timeline-item">
+                                    <span class="timeline-dot timeline-dot-accent" aria-hidden="true"></span>
+                                    <div class="timeline-head">
+                                        <span class="timeline-date timeline-date-muted">شهریور ۱۳۹۳ – شهریور ۱۳۹۵ (سپتامبر ۲۰۱۴ – سپتامبر ۲۰۱۶)</span>
+                                        <span class="badge badge-amber">پایان‌نامه برگزیده و دانشجوی نمونه (۱۳۹۶)</span>
+                                    </div>
+                                    <h3>کارشناسی ارشد ادبیات نمایشی (گرایش فیلمنامه‌نویسی)</h3>
+                                    <p class="timeline-inst">دانشگاه صداوسیمای جمهوری اسلامی ایران، تهران / قم</p>
+                                    <div class="detail-box">
+                                        <p>
+                                            <strong>پایان‌نامه کارشناسی ارشد:</strong> <em>«بررسی تطبیقی ساختار روایت در نرم‌افزار ایده‌پرداز کانتور و ساختار سفر قهرمان»</em>.
+                                        </p>
+                                    </div>
+                                </article>
+
+                                <!-- 3. BA Islamic History -->
+                                <article class="timeline-item">
+                                    <span class="timeline-dot" aria-hidden="true"></span>
+                                    <div class="timeline-head">
+                                        <span class="timeline-date timeline-date-muted">شهریور ۱۳۸۷ – تیر ۱۳۹۲ (سپتامبر ۲۰۰۸ – ژوئیه ۲۰۱۳)</span>
+                                        <span class="badge badge-neutral">تحصیل هم‌زمان دو رشته</span>
+                                    </div>
+                                    <h3>کارشناسی تاریخ اسلام</h3>
+                                    <p class="timeline-inst">دانشگاه علوم اسلامی رضوی، مشهد</p>
+                                    <div class="detail-box">
+                                        <p>
+                                            هم‌زمان با رشتهٔ دوم کارشناسی به پایان رسید و پایه‌ای استوار در روش‌شناسی تاریخ‌نگاری، نقد منابع آرشیوی و تحلیل فرهنگی بلندمدت فراهم آورد.
+                                        </p>
+                                    </div>
+                                </article>
+
+                                <!-- 4. BA-Equivalent Islamic Jurisprudence & Law -->
+                                <article class="timeline-item">
+                                    <span class="timeline-dot" aria-hidden="true"></span>
+                                    <div class="timeline-head">
+                                        <span class="timeline-date timeline-date-muted">شهریور ۱۳۸۷ – تیر ۱۳۹۲ (سپتامبر ۲۰۰۸ – ژوئیه ۲۰۱۳)</span>
+                                        <span class="badge badge-neutral">تحصیل هم‌زمان دو رشته</span>
+                                    </div>
+                                    <h3>مدرک معادل کارشناسی فقه و مبانی حقوق</h3>
+                                    <p class="timeline-inst">دانشگاه علوم اسلامی رضوی، مشهد</p>
+                                    <div class="detail-box">
+                                        <p>
+                                            اخذشده هم‌زمان با کارشناسی تاریخ اسلام؛ تقویت‌کنندهٔ استدلال نظام‌مند حقوقی-هنجاری و رده‌بندی مفهومی ساختاریافته.
+                                        </p>
+                                    </div>
+                                </article>
+
+                                <!-- 5. Qom Seminary Level 1 -->
+                                <article class="timeline-item">
+                                    <span class="timeline-dot" aria-hidden="true"></span>
+                                    <div class="timeline-head">
+                                        <span class="timeline-date timeline-date-muted">مدرک حوزوی</span>
+                                        <span class="badge badge-neutral">مطالعات متون کلاسیک</span>
+                                    </div>
+                                    <h3>سطح یک حوزه علمیه قم</h3>
+                                    <p class="timeline-inst">حوزه علمیه قم</p>
+                                    <div class="detail-box">
+                                        <p>
+                                            <strong>ارزش پژوهشی میان‌رشته‌ای:</strong> ایجاد بنیان استوار در فهم و تفسیر متون کلاسیک عربی و فارسی، هرمنوتیک و سنت‌های اخلاقی-فرهنگی که مستقیماً در تحلیل گفتمان کیفی، اخلاق رسانه و مدل‌سازی دانش حوزه‌محور در مطالعات رسانهٔ فرهنگی و دینی ایران به کار می‌آید.
+                                        </p>
+                                    </div>
+                                </article>
+                            </div>
+                        </section>
+
+                        <!-- 2. Research & Publications (Transparent Separation) -->
+                        <section id="publications" class="cv-block reveal" aria-labelledby="publications-heading">
+                            <div class="cv-block-header">
+                                <h2 id="publications-heading" class="cv-block-title">
+                                    <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                                        <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                                    </svg>
+                                    <span>پژوهش‌ها و انتشارات</span>
+                                </h2>
+                                <span class="cv-block-count">منتشرشده &bull; در دست تدوین &bull; ساختاری و تجربی</span>
+                            </div>
+
+                            <div class="pub-stack">
+                                <!-- Published Peer-Reviewed Article -->
+                                <article class="pub-card pub-card-featured">
+                                    <div class="pub-meta-row">
+                                        <div style="display: flex; flex-wrap: wrap; gap: 0.45rem;">
+                                            <span class="badge badge-emerald">مقاله علمی-پژوهشی چاپ‌شده (تنها مقاله داوری‌شده)</span>
+                                            <span class="badge badge-primary">نویسنده اول و مسئول</span>
+                                            <span class="badge badge-neutral">نشریه علمی-پژوهشی رتبه «ب»</span>
+                                        </div>
+                                        <span class="timeline-date">پاییز ۱۴۰۵ (۲۰۲۶)</span>
+                                    </div>
+
+                                    <h3 class="pub-title">مرور نظام‌مند پژوهش‌های طنز در ایران</h3>
+
+                                    <p class="pub-ref">
+                                        <strong>موذنی، علی اصغر</strong>، و بشیر، حسن. (۱۴۰۵). مرور نظام‌مند پژوهش‌های طنز در ایران. <em>نشریه مطالعات راهبردی فرهنگ</em>، دوره ۶، شماره ۳ (شماره پیاپی ۲۳)، صص. ۳۰۳–۳۳۱.
+                                    </p>
+
+                                    <p class="pub-abstract">
+                                        <strong>یافته‌ها و پیکرهٔ پژوهش (تحلیل ۸۷ پژوهش طنز):</strong> مرور نظام‌مند کتاب‌سنجی و مضمونی بر <strong>۸۷ پژوهش علمی-پژوهشی ایرانی</strong> در حوزهٔ طنز انجام شد. ترکیب یافته‌ها نشان می‌دهد <em>نظریهٔ ناهماهنگی (ناسازگاری)</em> پرکاربردترین چارچوب نظری در پژوهش‌های طنز ایران است و هم‌زمان کمبود آشکاری در طراحی‌های کمّی، آمیخته و مدیریت نهادی در پژوهش‌های کمدی تلویزیونی وجود دارد.
+                                    </p>
+
+                                    <div class="pub-links">
+                                        <a href="https://doi.org/10.22083/scsj.2026.561053.1340" target="_blank" rel="noopener noreferrer" class="doi-link" dir="ltr">
+                                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                                <polyline points="15 3 21 3 21 9"></polyline>
+                                                <line x1="10" y1="14" x2="21" y2="3"></line>
+                                            </svg>
+                                            <span>https://doi.org/10.22083/scsj.2026.561053.1340</span>
+                                        </a>
+                                    </div>
+
+                                    <!-- Interactive APA / BibTeX Citation Widget -->
+                                    <div class="citation-widget" data-citation-widget>
+                                        <div class="citation-toolbar">
+                                            <div class="citation-tabs" role="tablist" aria-label="قالب استناددهی">
+                                                <button type="button" class="citation-tab" role="tab" id="cite-tab-apa" aria-controls="cite-panel-apa" aria-selected="true" tabindex="0" data-format="apa">APA (ویرایش هفتم)</button>
+                                                <button type="button" class="citation-tab" role="tab" id="cite-tab-bibtex" aria-controls="cite-panel-bibtex" aria-selected="false" tabindex="-1" data-format="bibtex">BibTeX</button>
+                                            </div>
+                                            <div class="citation-copy-actions">
+                                                <button type="button" class="copy-btn" data-copy-format="apa" aria-label="کپی استناد APA">
+                                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                                        <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                                        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                                                    </svg>
+                                                    <span data-btn-label>کپی APA</span>
+                                                </button>
+                                                <button type="button" class="copy-btn" data-copy-format="bibtex" aria-label="کپی استناد BibTeX">
+                                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                                        <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                                        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                                                    </svg>
+                                                    <span data-btn-label>کپی BibTeX</span>
+                                                </button>
+                                            </div>
+                                        </div>
+
+                                        <div id="cite-panel-apa" class="citation-panel" role="tabpanel" aria-labelledby="cite-tab-apa" data-format-panel="apa">
+                                            <pre class="citation-code" dir="rtl"><code>موذنی، علی اصغر، و بشیر، حسن. (۱۴۰۵). مرور نظام‌مند پژوهش‌های طنز در ایران. مطالعات راهبردی فرهنگ، ۶(۳)، ۳۰۳–۳۳۱. https://doi.org/10.22083/scsj.2026.561053.1340</code></pre>
+                                        </div>
+
+                                        <div id="cite-panel-bibtex" class="citation-panel" role="tabpanel" aria-labelledby="cite-tab-bibtex" data-format-panel="bibtex" hidden>
+                                            <pre class="citation-code" dir="ltr"><code>@article{moazzeni2026systematic,
+  author  = {Moazzeni, Ali Asghar and Bashir, Hassan},
+  title   = {A Systematic Review of Humor Research in Iran},
+  journal = {Strategic Cultural Studies Journal (Motale'at-e Rahbordi-ye Farhang)},
+  year    = {2026},
+  volume  = {6},
+  number  = {3},
+  pages   = {303--331},
+  doi     = {10.22083/scsj.2026.561053.1340},
+  note    = {Serial No. 23; In Persian; Grade-B Scientific-Research Journal}
+}</code></pre>
+                                        </div>
+
+                                        <div class="citation-status" data-copy-status aria-live="polite"></div>
+                                    </div>
+                                </article>
+
+                                <!-- Doctoral Dissertation (In Progress) -->
+                                <article class="pub-card">
+                                    <div class="pub-meta-row">
+                                        <div style="display: flex; flex-wrap: wrap; gap: 0.45rem;">
+                                            <span class="badge badge-accent">رساله دکتری (در دست تدوین)</span>
+                                            <span class="badge badge-primary">پروپوزال اجمالی مصوب؛ پیش از تصویب پروپوزال تفصیلی</span>
+                                        </div>
+                                        <span class="timeline-date timeline-date-muted">دفاع پیش‌بینی‌شده: ۱۴۰۶–۱۴۰۷ (۲۰۲۷–۲۰۲۸)</span>
+                                    </div>
+                                    <h3 class="pub-title">الگوی مدیریت طنز در سریال‌های طنز رسانه ملی: از وضعیت موجود تا وضعیت مطلوب</h3>
+                                    <p class="pub-ref">
+                                        دانشگاه ادیان و مذاهب &bull; استاد راهنما: دکتر حسن بشیر.
+                                    </p>
+                                    <p class="pub-abstract" style="margin-bottom: 0;">
+                                        بررسی سازوکارهای حکمرانی نهادی، تحریریه‌ای و خلاقانه در کمدی تلویزیون ملی ایران و طراحی یک الگوی مدیریتی هنجاری-تجربی مبتنی بر یافته‌های مرور نظام‌مند، رده‌بندی صوری طنز و بینش‌های میدانی متخصصان و فیلمسازان.
+                                    </p>
+                                </article>
+
+                                <!-- Foundational Pre-Doctoral Research -->
+                                <div class="research-subgrid">
+                                    <article class="pub-card">
+                                        <div class="pub-meta-row">
+                                            <span class="badge badge-neutral">پژوهش ساختاری و تجربی</span>
+                                            <span class="timeline-date timeline-date-muted">۱۳۹۴–۱۳۹۵</span>
+                                        </div>
+                                        <h3 class="pub-title" style="font-size: 1.02rem;">پژوهش کتابخانه‌ای و مهندسی معکوس کمدی نمایشی</h3>
+                                        <p class="pub-abstract" style="margin-bottom: 0.75rem;">
+                                            تحلیل ساختاری دقیق و مهندسی معکوس آثار برجستهٔ ایرانی و آمریکایی در قالب سریال، فیلم سینمایی، پویانمایی و استندآپ کمدی که به استخراج <strong>ماتریس صوری طنزپردازی ۶&times;۶ «طنزانندگی»</strong> (۶ ابرالگو &times; ۶ لایهٔ روایی و زیباشناختی) انجامید.
+                                        </p>
+                                        <a href="portfolio.html" class="doi-link" style="font-size: 0.8rem; font-family: 'Vazirmatn', sans-serif;">مشاهده ماتریس ۶&times;۶ و ویدیوها &larr;</a>
+                                    </article>
+
+                                    <article class="pub-card">
+                                        <div class="pub-meta-row">
+                                            <span class="badge badge-neutral">پژوهش روایت‌شناسی</span>
+                                            <span class="timeline-date timeline-date-muted">۱۳۹۴</span>
+                                        </div>
+                                        <h3 class="pub-title" style="font-size: 1.02rem;">تحلیل ساختاری روایت (رابرت مک‌کی و کانتور)</h3>
+                                        <p class="pub-abstract" style="margin-bottom: 0;">
+                                            بررسی صوری معماری فیلمنامه‌نویسی بر پایهٔ آموزه‌های طراحی داستان <strong>رابرت مک‌کی (Robert McKee)</strong> و سامانهٔ ایده‌پردازی <strong>کانتور (Contour)</strong>؛ این پژوهش بنیان نظری پایان‌نامهٔ برگزیدهٔ کارشناسی ارشد در مقایسه با الگوی <em>سفر قهرمان</em> شد.
+                                        </p>
+                                    </article>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- 3. Academic Honors & Distinctions -->
+                        <section id="honors" class="cv-block reveal" aria-labelledby="honors-heading">
+                            <div class="cv-block-header">
+                                <h2 id="honors-heading" class="cv-block-title">
+                                    <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <circle cx="12" cy="8" r="6"></circle>
+                                        <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+                                    </svg>
+                                    <span>افتخارات و توفیقات علمی</span>
+                                </h2>
+                                <span class="cv-block-count">۲ افتخار دانشگاهی + امتیاز علمی دکتری</span>
+                            </div>
+
+                            <div class="honors-grid">
+                                <article class="honor-card">
+                                    <div style="display: flex; align-items: center; justify-content: space-between; gap: 0.5rem;">
+                                        <span class="badge badge-amber">افتخار دانشگاهی</span>
+                                        <span class="timeline-date timeline-date-muted">۱۳۹۶ (۲۰۱۷)</span>
+                                    </div>
+                                    <h3>پایان‌نامه برگزیده کارشناسی ارشد — دانشگاه صداوسیما</h3>
+                                    <p>
+                                        برگزیده‌شدن پایان‌نامهٔ کارشناسی ارشد با عنوان «بررسی تطبیقی ساختار روایت در نرم‌افزار ایده‌پرداز کانتور و ساختار سفر قهرمان» به‌عنوان پایان‌نامهٔ برگزیدهٔ دانشگاه صداوسیما.
+                                    </p>
+                                </article>
+
+                                <article class="honor-card">
+                                    <div style="display: flex; align-items: center; justify-content: space-between; gap: 0.5rem;">
+                                        <span class="badge badge-amber">افتخار دانشگاهی</span>
+                                        <span class="timeline-date timeline-date-muted">۱۳۹۶ (۲۰۱۷)</span>
+                                    </div>
+                                    <h3>دانشجوی نمونه — دانشگاه صداوسیما</h3>
+                                    <p>
+                                        انتخاب به‌عنوان دانشجوی نمونهٔ دانشگاه صداوسیمای جمهوری اسلامی ایران به‌پاس برتری علمی و خلاقانه.
+                                    </p>
+                                </article>
+                            </div>
+
+                            <div class="merit-banner">
+                                <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem;">
+                                    <strong>امتیاز علمی دکتری: معافیت از آزمون جامع (دانشگاه ادیان و مذاهب)</strong>
+                                    <span class="badge badge-emerald">۱۴۰۴–۱۴۰۵</span>
+                                </div>
+                                <p>
+                                    دریافت معافیت رسمی از آزمون جامع دکتری در دانشگاه ادیان و مذاهب بر پایهٔ <strong>معدل ۱۸.۰۰ از ۲۰</strong> و انتشار یک مقالهٔ علمی-پژوهشی با رتبه «ب» به‌عنوان نویسندهٔ اول.
+                                </p>
+                            </div>
+                        </section>
+
+                        <!-- 4. Teaching, Workshops & Educational Packages (6 Entries) -->
+                        <section id="teaching" class="cv-block reveal" aria-labelledby="teaching-heading">
+                            <div class="cv-block-header">
+                                <h2 id="teaching-heading" class="cv-block-title">
+                                    <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                                        <line x1="8" y1="21" x2="16" y2="21"></line>
+                                        <line x1="12" y1="17" x2="12" y2="21"></line>
+                                    </svg>
+                                    <span>تدریس، کارگاه‌ها و تدوین بسته‌های آموزشی</span>
+                                </h2>
+                                <span class="cv-block-count">۶ سابقه تدریس و آموزش</span>
+                            </div>
+
+                            <div class="teaching-list">
+                                <!-- 1 -->
+                                <article class="teaching-card">
+                                    <div class="teaching-head">
+                                        <h3>بسته آموزشی ویدیویی «طنزانندگی»</h3>
+                                        <span class="timeline-date">۱۴۰۱–۱۴۰۲</span>
+                                    </div>
+                                    <p>
+                                        تألیف، اجرا و تولید <strong>۹۱ قسمت ویدیویی کوتاه (۲ تا ۵ دقیقه‌ای)</strong> برای آموزش کاربردی الگوی مهندسی‌شدهٔ <strong>۶ ابرالگو و ۶ لایه طنزپردازی</strong>؛ شامل مراحل ساخت طنز، تکنیک‌های طنزنویسی خلاق و تبیین نقش طنز در تربیت اسلامی و بیان ارزش‌های انسانی.
+                                    </p>
+                                </article>
+
+                                <!-- 2 -->
+                                <article class="teaching-card">
+                                    <div class="teaching-head">
+                                        <h3>کارگاه‌های دانشگاهی آموزش «طنزانندگی»</h3>
+                                        <span class="timeline-date">۱۴۰۱</span>
+                                    </div>
+                                    <p>
+                                        برگزاری کارگاه‌های آموزش طنزانندگی و ارائهٔ بستهٔ آموزشی به دانشجویان علاقه‌مند به حوزهٔ طنزنگاری در <strong>۵ دانشگاه کشور</strong> در شهرهای <strong>کرمان، گرگان، زنجان، شهرکرد و قم</strong>.
+                                    </p>
+                                </article>
+
+                                <!-- 3 -->
+                                <article class="teaching-card">
+                                    <div class="teaching-head">
+                                        <h3>دوره آموزشی و مشاوره تولید محتوا ویژه مبلغین</h3>
+                                        <span class="timeline-date">۱۴۰۰</span>
+                                    </div>
+                                    <p>
+                                        طراحی و برگزاری دوره‌های تخصصی تولید محتوا و مشاورهٔ راهبردی رسانه‌ای ویژه مبلغین <strong>اداره تبلیغ نوین</strong>.
+                                    </p>
+                                </article>
+
+                                <!-- 4 -->
+                                <article class="teaching-card">
+                                    <div class="teaching-head">
+                                        <h3>بسته آموزشی «پِرس ویدیوسازی»</h3>
+                                        <span class="timeline-date">۱۳۹۹</span>
+                                    </div>
+                                    <p>
+                                        تهیه بستهٔ آموزشی کاربردی با موضوع تولید سریع تیزر در <strong>Adobe After Effects</strong> و <strong>Adobe Premiere Pro</strong> از طریق قالب‌های آماده و پلاگین‌های حرفه‌ای.
+                                    </p>
+                                </article>
+
+                                <!-- 5 -->
+                                <article class="teaching-card">
+                                    <div class="teaching-head">
+                                        <h3>مدرس موشن‌گرافیک حرفه‌ای — بسیج مهندسین استان قم</h3>
+                                        <span class="timeline-date">۱۳۹۸</span>
+                                    </div>
+                                    <p>
+                                        تدریس کاربردی طراحی و جریان‌های حرفه‌ای تولید موشن‌گرافیک ویژه <strong>بسیج مهندسین استان قم</strong>.
+                                    </p>
+                                </article>
+
+                                <!-- 6 -->
+                                <article class="teaching-card">
+                                    <div class="teaching-head">
+                                        <h3>مدرس موشن‌گرافیک و تیم‌سازی — پارک علم و فناوری استان قم</h3>
+                                        <span class="timeline-date">۱۳۹۶</span>
+                                    </div>
+                                    <p>
+                                        تدریس غیرحضوری موشن‌گرافیک به <strong>۵۰ کارآموز</strong> و گزینش و تشکیل یک <strong>تیم ۱۰ نفره از موشن‌گرافیست‌های حرفه‌ای</strong> در <strong>پارک علم و فناوری استان قم</strong>.
+                                    </p>
+                                </article>
+                            </div>
+                        </section>
+
+                        <!-- 5. Specialized Training Completed (8 Items) -->
+                        <section id="training" class="cv-block reveal" aria-labelledby="training-heading">
+                            <div class="cv-block-header">
+                                <h2 id="training-heading" class="cv-block-title">
+                                    <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <path d="M12 15l-2 5l2-1l2 1l-2-5z"></path>
+                                        <circle cx="12" cy="9" r="6"></circle>
+                                    </svg>
+                                    <span>دوره‌ها و آموزش‌های تخصصی گذرانده‌شده</span>
+                                </h2>
+                                <span class="cv-block-count">۸ دوره آموزشی</span>
+                            </div>
+
+                            <div class="training-grid">
+                                <!-- 1 -->
+                                <article class="training-card">
+                                    <div class="training-card-head">
+                                        <h3>فیلمبرداری و مدیریت استودیو</h3>
+                                        <span class="skill-year">۱۴۰۲</span>
+                                    </div>
+                                    <p>نورپردازی، کار با دوربین دیجیتال، صدابرداری و مدیریت تجهیزات و جریان‌های تولید استودیویی.</p>
+                                </article>
+
+                                <!-- 2 -->
+                                <article class="training-card">
+                                    <div class="training-card-head">
+                                        <h3>مدیریت رسانه در اینستاگرام</h3>
+                                        <span class="skill-year">۱۳۹۷</span>
+                                    </div>
+                                    <p>راهبرد گسترش رسانه با رویکرد تجاری و فرهنگی، برنامه‌ریزی محتوا و روش‌های رشد ارگانیک مخاطب.</p>
+                                </article>
+
+                                <!-- 3 -->
+                                <article class="training-card">
+                                    <div class="training-card-head">
+                                        <h3>Adobe After Effects و Illustrator</h3>
+                                        <span class="skill-year">۱۳۹۶</span>
+                                    </div>
+                                    <p>طراحی وکتور، تولید موشن‌گرافیک دوبعدی و آماده‌سازی دارایی‌های بصری برند.</p>
+                                </article>
+
+                                <!-- 4 -->
+                                <article class="training-card">
+                                    <div class="training-card-head">
+                                        <h3>دوره ۲ ساله آزاد فیلمنامه‌نویسی</h3>
+                                        <span class="skill-year">۱۳۹۳–۱۳۹۵</span>
+                                    </div>
+                                    <p>مدرسه اسلامی هنر (قم) — آموزش نظام‌مند فیلمنامه‌نویسی دراماتیک و طراحی داستان.</p>
+                                </article>
+
+                                <!-- 5 -->
+                                <article class="training-card">
+                                    <div class="training-card-head">
+                                        <h3>پویانمایی دوبعدی در Anime Studio</h3>
+                                        <span class="skill-year">۱۳۹۴</span>
+                                    </div>
+                                    <p>ریگ‌بندی دوبعدی، انیمیت شخصیت و خط تولید پویانمایی دوبعدی سریالی.</p>
+                                </article>
+
+                                <!-- 6 -->
+                                <article class="training-card">
+                                    <div class="training-card-head">
+                                        <h3>دوره پویانمایی سه‌بعدی عمومی در Autodesk Maya</h3>
+                                        <span class="skill-year">۱۳۹۳</span>
+                                    </div>
+                                    <p>استودیو پویانمای اصفهان — مدلسازی سه‌بعدی، چیدمان صحنه، نورپردازی و خط تولید مایا.</p>
+                                </article>
+
+                                <!-- 7 -->
+                                <article class="training-card">
+                                    <div class="training-card-head">
+                                        <h3>دوره ۹ ماهه آزاد انیمیت تخصصی سه‌بعدی</h3>
+                                        <span class="skill-year">۱۳۹۲</span>
+                                    </div>
+                                    <p>استودیو پویانمای اصفهان — آموزش فشردهٔ بازیگری شخصیت، زمان‌بندی و انیمیت تخصصی سه‌بعدی.</p>
+                                </article>
+
+                                <!-- 8 -->
+                                <article class="training-card">
+                                    <div class="training-card-head">
+                                        <h3>پویانمایی و جلوه‌های ویژه سه‌بعدی در 3ds Max</h3>
+                                        <span class="skill-year">۱۳۹۲</span>
+                                    </div>
+                                    <p>فراگیری آزاد مهارت‌های پایهٔ مدلسازی، انیمیت، جلوه‌های ویژه و رندر سه‌بعدی.</p>
+                                </article>
+                            </div>
+                        </section>
+
+                        <!-- 6. Specialized Competencies (14 Skills in 3 Clusters) -->
+                        <section id="skills" class="cv-block reveal" aria-labelledby="skills-heading">
+                            <div class="cv-block-header">
+                                <h2 id="skills-heading" class="cv-block-title">
+                                    <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                                        <polyline points="2 17 12 22 22 17"></polyline>
+                                        <polyline points="2 12 12 17 22 12"></polyline>
+                                    </svg>
+                                    <span>مهارت‌های تخصصی</span>
+                                </h2>
+                                <span class="cv-block-count">۱۴ مهارت در ۳ خوشه</span>
+                            </div>
+
+                            <div class="skills-clusters">
+                                <!-- Cluster 1: Research, Media & Narrative (4 Skills) -->
+                                <div class="skill-cluster">
+                                    <div class="skill-cluster-head">
+                                        <h3>
+                                            <span class="badge badge-primary">خوشه ۰۱</span>
+                                            <span>پژوهش، رسانه و روایت</span>
+                                        </h3>
+                                        <span class="badge badge-neutral">۴ مهارت</span>
+                                    </div>
+                                    <div class="skill-cluster-list">
+                                        <div class="skill-row">
+                                            <div>
+                                                <span class="skill-name">۱. مدیریت و گسترش رسانه در شبکه‌های اجتماعی (اینستاگرام و ایتا)</span>
+                                                <p class="skill-desc">توسعهٔ مخاطب، برنامه‌ریزی محتوا و راهبرد تولید محتوای فرهنگی و تجاری.</p>
+                                            </div>
+                                            <span class="skill-year">از ۱۳۹۷</span>
+                                        </div>
+                                        <div class="skill-row">
+                                            <div>
+                                                <span class="skill-name">۲. مشاوره تخصصی بازاریابی ویدیویی و برندینگ آنلاین</span>
+                                                <p class="skill-desc">جایگاه‌یابی تبلیغات ویدیویی و مشاورهٔ برندینگ آنلاین فرهنگی و اقتصادی.</p>
+                                            </div>
+                                            <span class="skill-year">از ۱۳۹۶</span>
+                                        </div>
+                                        <div class="skill-row">
+                                            <div>
+                                                <span class="skill-name">۳. طراحی فضای کمدی و استخراج فرمول‌های ساختاری طنز</span>
+                                                <p class="skill-desc">طراحی موقعیت‌های کمدی در فیلم و پویانمایی بر پایهٔ پژوهش کتابخانه‌ای و مهندسی معکوس آثار فاخر.</p>
+                                            </div>
+                                            <span class="skill-year">از ۱۳۹۴–۱۳۹۵</span>
+                                        </div>
+                                        <div class="skill-row">
+                                            <div>
+                                                <span class="skill-name">۴. ایده‌پردازی روایی و فیلمنامه‌نویسی (کانتور و رابرت مک‌کی)</span>
+                                                <p class="skill-desc">طراحی و نگارش ایده، طرح، سیناپس، تریتمنت و فیلمنامه برای آثار کوتاه، سینمایی و سریالی.</p>
+                                            </div>
+                                            <span class="skill-year">از ۱۳۹۴</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Cluster 2: Applied AI, Web & Systems (4 Skills) -->
+                                <div class="skill-cluster">
+                                    <div class="skill-cluster-head">
+                                        <h3>
+                                            <span class="badge badge-accent">خوشه ۰۲</span>
+                                            <span>هوش مصنوعی کاربردی، وب و سامانه‌ها</span>
+                                        </h3>
+                                        <span class="badge badge-neutral">۴ مهارت</span>
+                                    </div>
+                                    <div class="skill-cluster-list">
+                                        <div class="skill-row">
+                                            <div>
+                                                <span class="skill-name">۵. هوش مصنوعی شخصی و سازمانی خصوصی (مدل‌های زبانی بزرگ و RAG)</span>
+                                                <p class="skill-desc">معماری سامانه‌های بازیابی-تقویت‌شده (RAG) حوزه‌محور، دستیارهای Dify و خودکارسازی جریان کار با n8n.</p>
+                                            </div>
+                                            <span class="skill-year">از ۱۴۰۴</span>
+                                        </div>
+                                        <div class="skill-row">
+                                            <div>
+                                                <span class="skill-name">۶. جریان‌های کاری هوش مصنوعی مولد ویدیو</span>
+                                                <p class="skill-desc">طراحی جریان‌های تولید ویدیو با بهره‌گیری از مدل‌های مولد (Generative Video Models).</p>
+                                            </div>
+                                            <span class="skill-year">از ۱۴۰۴</span>
+                                        </div>
+                                        <div class="skill-row">
+                                            <div>
+                                                <span class="skill-name">۷. طراحی وب‌سایت و پرتال با وردپرس (WordPress)</span>
+                                                <p class="skill-desc">راه‌اندازی فروشگاه‌های آنلاین، وب‌سایت‌های شرکتی و خبری و یکپارچه‌سازی افزونه‌های اختصاصی.</p>
+                                            </div>
+                                            <span class="skill-year">از ۱۳۹۷–۱۳۹۸</span>
+                                        </div>
+                                        <div class="skill-row">
+                                            <div>
+                                                <span class="skill-name">۸. سئوی فنی وب‌سایت و بازاریابی محتوای دیجیتال</span>
+                                                <p class="skill-desc">بهینه‌سازی برای موتورهای جست‌وجو، مدیریت تولید محتوا، تبلیغات و بازاریابی دیجیتال.</p>
+                                            </div>
+                                            <span class="skill-year">از ۱۳۹۷–۱۳۹۸</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Cluster 3: Production, Animation & Studio (6 Skills) -->
+                                <div class="skill-cluster">
+                                    <div class="skill-cluster-head">
+                                        <h3>
+                                            <span class="badge badge-emerald">خوشه ۰۳</span>
+                                            <span>تولید، پویانمایی و استودیو</span>
+                                        </h3>
+                                        <span class="badge badge-neutral">۶ مهارت</span>
+                                    </div>
+                                    <div class="skill-cluster-list">
+                                        <div class="skill-row">
+                                            <div>
+                                                <span class="skill-name">۹. فیلمبرداری و مدیریت تولید استودیویی</span>
+                                                <p class="skill-desc">نورپردازی، کار با دوربین دیجیتال، صدابرداری و بهره‌برداری از تجهیزات استودیو.</p>
+                                            </div>
+                                            <span class="skill-year">از ۱۴۰۲</span>
+                                        </div>
+                                        <div class="skill-row">
+                                            <div>
+                                                <span class="skill-name">۱۰. موشن‌گرافیک دوبعدی تخصصی (Adobe After Effects)</span>
+                                                <p class="skill-desc">انیمیت تخصصی دوبعدی، موشن‌گرافیک توضیحی و تولید سریع تیزر با قالب‌ها و پلاگین‌های حرفه‌ای.</p>
+                                            </div>
+                                            <span class="skill-year">از ۱۳۹۶</span>
+                                        </div>
+                                        <div class="skill-row">
+                                            <div>
+                                                <span class="skill-name">۱۱. طراحی وکتور و گرافیک (Adobe Illustrator)</span>
+                                                <p class="skill-desc">طراحی وکتور شخصیت، فضا و عناصر گرافیکی ویژه موشن‌گرافیک و پویانمایی.</p>
+                                            </div>
+                                            <span class="skill-year">از ۱۳۹۶</span>
+                                        </div>
+                                        <div class="skill-row">
+                                            <div>
+                                                <span class="skill-name">۱۲. پویانمایی دوبعدی و ریگ کاراکتر (Anime Studio)</span>
+                                                <p class="skill-desc">ریگ‌بندی شخصیت، تولید پویانمایی دوبعدی سریالی و اجرای سریع طنز بصری.</p>
+                                            </div>
+                                            <span class="skill-year">از ۱۳۹۳–۱۳۹۴</span>
+                                        </div>
+                                        <div class="skill-row">
+                                            <div>
+                                                <span class="skill-name">۱۳. تدوین غیرخطی ویدیو (Adobe Premiere Pro)</span>
+                                                <p class="skill-desc">تنظیم ضرب‌آهنگ و زمان‌بندی کمدی، تدوین چندلایه و خروجی نهایی پس‌تولید.</p>
+                                            </div>
+                                            <span class="skill-year">از ۱۳۹۳</span>
+                                        </div>
+                                        <div class="skill-row">
+                                            <div>
+                                                <span class="skill-name">۱۴. مدلسازی، انیمیت و جلوه‌های ویژه سه‌بعدی (Autodesk Maya و 3ds Max)</span>
+                                                <p class="skill-desc">مدلسازی سه‌بعدی، انیمیت حرفه‌ای شخصیت، جلوه‌های ویژه و رندر.</p>
+                                            </div>
+                                            <span class="skill-year">از ۱۳۹۲–۱۳۹۳</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                    </div>
+
+                    <!-- Sidebar Column (4 cols) -->
+                    <aside class="academic-sidebar" aria-label="مشخصات پژوهشگر، روش‌شناسی‌ها، زبان‌ها و نقش‌های مدیریتی">
+
+                        <!-- Researcher Profile & Academic Identifiers -->
+                        <div class="sidebar-card reveal">
+                            <h2 class="sidebar-title">
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                    <circle cx="12" cy="7" r="4"></circle>
+                                </svg>
+                                <span>مشخصات پژوهشگر</span>
+                            </h2>
+                            <div class="kv-list">
+                                <div class="kv-row">
+                                    <span class="kv-key">نام کامل</span>
+                                    <span class="kv-val">علی اصغر موذنی</span>
+                                </div>
+                                <div class="kv-row">
+                                    <span class="kv-key">وابستگی دانشگاهی</span>
+                                    <span class="kv-val">دانشگاه ادیان و مذاهب، قم</span>
+                                </div>
+                                <div class="kv-row">
+                                    <span class="kv-key">معدل دکتری</span>
+                                    <span class="kv-val">۱۸.۰۰ از ۲۰</span>
+                                </div>
+                                <div class="kv-row">
+                                    <span class="kv-key">دفاع پیش‌بینی‌شده</span>
+                                    <span class="kv-val">۱۴۰۶–۱۴۰۷ (۲۰۲۷–۲۰۲۸)</span>
+                                </div>
+                                <div class="kv-row">
+                                    <span class="kv-key">ایمیل دانشگاهی</span>
+                                    <span class="kv-val" dir="ltr"><a href="mailto:a.moazzeni@urd.ac.ir">a.moazzeni@urd.ac.ir</a></span>
+                                </div>
+                                <div class="kv-row">
+                                    <span class="kv-key">تلفن همراه</span>
+                                    <span class="kv-val" dir="ltr"><a href="tel:+989192958992">+98 919 295 8992</a></span>
+                                </div>
+                                <div class="kv-row">
+                                    <span class="kv-key">ORCID</span>
+                                    <span class="kv-val" dir="ltr">
+                                        <a href="https://orcid.org/0009-0007-1373-3245" target="_blank" rel="noopener noreferrer" class="font-mono" style="font-size: 0.76rem;">0009-0007-1373-3245</a>
+                                    </span>
+                                </div>
+                                <div class="kv-row">
+                                    <span class="kv-key">پلتفرم هوش مصنوعی</span>
+                                    <span class="kv-val" dir="ltr">
+                                        <a href="https://bornashid.ir" target="_blank" rel="noopener noreferrer" class="font-mono" style="font-size: 0.76rem;">bornashid.ir</a>
+                                    </span>
+                                </div>
+                            </div>
+                            <p style="font-size: 0.76rem; color: var(--text-muted); margin-top: 0.85rem; line-height: 1.65;">
+                                نکتهٔ استنادی: در برخی سوابق دانشگاهی یا ORCID ممکن است املای لاتین <em dir="ltr">Moazeni</em> نیز ثبت شده باشد.
+                            </p>
+                            <div class="sidebar-links-row">
+                                <a href="https://scholar.google.com/citations?user=LuXP1mkAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="anchor-pill">گوگل اسکالر &nearr;</a>
+                                <a href="https://www.linkedin.com/in/ali-asghar-moazzeni" target="_blank" rel="noopener noreferrer" class="anchor-pill">لینکدین &nearr;</a>
+                                <a href="../Moazzeni-Academic-CV-FA.pdf" download class="anchor-pill">رزومه PDF &darr;</a>
+                            </div>
+                        </div>
+
+                        <!-- Research Methodologies -->
+                        <div class="sidebar-card reveal">
+                            <h2 class="sidebar-title">
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <circle cx="11" cy="11" r="8"></circle>
+                                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                                </svg>
+                                <span>روش‌شناسی‌های پژوهش</span>
+                            </h2>
+                            <ul class="check-list">
+                                <li>
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <polyline points="20 6 9 17 4 12"></polyline>
+                                    </svg>
+                                    <span><strong>مرور نظام‌مند ادبیات</strong> و ترکیب کتاب‌سنجی</span>
+                                </li>
+                                <li>
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <polyline points="20 6 9 17 4 12"></polyline>
+                                    </svg>
+                                    <span><strong>تحلیل مضمون</strong> و مدل‌سازی نهادی مدیریت رسانه</span>
+                                </li>
+                                <li>
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <polyline points="20 6 9 17 4 12"></polyline>
+                                    </svg>
+                                    <span><strong>تحلیل تطبیقی روایت</strong> (سامانه کانتور و سفر قهرمان)</span>
+                                </li>
+                                <li>
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <polyline points="20 6 9 17 4 12"></polyline>
+                                    </svg>
+                                    <span><strong>مهندسی معکوس ساختاری</strong> کمدی نمایشی و اجرا</span>
+                                </li>
+                                <li>
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <polyline points="20 6 9 17 4 12"></polyline>
+                                    </svg>
+                                    <span><strong>RAG کاربردی و ساختاردهی پیکره</strong> برای بازیابی دانش حوزه‌محور</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Languages -->
+                        <div id="languages" class="sidebar-card cv-block reveal">
+                            <h2 class="sidebar-title">
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <line x1="2" y1="12" x2="22" y2="12"></line>
+                                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                                </svg>
+                                <span>زبان‌ها</span>
+                            </h2>
+                            <div class="lang-list">
+                                <div class="lang-item">
+                                    <div class="lang-head">
+                                        <span class="lang-name">فارسی</span>
+                                        <span class="lang-level">زبان مادری</span>
+                                    </div>
+                                    <p class="lang-note">
+                                        تسلط کامل دانشگاهی، ویراستاری، فیلمنامه‌نویسی و طنزنگاری.
+                                    </p>
+                                </div>
+                                <div class="lang-item">
+                                    <div class="lang-head">
+                                        <span class="lang-name">انگلیسی</span>
+                                        <span class="lang-level">متوسط</span>
+                                    </div>
+                                    <p class="lang-note">
+                                        <strong>متوسط — مطالعهٔ متون دانشگاهی و مکاتبات مکتوب؛ در حال تقویت مهارت گفتاری.</strong> پیگیری مستمر ادبیات پژوهشی بین‌المللی و مکاتبات علمی (فاقد مدرک آزمون استاندارد در حال حاضر)؛ همچنین تولید چند کلیپ کوتاه انگلیسی‌زبان برای یوتیوب دربارهٔ زندگی روزمره در ایران.
+                                    </p>
+                                </div>
+                                <div class="lang-item">
+                                    <div class="lang-head">
+                                        <span class="lang-name">عربی</span>
+                                        <span class="lang-level">خوانش متون کلاسیک و حوزوی</span>
+                                    </div>
+                                    <p class="lang-note">
+                                        توانمندی پایه در خوانش متون کلاسیک تاریخی، فقهی و تفسیری از طریق تحصیل در حوزه علمیه قم و دانشگاه علوم اسلامی رضوی.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Key Leadership & Applied Roles -->
+                        <div class="sidebar-card reveal">
+                            <h2 class="sidebar-title">
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                                    <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                                </svg>
+                                <span>نقش‌های کلیدی مدیریتی و اجرایی</span>
+                            </h2>
+                            <ul class="role-list">
+                                <li>
+                                    <strong>بنیان‌گذار و معمار سامانه — پلتفرم هوش مصنوعی برناشید (۱۴۰۴–اکنون)</strong>
+                                    معماری دستیارهای RAG خصوصی مبتنی بر Dify و n8n روی سرور ابری و توسعهٔ افزونهٔ دو-داشبوردی اختصاصی وردپرس (<a href="https://bornashid.ir" target="_blank" rel="noopener noreferrer" dir="ltr">bornashid.ir</a>).
+                                </li>
+                                <li>
+                                    <strong>مدیر پیشین رسانه — کانال طنزمدیا / موذنیوم (۱۴۰۱–۱۴۰۳)</strong>
+                                    مدیریت پیشین یک کانال طنز در پیام‌رسان ایتا با میانگین حدود ۴۵ هزار عضو و اوج حدود ۷۵ هزار عضو (در حال حاضر تحت مدیریت اینجانب نیست).
+                                </li>
+                                <li>
+                                    <strong>مسئول گروه فیلمنامه «ایده‌نگار» (۱۴۰۰)</strong>
+                                    هدایت تیمی ایده‌پردازی و نگارش فیلمنامه در مرکز تبلیغ اینترنتی معاونت تبلیغ حوزه علمیه قم.
+                                </li>
+                                <li>
+                                    <strong>بنیان‌گذار و مدیر — هنرگه پویانمای محراب (۱۳۹۸)</strong>
+                                    مدیریت عملیات پویانمایی و موشن‌گرافیک (واحد فناور / شرکت محفل ابداع محراب) در پارک علم و فناوری استان قم.
+                                </li>
+                            </ul>
+                        </div>
+
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- Narrative Bridge to Applied AI & Research-Creation -->
+        <section class="section section-surface" aria-labelledby="bridge-heading">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-kicker">پیوستگی میان‌رشته‌ای</span>
+                    <h2 id="bridge-heading" class="section-title">پیوند نظریه با سامانه‌ها و عمل رسانه‌ای</h2>
+                    <p class="section-subtitle">
+                        پژوهش‌های مستندشده در این رزومه مستقیماً هم سامانه‌های هوش مصنوعی کاربردی و هم آرشیو پژوهش-آفرینی مرا هدایت می‌کنند.
+                    </p>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="bridge-grid">
+                    <article class="quickpath-card reveal">
+                        <div class="quickpath-head">
+                            <div class="icon-box icon-box-accent" aria-hidden="true">
+                                <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12" cy="5" r="3"></circle>
+                                    <circle cx="5" cy="19" r="3"></circle>
+                                    <circle cx="19" cy="19" r="3"></circle>
+                                    <line x1="12" y1="8" x2="5" y2="16"></line>
+                                    <line x1="12" y1="8" x2="19" y2="16"></line>
+                                </svg>
+                            </div>
+                            <div>
+                                <span class="card-kicker" style="margin-top: 0;">بُعد محاسباتی و هوش مصنوعی کاربردی</span>
+                                <h3>هوش مصنوعی و سامانه‌ها — RAG خصوصی برناشید</h3>
+                                <p>
+                                    ببینید مدیریت نهادی رسانه، تحلیل متون کلاسیک و ساختاردهی دانش چگونه به دستیارهای عملیاتی RAG خصوصی با Dify و n8n، پرتال دو-داشبوردی وردپرس (در حال توسعه)، سناریوهای تخصصی حوزه‌محور و هوش مصنوعی مولد ویدیو تبدیل می‌شوند.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="quickpath-actions">
+                            <a href="bornashid.html" class="btn btn-primary btn-sm">مشاهده هوش مصنوعی و سامانه‌ها &larr;</a>
+                            <a href="https://bornashid.ir" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm"><span dir="ltr">bornashid.ir</span> &nearr;</a>
+                        </div>
+                    </article>
+
+                    <article class="quickpath-card reveal">
+                        <div class="quickpath-head">
+                            <div class="icon-box icon-box-emerald" aria-hidden="true">
+                                <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18"></rect>
+                                    <line x1="7" y1="2" x2="7" y2="22"></line>
+                                    <line x1="17" y1="2" x2="17" y2="22"></line>
+                                    <line x1="2" y1="12" x2="22" y2="12"></line>
+                                </svg>
+                            </div>
+                            <div>
+                                <span class="card-kicker" style="margin-top: 0;">اعتبار پژوهشگر-کنشگر رسانه‌ای</span>
+                                <h3>آرشیو پژوهش-آفرینی و رسانه</h3>
+                                <p>
+                                    سیر سه‌مرحله‌ای شکل‌گیری ماتریس طنز ۶&times;۶ «طنزانندگی» را از طریق ۶ اثر ویدیویی، بیش از ۱۲۰ قسمت تولیدشدهٔ طنز و پویانمایی (از ۱۳۹۲ تاکنون)، ۱۵ تصویر برگزیدهٔ تولید و تفکیک شفاف آثار منتشرشده از فیلمنامه‌های تولیدنشده بررسی کنید.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="quickpath-actions">
+                            <a href="portfolio.html" class="btn btn-primary btn-sm">مشاهده آرشیو پژوهش-آفرینی &larr;</a>
+                            <a href="../Moazzeni-Academic-CV-FA.pdf" download class="btn btn-secondary btn-sm">دانلود رزومه (PDF)</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-inner">
+                <div>
+                    <p class="footer-copy">
+                        &copy; ۱۴۰۵ (۲۰۲۶) علی اصغر موذنی. وب‌سایت علمی و پژوهشی میان‌رشته‌ای.
+                    </p>
+                    <p class="footer-meta">
+                        <a href="mailto:a.moazzeni@urd.ac.ir" dir="ltr">a.moazzeni@urd.ac.ir</a> &bull;
+                        <a href="tel:+989192958992" dir="ltr">+98 919 295 8992</a> &bull;
+                        <a href="https://aamoazzeni.github.io/fa/" dir="ltr">aamoazzeni.github.io/fa/</a>
+                    </p>
+                </div>
+
+                <div class="footer-links">
+                    <a href="../Moazzeni-Academic-CV-FA.pdf" target="_blank" rel="noopener noreferrer">رزومه علمی (PDF)</a>
+                    <span class="footer-sep" aria-hidden="true">|</span>
+                    <a href="https://orcid.org/0009-0007-1373-3245" target="_blank" rel="noopener noreferrer">ORCID</a>
+                    <span class="footer-sep" aria-hidden="true">|</span>
+                    <a href="https://scholar.google.com/citations?user=LuXP1mkAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">گوگل اسکالر</a>
+                    <span class="footer-sep" aria-hidden="true">|</span>
+                    <a href="https://www.linkedin.com/in/ali-asghar-moazzeni" target="_blank" rel="noopener noreferrer">لینکدین</a>
+                    <span class="footer-sep" aria-hidden="true">|</span>
+                    <a href="../academic.html" hreflang="en" lang="en">English</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Local Self-Hosted Script -->
+    <script src="../assets/js/main.js" defer></script>
+</body>
+</html>

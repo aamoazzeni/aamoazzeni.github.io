@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>علی‌اصغر موذنی | پژوهشگر دکتری مدیریت رسانه، هوش مصنوعی کاربردی و مدل‌سازی صوری طنز</title>
+    <meta name="description" content="وبگاه علمی و پژوهشی علی‌اصغر موذنی — پژوهشگر میان‌رشته‌ای دکتری مدیریت رسانه (دانشگاه ادیان و مذاهب)، معمار سامانه‌های هوش مصنوعی کاربردی (سامانه RAG اختصاصی برناشید و جریان‌های کاری Dify/n8n) و طراح الگوی صوری طنز «طنزانندگی ۶×۶».">
+    <link rel="canonical" href="https://aamoazzeni.github.io/fa/">
+    <link rel="alternate" hreflang="fa" href="https://aamoazzeni.github.io/fa/">
+    <link rel="alternate" hreflang="en" href="https://aamoazzeni.github.io/">
+    <link rel="alternate" hreflang="x-default" href="https://aamoazzeni.github.io/">
+    <link rel="icon" type="image/png" href="../assets/images/logo/Favicon.png">
+
+    <!-- Open Graph Metadata -->
+    <meta property="og:type" content="profile">
+    <meta property="og:site_name" content="علی‌اصغر موذنی — وبگاه علمی و پژوهشی">
+    <meta property="og:title" content="علی‌اصغر موذنی | مدیریت رسانه، هوش مصنوعی کاربردی و مدل‌سازی صوری طنز">
+    <meta property="og:description" content="پژوهشگر میان‌رشته‌ای دکتری مدیریت رسانه در پیوندگاه مدیریت رسانه، هوش مصنوعی کاربردی (LLMهای اختصاصی، RAG و جریان‌های کاری عامل‌محور) و مدل‌سازی صوری روایت و طنز.">
+    <meta property="og:url" content="https://aamoazzeni.github.io/fa/">
+    <meta property="og:image" content="https://aamoazzeni.github.io/assets/images/profile/AA-Moazzeni-01.jpg">
+    <meta property="og:locale" content="fa_IR">
+    <meta property="og:locale:alternate" content="en_US">
+
+    <!-- Twitter Card Metadata -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="علی‌اصغر موذنی | مدیریت رسانه، هوش مصنوعی کاربردی و مدل‌سازی صوری طنز">
+    <meta name="twitter:description" content="پژوهشگر دکتری مدیریت رسانه (دانشگاه ادیان و مذاهب)، معمار سامانه RAG اختصاصی برناشید و طراح الگوی طنز ۶×۶ طنزانندگی.">
+    <meta name="twitter:image" content="https://aamoazzeni.github.io/assets/images/profile/AA-Moazzeni-01.jpg">
+
+    <!-- Fonts (Vazirmatn for Persian + Fira Code for technical badges) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Prevent theme flash before paint -->
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem("moazzeni-theme");
+                if (saved === "light" || saved === "dark") {
+                    document.documentElement.setAttribute("data-theme", saved);
+                }
+            } catch (e) {}
+        })();
+    </script>
+
+    <!-- Local Self-Hosted Stylesheets -->
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    <link rel="stylesheet" href="../assets/css/rtl.css">
+
+    <!-- Structured Data (JSON-LD: Person & Featured ScholarlyArticle) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "Person",
+                "@id": "https://aamoazzeni.github.io/#person",
+                "name": "علی‌اصغر موذنی",
+                "alternateName": ["Ali Asghar Moazzeni", "Ali Asghar Moazeni", "علی‌اصغر موذنی"],
+                "url": "https://aamoazzeni.github.io/fa/",
+                "image": "https://aamoazzeni.github.io/assets/images/profile/AA-Moazzeni-01.jpg",
+                "email": "mailto:a.moazzeni@urd.ac.ir",
+                "telephone": "+98-919-295-8992",
+                "jobTitle": "پژوهشگر دکتری مدیریت رسانه و معمار سامانه‌های هوش مصنوعی کاربردی",
+                "description": "پژوهشگر میان‌رشته‌ای دکتری مدیریت رسانه در پیوندگاه مدیریت رسانه، هوش مصنوعی کاربردی (LLMهای اختصاصی، RAG و جریان‌های کاری عامل‌محور) و مدل‌سازی صوری روایت و طنز.",
+                "affiliation": {
+                    "@type": "CollegeOrUniversity",
+                    "name": "دانشگاه ادیان و مذاهب",
+                    "address": {
+                        "@type": "PostalAddress",
+                        "addressLocality": "قم",
+                        "addressCountry": "IR"
+                    }
+                },
+                "knowsAbout": [
+                    "مدیریت رسانه",
+                    "مدیریت طنز تلویزیونی",
+                    "مدل‌سازی صوری طنز",
+                    "روایت‌شناسی",
+                    "تولید مبتنی بر بازیابی (RAG)",
+                    "هوش مصنوعی کاربردی",
+                    "خودکارسازی جریان کار (Dify و n8n)",
+                    "علوم انسانی دیجیتال"
+                ],
+                "sameAs": [
+                    "https://orcid.org/0009-0007-1373-3245",
+                    "https://scholar.google.com/citations?user=LuXP1mkAAAAJ&hl=en",
+                    "https://www.linkedin.com/in/ali-asghar-moazzeni"
+                ],
+                "mainEntityOfPage": "https://aamoazzeni.github.io/fa/"
+            },
+            {
+                "@type": "WebSite",
+                "@id": "https://aamoazzeni.github.io/fa/#website",
+                "url": "https://aamoazzeni.github.io/fa/",
+                "inLanguage": "fa",
+                "name": "علی‌اصغر موذنی — وبگاه علمی و پژوهشی",
+                "about": {
+                    "@id": "https://aamoazzeni.github.io/#person"
+                },
+                "hasPart": [
+                    {
+                        "@type": "WebPage",
+                        "name": "نمای کلی",
+                        "url": "https://aamoazzeni.github.io/fa/"
+                    },
+                    {
+                        "@type": "WebPage",
+                        "name": "پژوهش و رزومه",
+                        "url": "https://aamoazzeni.github.io/fa/academic.html"
+                    },
+                    {
+                        "@type": "WebPage",
+                        "name": "هوش مصنوعی و سامانه‌ها",
+                        "url": "https://aamoazzeni.github.io/fa/bornashid.html"
+                    },
+                    {
+                        "@type": "WebPage",
+                        "name": "رسانه و پژوهش‌ـآفرینش",
+                        "url": "https://aamoazzeni.github.io/fa/portfolio.html"
+                    }
+                ]
+            },
+            {
+                "@type": "ScholarlyArticle",
+                "@id": "https://doi.org/10.22083/scsj.2026.561053.1340",
+                "headline": "مرور نظام‌مند پژوهش‌های طنز در ایران",
+                "author": [
+                    {
+                        "@id": "https://aamoazzeni.github.io/#person"
+                    },
+                    {
+                        "@type": "Person",
+                        "name": "حسن بشیر"
+                    }
+                ],
+                "datePublished": "2026",
+                "isPartOf": {
+                    "@type": "Periodical",
+                    "name": "فصلنامه علمی مطالعات راهبردی فرهنگ"
+                },
+                "volumeNumber": "6",
+                "issueNumber": "3",
+                "pagination": "303-331",
+                "inLanguage": "fa",
+                "identifier": "https://doi.org/10.22083/scsj.2026.561053.1340",
+                "sameAs": "https://doi.org/10.22083/scsj.2026.561053.1340"
+            }
+        ]
+    }
+    </script>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">پرش به محتوای اصلی</a>
+
+    <!-- Navigation Bar -->
+    <header class="site-header">
+        <div class="container">
+            <div class="nav-inner">
+                <a href="index.html" class="brand-link" aria-label="علی‌اصغر موذنی — صفحه اصلی">
+                    <span class="brand-logo-frame">
+                        <img src="../assets/images/logo/moazzeni-logo-dark.svg" alt="نشان مونوگرام علی‌اصغر موذنی" width="34" height="34" class="brand-logo">
+                    </span>
+                    <span class="brand-text">
+                        <span class="brand-name">علی‌اصغر موذنی</span>
+                        <span class="brand-sub">رسانه &bull; هوش مصنوعی &bull; طنز</span>
+                    </span>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="nav-desktop" aria-label="ناوبری اصلی">
+                    <a href="index.html" class="nav-link is-active" aria-current="page">نمای کلی</a>
+                    <a href="academic.html" class="nav-link">پژوهش و رزومه</a>
+                    <a href="bornashid.html" class="nav-link">هوش مصنوعی و سامانه‌ها</a>
+                    <a href="portfolio.html" class="nav-link">رسانه و پژوهش‌ـآفرینش</a>
+                </nav>
+
+                <!-- Utility Actions -->
+                <div class="nav-actions">
+                    <a href="../index.html" class="lang-switch" lang="en" hreflang="en" aria-label="English version" title="Switch to English">EN</a>
+
+                    <button id="theme-toggle" type="button" class="theme-toggle" aria-label="تغییر به حالت روشن" aria-pressed="false">
+                        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <circle cx="12" cy="12" r="4"></circle>
+                            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+                        </svg>
+                        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                        </svg>
+                    </button>
+
+                    <a href="../Moazzeni-Academic-CV-FA.pdf" target="_blank" rel="noopener noreferrer" class="nav-cv-btn" title="پیش‌نمایش رزومه علمی (PDF)">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                            <polyline points="14 2 14 8 20 8"></polyline>
+                            <line x1="16" y1="13" x2="8" y2="13"></line>
+                            <line x1="16" y1="17" x2="8" y2="17"></line>
+                        </svg>
+                        <span>رزومه (PDF)</span>
+                    </a>
+
+                    <button id="mobile-menu-btn" type="button" class="mobile-menu-btn" aria-label="باز و بسته کردن منوی ناوبری" aria-expanded="false" aria-controls="mobile-menu">
+                        <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <line x1="3" y1="6" x2="21" y2="6"></line>
+                            <line x1="3" y1="12" x2="21" y2="12"></line>
+                            <line x1="3" y1="18" x2="21" y2="18"></line>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Drawer -->
+        <nav id="mobile-menu" class="mobile-drawer" aria-label="ناوبری موبایل">
+            <div class="mobile-nav-list">
+                <a href="index.html" class="mobile-nav-link is-active" aria-current="page">نمای کلی</a>
+                <a href="academic.html" class="mobile-nav-link">پژوهش و رزومه</a>
+                <a href="bornashid.html" class="mobile-nav-link">هوش مصنوعی و سامانه‌ها</a>
+                <a href="portfolio.html" class="mobile-nav-link">رسانه و پژوهش‌ـآفرینش</a>
+                <a href="../Moazzeni-Academic-CV-FA.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" style="margin-top: 0.5rem;">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                        <polyline points="14 2 14 8 20 8"></polyline>
+                    </svg>
+                    <span>پیش‌نمایش رزومه علمی (PDF)</span>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-grid">
+                    <!-- Right (in RTL): Research Agenda & Academic Standing -->
+                    <div>
+                        <div class="status-pill">
+                            <span class="status-dot" aria-hidden="true"></span>
+                            <span>پژوهشگر دکتری مدیریت رسانه &bull; هوش مصنوعی کاربردی و مدل‌سازی صوری طنز</span>
+                        </div>
+
+                        <h1 class="hero-title">
+                            علی‌اصغر <span class="text-gradient">موذنی</span>
+                        </h1>
+                        <p class="hero-affiliation">
+                            دانشکده علوم اجتماعی، دانشگاه ادیان و مذاهب، قم &bull; دانشجوی دکتری مدیریت رسانه (مهر ۱۴۰۳ تاکنون)
+                        </p>
+
+                        <p class="hero-agenda">
+                            پژوهشگر میان‌رشته‌ای دکتری در پیوندگاه <strong>مدیریت رسانه</strong>، <strong>هوش مصنوعی کاربردی (مدل‌های زبانی اختصاصی، RAG و جریان‌های کاری عامل‌محور)</strong> و <strong>مدل‌سازی صوری روایت و طنز</strong> &mdash; پیونددهندهٔ مهندسی تجربی طنز (<em>طنزانندگی</em>) با معماری‌های هوش مصنوعی متکی بر دانش تخصصی (<em>برناشید</em>).
+                        </p>
+
+                        <div class="standing-box">
+                            <div class="standing-row">
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                                    <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                                </svg>
+                                <div>
+                                    <strong>رساله دکتری (تصویب پروپوزال اولیه؛ در مرحله تصویب پروپوزال تفصیلی):</strong>
+                                    <em>«الگوی مدیریت طنز در سریال های طنز رسانه ملی: از وضعیت موجود تا وضعیت مطلوب»</em> (استاد راهنما: دکتر حسن بشیر، دانشگاه امام صادق (ع) &bull; دفاع پیش‌بینی‌شده: ۱۴۰۶–۱۴۰۷ / ۲۰۲۷–۲۰۲۸).
+                                </div>
+                            </div>
+                            <div class="standing-row">
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <circle cx="12" cy="8" r="6"></circle>
+                                    <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+                                </svg>
+                                <div>
+                                    <strong>جایگاه آموزشی و پژوهشی:</strong> معدل دوره دکتری <strong>۱۸.۰۰ از ۲۰</strong> &mdash; دارای معافیت رسمی از آزمون جامع دکتری به استناد چاپ مقاله علمی‌پژوهشی (درجه ب) و احراز معدل ۱۸.۰۰.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Focused 2 Primary CTAs -->
+                        <div class="hero-cta-group">
+                            <a href="../Moazzeni-Academic-CV-FA.pdf" download class="btn btn-primary">
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                    <polyline points="7 10 12 15 17 10"></polyline>
+                                    <line x1="12" y1="15" x2="12" y2="3"></line>
+                                </svg>
+                                <span>دانلود رزومه علمی (PDF)</span>
+                            </a>
+                            <a href="#collaboration" class="btn btn-secondary">
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <line x1="2" y1="12" x2="22" y2="12"></line>
+                                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                                </svg>
+                                <span>همکاری‌های علمی و پژوهشی</span>
+                            </a>
+                        </div>
+
+                        <!-- Academic Contact & Persistent Identifiers -->
+                        <div class="hero-contact-bar">
+                            <a href="mailto:a.moazzeni@urd.ac.ir" class="contact-link contact-link-primary" title="رایانامه دانشگاهی اصلی">
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                                </svg>
+                                <span dir="ltr">a.moazzeni@urd.ac.ir</span>
+                            </a>
+                            <a href="tel:+989192958992" class="contact-link" title="تلفن همراه">
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                </svg>
+                                <span dir="ltr">+98 919 295 8992</span>
+                            </a>
+                            <div class="social-links" aria-label="نمایه‌های علمی و حرفه‌ای">
+                                <a href="https://orcid.org/0009-0007-1373-3245" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="نمایه ORCID: 0009-0007-1373-3245" title="ORCID">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                        <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2Zm-3.65 5.4a.95.95 0 1 1-.95.95.95.95 0 0 1 .95-.95ZM7.6 10h1.5v6.7H7.6Zm3.6 0h3.15c2.55 0 4.05 1.45 4.05 3.35S16.9 16.7 14.35 16.7H11.2Zm1.5 1.3v4.1h1.55c1.75 0 2.6-.8 2.6-2.05s-.85-2.05-2.6-2.05Z"></path>
+                                    </svg>
+                                </a>
+                                <a href="https://scholar.google.com/citations?user=LuXP1mkAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="نمایه گوگل اسکالر" title="گوگل اسکالر">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                                        <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                                    </svg>
+                                </a>
+                                <a href="https://www.linkedin.com/in/ali-asghar-moazzeni" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="نمایه لینکدین" title="لینکدین">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                                        <rect x="2" y="9" width="4" height="12"></rect>
+                                        <circle cx="4" cy="4" r="2"></circle>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Left (in RTL): Profile Photo & Persistent Identifiers Card -->
+                    <div class="profile-column">
+                        <div class="profile-glow" aria-hidden="true"></div>
+                        <div class="profile-frame">
+                            <img src="../assets/images/profile/AA-Moazzeni-01.jpg"
+                                 alt="تصویر علی‌اصغر موذنی، پژوهشگر دکتری مدیریت رسانه و معمار سامانه‌های هوش مصنوعی کاربردی"
+                                 width="512"
+                                 height="768"
+                                 fetchpriority="high"
+                                 class="profile-photo">
+
+                            <div class="identity-card">
+                                <div class="identity-row">
+                                    <span class="identity-label">شناسه ORCID</span>
+                                    <a href="https://orcid.org/0009-0007-1373-3245" target="_blank" rel="noopener noreferrer" class="identity-value" dir="ltr">0009-0007-1373-3245</a>
+                                </div>
+                                <div class="identity-row">
+                                    <span class="identity-label">آخرین DOI</span>
+                                    <a href="https://doi.org/10.22083/scsj.2026.561053.1340" target="_blank" rel="noopener noreferrer" class="identity-value" dir="ltr">10.22083/scsj.2026.561053.1340</a>
+                                </div>
+                                <div class="identity-note">
+                                    در پایگاه‌های علمی بین‌المللی با املای <strong dir="ltr">Ali Asghar Moazeni</strong> نیز نمایه‌سازی شده است.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Balanced Quantitative Impact Bar -->
+        <section class="section-tight section-surface" aria-label="شاخص‌های کلیدی علمی، هوش مصنوعی و رسانه‌ای">
+            <div class="container">
+                <div class="metrics-grid">
+                    <div class="metric-card reveal">
+                        <div class="metric-value">۱۸.۰۰<small>/۲۰</small></div>
+                        <div class="metric-label">معدل دکتری و معافیت جامع</div>
+                        <div class="metric-sub">مدیریت رسانه، دانشگاه ادیان و مذاهب</div>
+                    </div>
+                    <div class="metric-card reveal">
+                        <div class="metric-value">۸۷</div>
+                        <div class="metric-label">پژوهش طنز تحلیل‌شده</div>
+                        <div class="metric-sub">نویسنده اول و مسئول (۲۰۲۶)</div>
+                    </div>
+                    <div class="metric-card reveal">
+                        <div class="metric-value" dir="ltr">RAG</div>
+                        <div class="metric-label">سامانه‌های هوش مصنوعی برناشید</div>
+                        <div class="metric-sub" dir="ltr">Dify + n8n + Private LLMs</div>
+                    </div>
+                    <div class="metric-card reveal">
+                        <div class="metric-value">۶&times;۶</div>
+                        <div class="metric-label">ماتریس طنزانندگی</div>
+                        <div class="metric-sub">۹۱ درس‌گفتار کوتاه (۱ تا ۶ دقیقه)</div>
+                    </div>
+                    <div class="metric-card reveal">
+                        <div class="metric-value"><span dir="ltr">120+</span></div>
+                        <div class="metric-label">قسمت اثر تولیدشده</div>
+                        <div class="metric-sub">از ۱۳۹۲ (حدود ۱۰۰ قسمت «سم درصد»)</div>
+                    </div>
+                    <div class="metric-card reveal">
+                        <div class="metric-value">~۴۵ هزار</div>
+                        <div class="metric-label">میانگین مخاطب (اوج ~۷۵ هزار)</div>
+                        <div class="metric-sub">ایتا: طنزمدیا &larr; موذنیوم</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive 3-Pillar Convergence Diagram -->
+        <section class="section" aria-labelledby="convergence-heading">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-kicker">دستورکار پژوهشی یکپارچه</span>
+                    <h2 id="convergence-heading" class="section-title">همگرایی میان‌رشته‌ای</h2>
+                    <p class="section-subtitle">
+                        فعالیت‌های من مجموعه‌ای از مهارت‌های پراکنده نیست؛ بلکه راهبرد نهادی رسانه، معماری‌های هوش مصنوعی متکی بر دانش دامنه و مدل‌سازی صوری طنز را در یک مسیر پژوهشی منسجم پیوند می‌دهد. برای بررسی نقش هر ضلع، آن را انتخاب کنید.
+                    </p>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div id="convergence-diagram" class="convergence-shell reveal">
+                    <!-- Interactive SVG Diagram + Accessible Tab Controls -->
+                    <div class="diagram-visual">
+                        <svg class="convergence-svg" viewBox="0 0 380 330" role="img" aria-label="نمودار ون نمایشگر همگرایی مدیریت رسانه، هوش مصنوعی کاربردی و مدل‌سازی صوری طنز">
+                            <defs>
+                                <linearGradient id="centerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#38bdf8" />
+                                    <stop offset="100%" stop-color="#818cf8" />
+                                </linearGradient>
+                            </defs>
+
+                            <!-- Node 1: Media Management (Top) -->
+                            <g class="diagram-node" data-target="media" tabindex="0" role="button" aria-label="بررسی حوزه مدیریت رسانه">
+                                <circle cx="190" cy="112" r="88" fill="var(--brand-primary)" stroke="var(--brand-primary)" />
+                                <text x="190" y="76" text-anchor="middle" fill="currentColor" font-size="13" font-weight="700" font-family="Vazirmatn, sans-serif">مدیریت</text>
+                                <text x="190" y="95" text-anchor="middle" fill="currentColor" font-size="13" font-weight="700" font-family="Vazirmatn, sans-serif">رسانه</text>
+                                <text x="190" y="114" text-anchor="middle" fill="var(--brand-primary)" font-size="10" font-weight="600" font-family="Vazirmatn, sans-serif">دکتری ادیان &bull; خط‌مشی</text>
+                            </g>
+
+                            <!-- Node 2: Applied AI (Bottom Left) -->
+                            <g class="diagram-node" data-target="ai" tabindex="0" role="button" aria-label="بررسی حوزه هوش مصنوعی کاربردی">
+                                <circle cx="122" cy="218" r="88" fill="var(--brand-accent)" stroke="var(--brand-accent)" />
+                                <text x="95" y="218" text-anchor="middle" fill="currentColor" font-size="12.5" font-weight="700" font-family="Vazirmatn, sans-serif">هوش مصنوعی</text>
+                                <text x="95" y="237" text-anchor="middle" fill="currentColor" font-size="11.5" font-weight="600" font-family="Vazirmatn, sans-serif">کاربردی و RAG</text>
+                                <text x="95" y="256" text-anchor="middle" fill="var(--brand-accent)" font-size="10" font-weight="600" font-family="Fira Code, monospace">Dify + n8n</text>
+                            </g>
+
+                            <!-- Node 3: Formal Humor Modeling (Bottom Right) -->
+                            <g class="diagram-node" data-target="humor" tabindex="0" role="button" aria-label="بررسی حوزه مدل‌سازی صوری طنز">
+                                <circle cx="258" cy="218" r="88" fill="var(--brand-emerald)" stroke="var(--brand-emerald)" />
+                                <text x="285" y="218" text-anchor="middle" fill="currentColor" font-size="12.5" font-weight="700" font-family="Vazirmatn, sans-serif">مدل‌سازی صوری</text>
+                                <text x="285" y="237" text-anchor="middle" fill="currentColor" font-size="11.5" font-weight="600" font-family="Vazirmatn, sans-serif">طنز و روایت</text>
+                                <text x="285" y="256" text-anchor="middle" fill="var(--brand-emerald)" font-size="10.5" font-weight="600" font-family="Vazirmatn, sans-serif">ماتریس ۶&times;۶</text>
+                            </g>
+
+                            <!-- Center Node: Unified Convergence -->
+                            <g class="diagram-node is-active" data-target="convergence" tabindex="0" role="button" aria-label="بررسی هسته همگرایی پژوهشی">
+                                <circle cx="190" cy="180" r="40" fill="url(#centerGrad)" stroke="var(--brand-primary)" />
+                                <text x="190" y="176" text-anchor="middle" fill="currentColor" font-size="11.5" font-weight="800" font-family="Vazirmatn, sans-serif">دستورکار</text>
+                                <text x="190" y="193" text-anchor="middle" fill="currentColor" font-size="10.5" font-weight="600" font-family="Vazirmatn, sans-serif">یکپارچه</text>
+                            </g>
+                        </svg>
+
+                        <div class="diagram-tabs" role="tablist" aria-label="حوزه‌های همگرایی پژوهشی">
+                            <button type="button" class="diagram-tab" role="tab" id="tab-convergence" aria-selected="true" aria-controls="panel-convergence" data-target="convergence">هسته یکپارچه</button>
+                            <button type="button" class="diagram-tab" role="tab" id="tab-media" aria-selected="false" aria-controls="panel-media" data-target="media" tabindex="-1">مدیریت رسانه</button>
+                            <button type="button" class="diagram-tab" role="tab" id="tab-ai" aria-selected="false" aria-controls="panel-ai" data-target="ai" tabindex="-1">هوش مصنوعی کاربردی</button>
+                            <button type="button" class="diagram-tab" role="tab" id="tab-humor" aria-selected="false" aria-controls="panel-humor" data-target="humor" tabindex="-1">مدل‌سازی طنز</button>
+                        </div>
+                    </div>
+
+                    <!-- Dynamic Detail Panels -->
+                    <div>
+                        <div id="panel-convergence" class="diagram-panel" role="tabpanel" aria-labelledby="tab-convergence" data-panel="convergence">
+                            <span class="panel-badge">مسیر پژوهشی یکپارچه</span>
+                            <h3>رسانه محاسباتی و مدیریت صوری طنز</h3>
+                            <p>
+                                پرسش محوری پژوهش من این است که سازمان‌های رسانه‌ای چگونه می‌توانند از شهود خلاقانهٔ موردی و پراکنده، به سوی الگوهای نظام‌مند و بومی‌سازی‌شده برای تولید طنز، بازیابی دانش و راهبرد مخاطب حرکت کنند.
+                            </p>
+                            <ul class="panel-list">
+                                <li><strong>لنگر اصلی دانشگاهی:</strong> مدل‌سازی دکتری برای مدیریت طنز در سریال‌های صداوسیما، متکی بر مرور نظام‌مند ۸۷ پژوهش علمی در حوزه طنز.</li>
+                                <li><strong>لبهٔ محاسباتی و هوش مصنوعی:</strong> سامانه‌های RAG متکی بر دانش دامنه، ارکستراسیون جریان‌های کاری عامل‌محور (<code dir="ltr">Dify + n8n</code>) و خطوط تولید ویدئوی مولد برای دانش و تولید رسانه‌ای.</li>
+                                <li><strong>اعتبارسنجی پژوهشگرـتولیدگر:</strong> بیش از یک دهه تجربهٔ میدانی تولید (بیش از ۱۲۰ قسمت از ۱۳۹۲ تاکنون) و مدل‌سازی آموزشی صوری (۹۱ درس‌گفتار پودمانی).</li>
+                            </ul>
+                            <a href="academic.html" class="btn btn-secondary btn-sm">مشاهده کامل دستورکار پژوهشی &larr;</a>
+                        </div>
+
+                        <div id="panel-media" class="diagram-panel" role="tabpanel" aria-labelledby="tab-media" data-panel="media" hidden>
+                            <span class="panel-badge">۰۱ / لنگر اصلی دانشگاهی</span>
+                            <h3>مدیریت رسانه و راهبرد طنز تلویزیونی</h3>
+                            <p>
+                                متمرکز بر چگونگی حکمرانی شبکه‌های تلویزیونی بر خطوط تولید خلاقانه، معیارهای تحریریه و دریافت مخاطب در مجموعه‌های نمایشی طنز.
+                            </p>
+                            <ul class="panel-list">
+                                <li><strong>رساله دکتری:</strong> الگوسازی گذار از وضع موجود به وضع مطلوب در مدیریت طنز سریال‌های صداوسیما (پروپوزال اولیه تصویب‌شده؛ در مرحله تصویب پروپوزال تفصیلی).</li>
+                                <li><strong>پشتوانهٔ علم‌سنجی:</strong> نویسنده اول و مسئول مقاله علمی‌پژوهشی (درجه ب) با موضوع مرور نظام‌مند ۸۷ پژوهش طنز در ایران (فصلنامه <em>مطالعات راهبردی فرهنگ</em>، پاییز ۱۴۰۵ / ۲۰۲۶).</li>
+                                <li><strong>پشتوانهٔ میان‌رشته‌ای علوم انسانی:</strong> کارشناسی ارشد ادبیات نمایشی/فیلمنامه‌نویسی (دانشگاه صداوسیما، پایان‌نامه برگزیده)، دو مدرک کارشناسی در تاریخ اسلام و فقه، و تحصیلات سطح ۱ حوزه علمیه قم در تحلیل متون.</li>
+                            </ul>
+                            <a href="academic.html" class="btn btn-secondary btn-sm">بررسی پژوهش‌ها و رزومه &larr;</a>
+                        </div>
+
+                        <div id="panel-ai" class="diagram-panel" role="tabpanel" aria-labelledby="tab-ai" data-panel="ai" hidden>
+                            <span class="panel-badge panel-badge-accent">۰۲ / لبهٔ محاسباتی و هوش مصنوعی کاربردی</span>
+                            <h3>سامانه‌های RAG اختصاصی، ارکستراسیون جریان کار و هوش مصنوعی رسانه</h3>
+                            <p>
+                                طراحی زیست‌بوم‌های عملی و متکی بر دانش تخصصی در هوش مصنوعی که از طریق بازیابی ساختاریافته، خطای توهم مدل را مهار کرده و به‌طور یکپارچه در فرایندهای سازمانی می‌نشینند.
+                            </p>
+                            <ul class="panel-list">
+                                <li><strong>معماری برناشید:</strong> ارکستراسیون ابری <code dir="ltr">Dify</code> و <code dir="ltr">n8n</code> متصل به وردپرس از طریق افزونهٔ اختصاصی با پیشخوان دوگانه (مدیریت / مشتری).</li>
+                                <li><strong>شفافیت در سطح بلوغ فنی:</strong> دستیارهای عملیاتی RAG و افزونه‌های چندزبانهٔ وب‌سایت پیاده‌سازی‌شده برای سازمان‌ها، همراه با پورتال مشتریان و سامانهٔ صورت‌حساب که در مرحلهٔ توسعهٔ فعال است.</li>
+                                <li><strong>علوم انسانی دیجیتال و هوش مصنوعی خلاق:</strong> کاوش در سامانه‌های RAG هرمنوتیکی برای پیکره‌های متنی تخصصی در کنار خطوط تولید ویدئوی مولد مبتنی بر هوش مصنوعی (از ۱۴۰۴ / ۲۰۲۵ تاکنون).</li>
+                            </ul>
+                            <a href="bornashid.html" class="btn btn-secondary btn-sm">بررسی هوش مصنوعی و سامانه‌ها &larr;</a>
+                        </div>
+
+                        <div id="panel-humor" class="diagram-panel" role="tabpanel" aria-labelledby="tab-humor" data-panel="humor" hidden>
+                            <span class="panel-badge panel-badge-emerald">۰۳ / اعتبار پژوهشگرـتولیدگر</span>
+                            <h3>مدل‌سازی صوری طنز و پژوهش‌ـآفرینش</h3>
+                            <p>
+                                مهندسی معکوس ساختارهای کمیک در آثار ایرانی و آمریکایی و تبدیل آن‌ها به رده‌بندی‌های صوری و آموزش‌پذیر که در تولیدات میدانی آزموده شده‌اند.
+                            </p>
+                            <ul class="panel-list">
+                                <li><strong>ماتریس ۶&times;۶ طنزانندگی:</strong> نگاشت متقاطع ۶ الگوی مادر کمیک در برابر ۶ لایهٔ روایی و تولیدی در قالب <strong>۹۱ درس‌گفتار ویدئویی پودمانی (هر قسمت ۱ تا ۶ دقیقه، ۱۴۰۱–۱۴۰۲ / ۲۰۲۲–۲۰۲۳)</strong>.</li>
+                                <li><strong>کارگاه‌های دانشگاهی:</strong> ارائه‌شده در ۵ دانشگاه کشور (کرمان، گرگان، زنجان، شهرکرد و قم) در سال‌های ۱۴۰۱–۱۴۰۲.</li>
+                                <li><strong>کارنامهٔ تولید میدانی:</strong> بیش از ۱۲۰ قسمت اثر طنز و پویانمایی تولیدشده از سال ۱۳۹۲ (از جمله حدود ۱۰۰ قسمت مجموعه <em>سم درصد</em> در سال‌های ۱۴۰۱–۱۴۰۳) و مدیریت پیشین (۱۴۰۱–۱۴۰۳) کانال پرمخاطب در پیام‌رسان ایتا (میانگین ~۴۵ هزار و اوج ~۷۵ هزار مخاطب).</li>
+                            </ul>
+                            <a href="portfolio.html" class="btn btn-secondary btn-sm">بررسی رسانه و پژوهش‌ـآفرینش &larr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviewer Quick-Path Section -->
+        <section class="section-tight section-surface" aria-labelledby="reviewer-path-heading">
+            <div class="container">
+                <div class="section-header reveal" style="margin-bottom: 2.25rem;">
+                    <span class="section-kicker">مسیر سریع ارزیابی</span>
+                    <h2 id="reviewer-path-heading" class="section-title">ورودی‌های هدفمند برای استادان، داوران و مدیران پژوهشی</h2>
+                    <p class="section-subtitle">
+                        برای بررسی امکان همکاری پژوهشی، فرصت مطالعاتی یا پیوند با آزمایشگاه‌های میان‌رشته‌ای، از مسیری شروع کنید که به حوزهٔ تخصصی شما نزدیک‌تر است.
+                    </p>
+                </div>
+
+                <div class="quickpath-grid">
+                    <!-- Path 1: Media, Communication & Cultural Studies -->
+                    <article class="quickpath-card reveal">
+                        <div>
+                            <div class="quickpath-head">
+                                <div class="icon-box" aria-hidden="true">
+                                    <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                                        <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3>برای استادان مدیریت رسانه، ارتباطات و مطالعات فرهنگی</h3>
+                                    <p>
+                                        مرور چارچوب رساله دکتری مدیریت طنز صداوسیما، مقالهٔ مرور نظام‌مند ۸۷ پژوهش طنز (با شناسه DOI و استنادها)، روایت‌شناسی تطبیقی (<em>نظریه کانتور</em> در برابر <em>سفر قهرمان</em>) و پیکرهٔ ۶&times;۶ <em>طنزانندگی</em>.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="quickpath-actions">
+                            <a href="academic.html" class="btn btn-primary btn-sm">پژوهش و رزومه</a>
+                            <a href="portfolio.html" class="btn btn-secondary btn-sm">رسانه و پژوهش‌ـآفرینش</a>
+                        </div>
+                    </article>
+
+                    <!-- Path 2: Applied AI & Digital Humanities Labs -->
+                    <article class="quickpath-card reveal">
+                        <div>
+                            <div class="quickpath-head">
+                                <div class="icon-box icon-box-accent" aria-hidden="true">
+                                    <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                                        <rect x="9" y="9" width="6" height="6"></rect>
+                                        <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"></path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3>برای آزمایشگاه‌های هوش مصنوعی کاربردی، سامانه‌های دانش و علوم انسانی دیجیتال</h3>
+                                    <p>
+                                        بررسی معماری RAG اختصاصی و جریان‌های کاری عامل‌محور <em>برناشید</em> (<code dir="ltr">Dify + n8n</code> + افزونهٔ پیشخوان دوگانه وردپرس)، کاربردهای بازیابی در پیکره‌های تخصصی و تولید رسانه با کمک هوش مصنوعی.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="quickpath-actions">
+                            <a href="bornashid.html" class="btn btn-primary btn-sm">هوش مصنوعی و سامانه‌ها</a>
+                            <a href="../Moazzeni-Academic-CV-FA.pdf" download class="btn btn-secondary btn-sm">دانلود رزومه (PDF)</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Balanced Featured Outputs Across All 3 Pillars -->
+        <section class="section" aria-labelledby="featured-heading">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-kicker">برگزیده دستاوردها و شواهد</span>
+                    <h2 id="featured-heading" class="section-title">سه رکن اصلی در عمل</h2>
+                    <p class="section-subtitle">
+                        نقاط عطف مستند پژوهشی، فنی و رسانه‌ای که هر بُعد از نمایهٔ علمی و اجرایی مرا پشتیبانی می‌کنند.
+                    </p>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="cards-3">
+                    <!-- Featured 1: Peer-Reviewed Publication -->
+                    <article class="card reveal">
+                        <div>
+                            <div class="icon-box" aria-hidden="true">
+                                <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                    <polyline points="14 2 14 8 20 8"></polyline>
+                                    <line x1="16" y1="13" x2="8" y2="13"></line>
+                                    <line x1="16" y1="17" x2="8" y2="17"></line>
+                                </svg>
+                            </div>
+                            <span class="card-kicker">۰۱ / پژوهش علمی‌پژوهشی (نشریه درجه ب)</span>
+                            <h3>مرور نظام‌مند پژوهش‌های طنز در ایران</h3>
+                            <p class="card-meta">
+                                موذنی، علی‌اصغر (نویسنده اول و مسئول) و بشیر، حسن (۱۴۰۵ / ۲۰۲۶). فصلنامه علمی <em>مطالعات راهبردی فرهنگ</em>، دوره ۶، شماره ۳ (پیاپی ۲۳)، پاییز ۱۴۰۵، صص ۳۰۳–۳۳۱.
+                            </p>
+                            <p>
+                                ترکیب علم‌سنجی و تحلیل مضمونی <strong>۸۷ پژوهش علمی در حوزهٔ طنز</strong>؛ شناسایی نظریهٔ ناهمخوانی به‌عنوان پارادایم مسلط و ترسیم شکاف‌های روش‌شناختی کمّی و آمیخته که چارچوب رسالهٔ دکتری مرا در مدیریت طنز صداوسیما شکل می‌دهد.
+                            </p>
+                            <div class="pill-list">
+                                <span class="tag-pill">نویسنده اول و مسئول</span>
+                                <span class="tag-pill">۸۷ پژوهش</span>
+                                <span class="tag-pill">پاییز ۱۴۰۵</span>
+                            </div>
+                        </div>
+                        <div class="featured-actions">
+                            <a href="https://doi.org/10.22083/scsj.2026.561053.1340" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">رکورد DOI &nwarr;</a>
+                            <a href="academic.html" class="btn btn-secondary btn-sm">پژوهش‌ها و رزومه کامل</a>
+                        </div>
+                    </article>
+
+                    <!-- Featured 2: Bornashid Applied AI Architecture -->
+                    <article class="card reveal">
+                        <div>
+                            <div class="icon-box icon-box-accent" aria-hidden="true">
+                                <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12" cy="5" r="3"></circle>
+                                    <circle cx="5" cy="19" r="3"></circle>
+                                    <circle cx="19" cy="19" r="3"></circle>
+                                    <line x1="12" y1="8" x2="5" y2="16"></line>
+                                    <line x1="12" y1="8" x2="19" y2="16"></line>
+                                </svg>
+                            </div>
+                            <span class="card-kicker">۰۲ / هوش مصنوعی کاربردی و معماری جریان کار</span>
+                            <h3>سامانه RAG اختصاصی و عامل‌محور برناشید</h3>
+                            <p class="card-meta">
+                                ارکستراسیون ابری <strong dir="ltr">Dify</strong> و <strong dir="ltr">n8n</strong> &bull; افزونهٔ اختصاصی پیشخوان دوگانه وردپرس &bull; بازیابی دانش متکی بر دامنه
+                            </p>
+                            <p>
+                                دستیارهای عملیاتی و مستقل RAG و افزونه‌های چندزبانهٔ قابل تعبیه در وب‌سایت‌ها برای سازمان‌ها، در کنار پورتال در حال توسعهٔ مدیریت/مشتریان/صورت‌حساب و کاربردهای مفهومی RAG عمودی (آموزش، راهبری سازمانی و پیکره‌های متنی و هرمنوتیکی).
+                            </p>
+                            <div class="pill-list">
+                                <span class="tag-pill" dir="ltr">Dify + n8n</span>
+                                <span class="tag-pill">RAG اختصاصی</span>
+                                <span class="tag-pill">پیشخوان دوگانه WP</span>
+                            </div>
+                        </div>
+                        <div class="featured-actions">
+                            <a href="bornashid.html" class="btn btn-primary btn-sm">بررسی معماری سامانه</a>
+                            <a href="https://bornashid.ir" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">وب‌سایت برناشید &nwarr;</a>
+                        </div>
+                    </article>
+
+                    <!-- Featured 3: Tanzanandegi & Research-Creation -->
+                    <article class="card reveal">
+                        <div>
+                            <div class="icon-box icon-box-emerald" aria-hidden="true">
+                                <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18"></rect>
+                                    <line x1="7" y1="2" x2="7" y2="22"></line>
+                                    <line x1="17" y1="2" x2="17" y2="22"></line>
+                                    <line x1="2" y1="12" x2="22" y2="12"></line>
+                                </svg>
+                            </div>
+                            <span class="card-kicker">۰۳ / پژوهش‌ـآفرینش و طنز صوری</span>
+                            <h3>ماتریس ۶&times;۶ طنزانندگی و تولیدات رسانه‌ای</h3>
+                            <p class="card-meta">
+                                <strong>۹۱ درس‌گفتار ویدئویی پودمانی (۱ تا ۶ دقیقه، ۱۴۰۱–۱۴۰۲)</strong> &bull; ۵ کارگاه دانشگاهی &bull; بیش از ۱۲۰ قسمت اثر تولیدشده (از ۱۳۹۲)
+                            </p>
+                            <p>
+                                الگوی تجربی طنز حاصل از مهندسی معکوس سریال‌های ایرانی و آمریکایی، آزموده‌شده در بیش از ۱۲۰ قسمت اثر طنز و پویانمایی (شامل حدود ۱۰۰ قسمت <em>سم درصد</em> در ۱۴۰۱–۱۴۰۳) و مدیریت پیشین (۱۴۰۱–۱۴۰۳) کانال پرمخاطب ایتا (<em>طنزمدیا &larr; موذنیوم</em> با میانگین ~۴۵ هزار و اوج ~۷۵ هزار مخاطب).
+                            </p>
+                            <div class="pill-list">
+                                <span class="tag-pill">ماتریس ۶&times;۶</span>
+                                <span class="tag-pill">۹۱ درس‌گفتار</span>
+                                <span class="tag-pill">بیش از ۱۲۰ قسمت</span>
+                            </div>
+                        </div>
+                        <div class="featured-actions">
+                            <a href="portfolio.html" class="btn btn-primary btn-sm">مشاهده ویدئوها و ماتریس</a>
+                            <a href="academic.html" class="btn btn-secondary btn-sm">سوابق تدریس</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Academic Collaboration & Visiting Scholar Section -->
+        <section id="collaboration" class="section section-surface" aria-labelledby="collab-heading">
+            <div class="container">
+                <div class="collab-grid">
+                    <div class="collab-card reveal">
+                        <span class="section-kicker">تبادل و همکاری علمی</span>
+                        <h3 id="collab-heading">فرصت مطالعاتی و همکاری‌های پژوهشی</h3>
+                        <p>
+                            از دعوت‌ها و پیشنهادها برای <strong>فرصت‌های مطالعاتی و پژوهشگر مهمان بین‌المللی</strong>، تألیف مشترک مقالات علمی، و همکاری با آزمایشگاه‌های میان‌رشته‌ای در تقاطع <strong>مدیریت رسانه</strong>، <strong>مدل‌سازی صوری طنز و روایت</strong>، و <strong>هوش مصنوعی مولد و RAG در رسانه و علوم انسانی دیجیتال</strong> استقبال می‌کنم.
+                        </p>
+                        <p>
+                            برای مکاتبات دانشگاهی، تبادل سرفصل‌های آموزشی یا طرح‌های پژوهشی مشترک، لطفاً در درجهٔ اول از طریق رایانامهٔ دانشگاهی با من در تماس باشید یا نسخهٔ کامل رزومه را دریافت کنید.
+                        </p>
+                        <div class="hero-cta-group" style="margin-bottom: 0;">
+                            <a href="mailto:a.moazzeni@urd.ac.ir" class="btn btn-primary btn-sm">
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                                </svg>
+                                <span>ایمیل: <span dir="ltr">a.moazzeni@urd.ac.ir</span></span>
+                            </a>
+                            <a href="../Moazzeni-Academic-CV-FA.pdf" download class="btn btn-secondary btn-sm">
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                    <polyline points="7 10 12 15 17 10"></polyline>
+                                    <line x1="12" y1="15" x2="12" y2="3"></line>
+                                </svg>
+                                <span>دانلود رزومه علمی (PDF)</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <aside class="collab-card reveal" aria-label="خلاصه نمایه دانشگاهی">
+                        <span class="section-kicker">در یک نگاه</span>
+                        <h3 style="margin-bottom: 1.1rem;">اطلاعات دانشگاهی و ارتباطی</h3>
+                        <div class="kv-list">
+                            <div class="kv-row">
+                                <span class="kv-key">وابستگی سازمانی</span>
+                                <span class="kv-val">دانشگاه ادیان و مذاهب، قم، ایران</span>
+                            </div>
+                            <div class="kv-row">
+                                <span class="kv-key">وضعیت رساله دکتری</span>
+                                <span class="kv-val">پروپوزال اولیه تصویب‌شده؛ در مرحله تصویب پروپوزال تفصیلی</span>
+                            </div>
+                            <div class="kv-row">
+                                <span class="kv-key">دفاع پیش‌بینی‌شده</span>
+                                <span class="kv-val">۱۴۰۶–۱۴۰۷ (۲۰۲۷–۲۰۲۸)</span>
+                            </div>
+                            <div class="kv-row">
+                                <span class="kv-key">رایانامه دانشگاهی</span>
+                                <span class="kv-val"><a href="mailto:a.moazzeni@urd.ac.ir" dir="ltr">a.moazzeni@urd.ac.ir</a></span>
+                            </div>
+                            <div class="kv-row">
+                                <span class="kv-key">تلفن همراه</span>
+                                <span class="kv-val"><a href="tel:+989192958992" dir="ltr">+98 919 295 8992</a></span>
+                            </div>
+                            <div class="kv-row">
+                                <span class="kv-key">نمایه‌های علمی</span>
+                                <span class="kv-val">
+                                    <a href="https://orcid.org/0009-0007-1373-3245" target="_blank" rel="noopener noreferrer">ORCID</a> &bull;
+                                    <a href="https://scholar.google.com/citations?user=LuXP1mkAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">گوگل اسکالر</a>
+                                </span>
+                            </div>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-inner">
+                <div>
+                    <p class="footer-copy">
+                        &copy; ۱۴۰۵ (۲۰۲۶) علی‌اصغر موذنی. وبگاه علمی و پژوهشی میان‌رشته‌ای.
+                    </p>
+                    <p class="footer-meta">
+                        <a href="mailto:a.moazzeni@urd.ac.ir" dir="ltr">a.moazzeni@urd.ac.ir</a> &bull;
+                        <a href="tel:+989192958992" dir="ltr">+98 919 295 8992</a> &bull;
+                        <a href="https://aamoazzeni.github.io/fa/" dir="ltr">aamoazzeni.github.io/fa</a>
+                    </p>
+                </div>
+
+                <div class="footer-links">
+                    <a href="../index.html" lang="en" hreflang="en">English</a>
+                    <span class="footer-sep" aria-hidden="true">|</span>
+                    <a href="../Moazzeni-Academic-CV-FA.pdf" target="_blank" rel="noopener noreferrer">رزومه فارسی (PDF)</a>
+                    <span class="footer-sep" aria-hidden="true">|</span>
+                    <a href="../Moazzeni-Academic-CV-EN.pdf" target="_blank" rel="noopener noreferrer">CV (EN)</a>
+                    <span class="footer-sep" aria-hidden="true">|</span>
+                    <a href="https://orcid.org/0009-0007-1373-3245" target="_blank" rel="noopener noreferrer">ORCID</a>
+                    <span class="footer-sep" aria-hidden="true">|</span>
+                    <a href="https://scholar.google.com/citations?user=LuXP1mkAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">گوگل اسکالر</a>
+                    <span class="footer-sep" aria-hidden="true">|</span>
+                    <a href="https://www.linkedin.com/in/ali-asghar-moazzeni" target="_blank" rel="noopener noreferrer">لینکدین</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Local Self-Hosted Script -->
+    <script src="../assets/js/main.js" defer></script>
+</body>
+</html>
