@@ -1,0 +1,287 @@
+/* ==========================================================================
+   Ali Asghar Moazzeni — Persian (RTL) Typography & Directional Overrides
+   Loaded ONLY on Persian pages (<html lang="fa" dir="rtl">) after styles.css
+   ========================================================================== */
+
+@font-face {
+    font-family: "Vazirmatn";
+    src: url("../fonts/Vazirmatn[wght].woff2") format("woff2");
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Base Persian Typography & Line-Height */
+html[dir="rtl"] {
+    direction: rtl;
+}
+
+[dir="rtl"] body {
+    font-family: "Vazirmatn", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Tahoma, sans-serif;
+    line-height: 1.8;
+}
+
+[dir="rtl"] h1,
+[dir="rtl"] h2,
+[dir="rtl"] h3,
+[dir="rtl"] h4,
+[dir="rtl"] h5 {
+    line-height: 1.4;
+}
+
+/* Remove letter-spacing & uppercase rules that break cursive Persian glyphs */
+[dir="rtl"] .section-kicker,
+[dir="rtl"] .section-title,
+[dir="rtl"] .brand-name,
+[dir="rtl"] .brand-sub,
+[dir="rtl"] .hero-title,
+[dir="rtl"] .page-hero-title,
+[dir="rtl"] .cv-block-title,
+[dir="rtl"] .ai-metric-label,
+[dir="rtl"] .arch-flow-label,
+[dir="rtl"] .inspector-card-kicker,
+[dir="rtl"] .arc-step-badge,
+[dir="rtl"] .matrix-inspector-kicker {
+    letter-spacing: 0;
+    text-transform: none;
+}
+
+/* Switch UI chrome elements from Fira Code to Vazirmatn for crisp Persian text */
+[dir="rtl"] .section-kicker,
+[dir="rtl"] .brand-sub,
+[dir="rtl"] .nav-cv-btn,
+[dir="rtl"] .status-pill,
+[dir="rtl"] .hero-affiliation,
+[dir="rtl"] .identity-row,
+[dir="rtl"] .metric-value,
+[dir="rtl"] .panel-badge,
+[dir="rtl"] .card-kicker,
+[dir="rtl"] .card-meta,
+[dir="rtl"] .tag-pill,
+[dir="rtl"] .kv-key,
+[dir="rtl"] .footer-copy,
+[dir="rtl"] .footer-links,
+[dir="rtl"] .anchor-pill,
+[dir="rtl"] .cv-block-count,
+[dir="rtl"] .badge,
+[dir="rtl"] .timeline-date,
+[dir="rtl"] .citation-tab,
+[dir="rtl"] .copy-btn,
+[dir="rtl"] .citation-status,
+[dir="rtl"] .skill-year,
+[dir="rtl"] .lang-level,
+[dir="rtl"] .ai-metric-label,
+[dir="rtl"] .ai-metric-note,
+[dir="rtl"] .arch-node-sub,
+[dir="rtl"] .arch-spec-list,
+[dir="rtl"] .arch-flow-label,
+[dir="rtl"] .inspector-tab,
+[dir="rtl"] .inspector-card-kicker,
+[dir="rtl"] .ai-tag,
+[dir="rtl"] .ai-vertical-foot,
+[dir="rtl"] .trajectory-date,
+[dir="rtl"] .arc-step-badge,
+[dir="rtl"] .arc-step-year,
+[dir="rtl"] .stage-group-meta,
+[dir="rtl"] .video-kicker,
+[dir="rtl"] .video-foot,
+[dir="rtl"] .matrix-legend-badges,
+[dir="rtl"] .matrix-corner,
+[dir="rtl"] .matrix-axis-btn span.matrix-axis-index,
+[dir="rtl"] .matrix-cell,
+[dir="rtl"] .matrix-inspector-kicker,
+[dir="rtl"] .matrix-detail-box h4,
+[dir="rtl"] .catalog-filter-btn,
+[dir="rtl"] .catalog-status-badge,
+[dir="rtl"] .catalog-card-top,
+[dir="rtl"] .gallery-group-note,
+[dir="rtl"] .gallery-caption-meta,
+[dir="rtl"] .lightbox-toolbar,
+[dir="rtl"] .lightbox-btn,
+[dir="rtl"] .lightbox-caption-bar strong {
+    font-family: "Vazirmatn", "Inter", Tahoma, sans-serif;
+}
+
+/* Slightly improve legibility of very small Persian labels & spacing */
+[dir="rtl"] .brand-text {
+    line-height: 1.38;
+}
+
+[dir="rtl"] .brand-sub {
+    font-size: 0.72rem;
+}
+
+[dir="rtl"] .section-kicker,
+[dir="rtl"] .status-pill,
+[dir="rtl"] .badge,
+[dir="rtl"] .anchor-pill,
+[dir="rtl"] .catalog-filter-btn {
+    font-size: 0.78rem;
+}
+
+[dir="rtl"] .hero-title,
+[dir="rtl"] .page-hero-title,
+[dir="rtl"] .section-title {
+    line-height: 1.35;
+}
+
+[dir="rtl"] .hero-agenda,
+[dir="rtl"] .page-hero-lead,
+[dir="rtl"] .card p,
+[dir="rtl"] .pub-ref,
+[dir="rtl"] .pub-abstract,
+[dir="rtl"] .teaching-card p,
+[dir="rtl"] .ai-layer-card p,
+[dir="rtl"] .ai-vertical-card p,
+[dir="rtl"] .video-body p,
+[dir="rtl"] .catalog-card p,
+[dir="rtl"] .matrix-inspector p {
+    line-height: 1.82;
+}
+
+[dir="rtl"] .nav-link {
+    white-space: nowrap;
+}
+
+[dir="rtl"] .lang-switch[lang="en"] {
+    font-family: "Fira Code", ui-monospace, monospace;
+    direction: ltr;
+}
+
+/* Keep SVG text inside Convergence Diagram in Vazirmatn */
+[dir="rtl"] .convergence-svg text {
+    font-family: "Vazirmatn", Tahoma, sans-serif;
+    letter-spacing: 0;
+}
+
+/* Tabular numbers for aligned counters & metrics */
+[dir="rtl"] .metric-value,
+[dir="rtl"] .timeline-date,
+[dir="rtl"] .skill-year,
+[dir="rtl"] .lightbox-toolbar {
+    font-variant-numeric: tabular-nums;
+}
+
+/* ==========================================================================
+   Strict LTR Isolates (Code, BibTeX/APA Citations, DOIs, URLs, Emails, Paths)
+   ========================================================================== */
+[dir="rtl"] code,
+[dir="rtl"] .font-mono {
+    font-family: "Fira Code", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Vazirmatn", monospace;
+}
+
+[dir="rtl"] .ltr-inline {
+    direction: ltr;
+    unicode-bidi: isolate;
+}
+
+[dir="rtl"] .citation-code {
+    direction: ltr;
+    text-align: left;
+    font-family: "Fira Code", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+[dir="rtl"] .doi-link {
+    direction: ltr;
+    unicode-bidi: isolate;
+    font-family: "Fira Code", ui-monospace, monospace;
+}
+
+[dir="rtl"] .identity-value {
+    direction: ltr;
+    unicode-bidi: isolate;
+    text-align: left;
+    font-family: "Fira Code", ui-monospace, monospace;
+}
+
+[dir="rtl"] .inspector-path {
+    margin-left: 0;
+    margin-right: 0.55rem;
+    direction: ltr;
+    unicode-bidi: isolate;
+    font-family: "Fira Code", ui-monospace, monospace;
+}
+
+/* ==========================================================================
+   Directional Layout Mirroring (Mapped 1:1 from styles.css)
+   ========================================================================== */
+
+/* Skip Link */
+[dir="rtl"] .skip-link {
+    left: auto;
+    right: 1rem;
+}
+
+/* Gradients flowing right-to-left */
+[dir="rtl"] .section-divider,
+[dir="rtl"] .text-gradient,
+[dir="rtl"] .inspector-meter-fill {
+    background-image: linear-gradient(270deg, var(--brand-primary), var(--brand-accent));
+}
+
+/* Bullet & Icon vertical alignment for Persian line-height */
+[dir="rtl"] .panel-list li::before {
+    margin-top: 0.65rem;
+}
+
+[dir="rtl"] .standing-row .icon,
+[dir="rtl"] .check-list .icon {
+    margin-top: 0.3rem;
+}
+
+/* Key-Value rows (align values to the visual end / left) */
+[dir="rtl"] .kv-val {
+    text-align: left;
+}
+
+/* Education Timeline (research.html) */
+[dir="rtl"] .timeline {
+    padding-left: 0;
+    padding-right: 1.85rem;
+    border-left: none;
+    border-right: 2px solid var(--border-strong);
+    margin-left: 0;
+    margin-right: 0.5rem;
+}
+
+[dir="rtl"] .timeline-dot {
+    left: auto;
+    right: -2.35rem;
+}
+
+/* Accent-bordered callout banners */
+[dir="rtl"] .merit-banner {
+    border-left: 1px solid var(--border-primary);
+    border-right: 4px solid var(--brand-emerald);
+}
+
+[dir="rtl"] .ai-concept-banner {
+    border-left: 1px solid var(--border-subtle);
+    border-right: 3px solid var(--brand-accent);
+}
+
+/* AI Metrics Grid (bornashid.html) */
+[dir="rtl"] .ai-metrics-grid {
+    text-align: right;
+}
+
+/* 6x6 Tanzanandegi Matrix (portfolio.html) */
+[dir="rtl"] .matrix-corner,
+[dir="rtl"] .matrix-axis-btn {
+    text-align: right;
+}
+
+[dir="rtl"] .matrix-col-btn {
+    text-align: center;
+}
+
+/* Gallery Zoom Badge (portfolio.html) */
+[dir="rtl"] .gallery-zoom-badge {
+    right: auto;
+    left: 0.65rem;
+}
+
+/* Optional helper class for directional arrow icons (prev/next, links, flow) */
+[dir="rtl"] .icon-directional {
+    transform: scaleX(-1);
+}
