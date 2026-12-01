@@ -41,7 +41,9 @@ html[dir="rtl"] {
 [dir="rtl"] .arch-flow-label,
 [dir="rtl"] .inspector-card-kicker,
 [dir="rtl"] .arc-step-badge,
-[dir="rtl"] .matrix-inspector-kicker {
+[dir="rtl"] .tanz-arch-axis-kicker,
+[dir="rtl"] .tanz-case-kicker,
+[dir="rtl"] .tanz-slice-step-label {
     letter-spacing: 0;
     text-transform: none;
 }
@@ -85,12 +87,15 @@ html[dir="rtl"] {
 [dir="rtl"] .stage-group-meta,
 [dir="rtl"] .video-kicker,
 [dir="rtl"] .video-foot,
-[dir="rtl"] .matrix-legend-badges,
-[dir="rtl"] .matrix-corner,
-[dir="rtl"] .matrix-axis-btn span.matrix-axis-index,
-[dir="rtl"] .matrix-cell,
-[dir="rtl"] .matrix-inspector-kicker,
-[dir="rtl"] .matrix-detail-box h4,
+[dir="rtl"] .tanz-arch-pill,
+[dir="rtl"] .tanz-arch-meta,
+[dir="rtl"] .tanz-arch-axis-kicker,
+[dir="rtl"] .tanz-arch-code,
+[dir="rtl"] .tanz-arch-count,
+[dir="rtl"] .tanz-arch-scope,
+[dir="rtl"] .tanz-case-kicker,
+[dir="rtl"] .tanz-case-jump,
+[dir="rtl"] .tanz-slice-step-label,
 [dir="rtl"] .catalog-filter-btn,
 [dir="rtl"] .catalog-status-badge,
 [dir="rtl"] .catalog-card-top,
@@ -135,7 +140,11 @@ html[dir="rtl"] {
 [dir="rtl"] .ai-vertical-card p,
 [dir="rtl"] .video-body p,
 [dir="rtl"] .catalog-card p,
-[dir="rtl"] .matrix-inspector p {
+[dir="rtl"] .tanz-arch-col-head p,
+[dir="rtl"] .tanz-arch-item p,
+[dir="rtl"] .tanz-slice-sub,
+[dir="rtl"] .tanz-case-note,
+[dir="rtl"] .tanz-arch-footnote p {
     line-height: 1.82;
 }
 
@@ -265,14 +274,32 @@ html[dir="rtl"] {
     text-align: right;
 }
 
-/* 6x6 Tanzanandegi Matrix (portfolio.html) */
-[dir="rtl"] .matrix-corner,
-[dir="rtl"] .matrix-axis-btn {
+/* 6x6 Tanzanandegi Comedy Architecture (portfolio.html) */
+[dir="rtl"] .tanz-arch-item,
+[dir="rtl"] .tanz-slice-step,
+[dir="rtl"] .tanz-arch-footnote {
     text-align: right;
 }
 
-[dir="rtl"] .matrix-col-btn {
-    text-align: center;
+[dir="rtl"] .tanz-arch-pill,
+[dir="rtl"] .tanz-arch-meta,
+[dir="rtl"] .tanz-arch-axis-kicker,
+[dir="rtl"] .tanz-arch-count,
+[dir="rtl"] .tanz-arch-scope,
+[dir="rtl"] .tanz-case-kicker,
+[dir="rtl"] .tanz-case-jump,
+[dir="rtl"] .tanz-slice-step-label {
+    font-size: 0.76rem;
+}
+
+[dir="rtl"] .tanz-arch-code {
+    font-size: 0.74rem;
+}
+
+@media (min-width: 860px) {
+    [dir="rtl"] .tanz-slice-arrow .icon {
+        transform: rotate(180deg);
+    }
 }
 
 /* Gallery Zoom Badge (portfolio.html) */

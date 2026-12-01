@@ -17,14 +17,14 @@
     <meta property="og:locale:alternate" content="en_US">
     <meta property="og:site_name" content="علی‌اصغر مؤذنی — پورتفولیوی علمی و پژوهشی">
     <meta property="og:title" content="پژوهش-آفرینش و رسانه — طنزانندگی و آرشیو تولیدات | علی‌اصغر مؤذنی">
-    <meta property="og:description" content="آرشیو تجربی مهندسی کمدی و تولیدات رسانه‌ای: روایت ۶ ویدیویی تکامل طنزانندگی، ماتریس تعاملی ۶×۶ ابرالگوها در لایه‌ها، بیش از ۱۲۰ قسمت تولیدشده و گالری تصویری.">
+    <meta property="og:description" content="آرشیو تجربی مهندسی کمدی و تولیدات رسانه‌ای: روایت ۶ ویدیویی تکامل طنزانندگی، معماری ۶×۶ طنزانندگی (۶ ابرالگو × ۶ لایهٔ کمدی)، بیش از ۱۲۰ قسمت تولیدشده و گالری تصویری.">
     <meta property="og:url" content="https://aamoazzeni.github.io/fa/portfolio.html">
     <meta property="og:image" content="https://aamoazzeni.github.io/assets/images/profile/AA-Moazzeni-01.jpg">
 
     <!-- Twitter Card Metadata -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="پژوهش-آفرینش و رسانه — طنزانندگی و آرشیو تولیدات | علی‌اصغر مؤذنی">
-    <meta name="twitter:description" content="سیر سه‌مرحله‌ای تکامل طنزانندگی (۶ ویدیوی آرشیوی، ۹۱ درس ماژولار)، ماتریس ساختاری تعاملی ۶×۶ کمدی و کارنامهٔ کامل تولیدات رسانه‌ای (۲۰۱۳–۲۰۲۴).">
+    <meta name="twitter:description" content="سیر سه‌مرحله‌ای تکامل طنزانندگی (۶ ویدیوی آرشیوی، ۹۱ درس ماژولار)، معماری ۶×۶ طنزانندگی و کارنامهٔ کامل تولیدات رسانه‌ای (۲۰۱۳–۲۰۲۴).">
     <meta name="twitter:image" content="https://aamoazzeni.github.io/assets/images/profile/AA-Moazzeni-01.jpg">
 
     <!-- Fonts: Vazirmatn (Persian) + Fira Code (Technical Labels) -->
@@ -75,9 +75,9 @@
         html[dir="rtl"] .section-kicker,
         html[dir="rtl"] .ai-metric-label,
         html[dir="rtl"] .arc-step-badge,
-        html[dir="rtl"] .matrix-inspector-kicker,
-        html[dir="rtl"] .matrix-detail-box h4,
-        html[dir="rtl"] .matrix-axis-btn span.matrix-axis-index {
+        html[dir="rtl"] .tanz-arch-axis-kicker,
+        html[dir="rtl"] .tanz-case-kicker,
+        html[dir="rtl"] .tanz-slice-step-label {
             letter-spacing: 0;
             text-transform: none;
         }
@@ -94,12 +94,15 @@
         html[dir="rtl"] .stage-group-meta,
         html[dir="rtl"] .video-kicker,
         html[dir="rtl"] .video-foot,
-        html[dir="rtl"] .matrix-legend-badges,
-        html[dir="rtl"] .matrix-corner,
-        html[dir="rtl"] .matrix-axis-btn span.matrix-axis-index,
-        html[dir="rtl"] .matrix-cell,
-        html[dir="rtl"] .matrix-inspector-kicker,
-        html[dir="rtl"] .matrix-detail-box h4,
+        html[dir="rtl"] .tanz-arch-pill,
+        html[dir="rtl"] .tanz-arch-meta,
+        html[dir="rtl"] .tanz-arch-axis-kicker,
+        html[dir="rtl"] .tanz-arch-code,
+        html[dir="rtl"] .tanz-arch-count,
+        html[dir="rtl"] .tanz-arch-scope,
+        html[dir="rtl"] .tanz-case-kicker,
+        html[dir="rtl"] .tanz-case-jump,
+        html[dir="rtl"] .tanz-slice-step-label,
         html[dir="rtl"] .catalog-filter-btn,
         html[dir="rtl"] .catalog-status-badge,
         html[dir="rtl"] .catalog-card-top,
@@ -114,14 +117,33 @@
 
         html[dir="rtl"] .ai-metrics-grid,
         html[dir="rtl"] .ai-metric-card,
-        html[dir="rtl"] .matrix-corner,
-        html[dir="rtl"] .matrix-axis-btn {
+        html[dir="rtl"] .tanz-arch-item,
+        html[dir="rtl"] .tanz-slice-step,
+        html[dir="rtl"] .tanz-arch-footnote {
             text-align: right;
         }
 
-        html[dir="rtl"] .matrix-col-btn {
-            text-align: center;
-            align-items: center;
+        html[dir="rtl"] .tanz-arch-col-head p,
+        html[dir="rtl"] .tanz-arch-item p,
+        html[dir="rtl"] .tanz-slice-sub,
+        html[dir="rtl"] .tanz-case-note,
+        html[dir="rtl"] .tanz-arch-footnote p {
+            line-height: 1.82;
+        }
+
+        html[dir="rtl"] .tanz-arch-pill,
+        html[dir="rtl"] .tanz-arch-meta,
+        html[dir="rtl"] .tanz-arch-axis-kicker,
+        html[dir="rtl"] .tanz-arch-count,
+        html[dir="rtl"] .tanz-arch-scope,
+        html[dir="rtl"] .tanz-case-kicker,
+        html[dir="rtl"] .tanz-case-jump,
+        html[dir="rtl"] .tanz-slice-step-label {
+            font-size: 0.76rem;
+        }
+
+        html[dir="rtl"] .tanz-arch-code {
+            font-size: 0.74rem;
         }
 
         html[dir="rtl"] .gallery-zoom-badge {
@@ -348,13 +370,13 @@
                                 <rect x="14" y="14" width="7" height="7"></rect>
                                 <rect x="3" y="14" width="7" height="7"></rect>
                             </svg>
-                            <span>کاوش ماتریس کمدی ۶&times;۶</span>
+                            <span>کاوش معماری ۶&times;۶ طنزانندگی</span>
                         </a>
                     </div>
 
                     <nav class="anchor-nav" aria-label="پرش به بخش‌های پژوهش-آفرینش">
                         <a href="#evolution-videos" class="anchor-pill">تکامل ۳مرحله‌ای (۶ ویدیو)</a>
-                        <a href="#tanzanandegi-matrix" class="anchor-pill">ماتریس تعاملی ۶&times;۶</a>
+                        <a href="#tanzanandegi-matrix" class="anchor-pill">معماری ۶&times;۶ طنزانندگی</a>
                         <a href="#production-catalog" class="anchor-pill">کارنامهٔ ۴گانه تولیدات</a>
                         <a href="#visual-gallery" class="anchor-pill">آرشیو تصویری (۱۵ اثر)</a>
                     </nav>
@@ -627,198 +649,212 @@
             </div>
         </section>
 
-        <!-- Section 2: Interactive 6x6 Tanzanandegi Structural Comedy Matrix -->
+        <!-- Section 2: 6x6 Tanzanandegi Comedy Architecture (Plan A: Conceptual Blueprint + Video 06 Vertical Slice) -->
         <section id="tanzanandegi-matrix" class="section section-surface">
             <div class="container">
                 <div class="section-header reveal">
                     <span class="section-kicker">مدل‌سازی صوری طنز &bull; هستی‌شناسی حاصل از مهندسی معکوس</span>
-                    <h2 class="section-title">ماتریس تعاملی ۶&times;۶ کمدی «طنزانندگی»</h2>
+                    <h2 class="section-title">معماری ۶&times;۶ طنزانندگی</h2>
                     <p class="section-subtitle">
-                        برآمده از پژوهش کتابخانه‌ای، مهندسی معکوس سریال‌های کمدی ایرانی و آمریکایی (۲۰۱۵–۲۰۱۶) و آزمون میدانی مستمر در بیش از ۱۲۰ قسمت تولیدشده. روی هر خانه، ردیف یا ستون کلیک کنید تا سازوکار تعامل <strong>۶ ابرالگو</strong> در <strong>۶ لایهٔ کمدی</strong> را بررسی نمایید.
+                        برآمده از پژوهش کتابخانه‌ای، مهندسی معکوس سریال‌های کمدی ایرانی و آمریکایی (۲۰۱۵–۲۰۱۶) و آزمون میدانی مستمر در بیش از ۱۲۰ قسمت تولیدشده. این چارچوب، ساخت طنز را بر پایهٔ دو محور متعامد مدل‌سازی می‌کند: <strong>۶ ابرالگو</strong> (با انشعاب به ۳۰ زیرالگوی سطح اول) که در بستر <strong>۶ لایهٔ کمدی</strong> عمل می‌کنند.
                     </p>
                 </div>
 
-                <div id="tanzanandegi-matrix-widget-fa" class="matrix-shell reveal">
-                    <div class="matrix-legend">
-                        <div class="matrix-legend-badges">
-                            <span class="matrix-pill">ردیف‌ها: ۶ ابرالگو (موتورهای شناختی کمدی)</span>
-                            <span class="matrix-pill matrix-pill-layer">ستون‌ها: ۶ لایهٔ کمدی (کانال‌های بیانی)</span>
+                <div class="tanz-arch-shell reveal">
+                    <!-- Architecture Overview Bar -->
+                    <div class="tanz-arch-summary-bar">
+                        <div class="tanz-arch-badges">
+                            <span class="tanz-arch-pill">محور ۱ &middot; ۶ ابرالگو (۳۰ زیرالگو)</span>
+                            <span class="tanz-arch-pill tanz-arch-pill-layer">محور ۲ &middot; ۶ لایهٔ کمدی</span>
                         </div>
-                        <span class="matrix-instruction">برای مشاهدهٔ تحلیل ساختاری، روی هر خانهٔ تقاطع کلیک کنید</span>
+                        <span class="tanz-arch-meta">تدوین‌شده در ۹۱ درس ماژولار (۲۰۲۲–۲۰۲۳)</span>
                     </div>
 
-                    <div class="matrix-scroll" role="region" aria-label="ماتریس تعاملی ۶ در ۶ کمدی طنزانندگی">
-                        <table class="matrix-table">
-                            <thead>
-                                <tr>
-                                    <th scope="col" class="matrix-corner">ابرالگوها &darr; / لایه‌ها &larr;</th>
-                                    <th scope="col" class="matrix-col-head">
-                                        <button type="button" class="matrix-axis-btn matrix-col-btn" data-layer="plot">
-                                            <span class="matrix-axis-index">لایهٔ ۰۱</span>
-                                            <span>طرح داستان</span>
-                                        </button>
-                                    </th>
-                                    <th scope="col" class="matrix-col-head">
-                                        <button type="button" class="matrix-axis-btn matrix-col-btn" data-layer="setting">
-                                            <span class="matrix-axis-index">لایهٔ ۰۲</span>
-                                            <span>مکان و زمان</span>
-                                        </button>
-                                    </th>
-                                    <th scope="col" class="matrix-col-head">
-                                        <button type="button" class="matrix-axis-btn matrix-col-btn" data-layer="characterization">
-                                            <span class="matrix-axis-index">لایهٔ ۰۳</span>
-                                            <span>شخصیت‌پردازی</span>
-                                        </button>
-                                    </th>
-                                    <th scope="col" class="matrix-col-head">
-                                        <button type="button" class="matrix-axis-btn matrix-col-btn" data-layer="verbal">
-                                            <span class="matrix-axis-index">لایهٔ ۰۴</span>
-                                            <span>کلامی و تکیه‌کلام‌ها</span>
-                                        </button>
-                                    </th>
-                                    <th scope="col" class="matrix-col-head">
-                                        <button type="button" class="matrix-axis-btn matrix-col-btn" data-layer="interstitials">
-                                            <span class="matrix-axis-index">لایهٔ ۰۵</span>
-                                            <span>میانی‌ها</span>
-                                        </button>
-                                    </th>
-                                    <th scope="col" class="matrix-col-head">
-                                        <button type="button" class="matrix-axis-btn matrix-col-btn" data-layer="visuals">
-                                            <span class="matrix-axis-index">لایهٔ ۰۶</span>
-                                            <span>بصری</span>
-                                        </button>
-                                    </th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <!-- Row 1: Contrast -->
-                                <tr>
-                                    <th scope="row" class="matrix-row-head">
-                                        <button type="button" class="matrix-axis-btn matrix-row-btn" data-pattern="contrast">
-                                            <span class="matrix-axis-index">ابرالگوی ۰۱</span>
-                                            <span>تضاد</span>
-                                        </button>
-                                    </th>
-                                    <td class="matrix-cell-td"><button type="button" class="matrix-cell" data-pattern="contrast" data-layer="plot" aria-pressed="false" aria-label="تضاد در لایهٔ طرح داستان">ا۱&times;ل۱</button></td>
-                                    <td class="matrix-cell-td"><button type="button" class="matrix-cell" data-pattern="contrast" data-layer="setting" aria-pressed="false" aria-label="تضاد در لایهٔ مکان و زمان">ا۱&times;ل۲</button></td>
-                                    <td class="matrix-cell-td"><button type="button" class="matrix-cell" data-pattern="contrast" data-layer="characterization" aria-pressed="false" aria-label="تضاد در لایهٔ شخصیت‌پردازی">ا۱&times;ل۳</button></td>
-                                    <td class="matrix-cell-td"><button type="button" class="matrix-cell" data-pattern="contrast" data-layer="verbal" aria-pressed="false" aria-label="تضاد در لایهٔ شوخی‌های کلامی">ا۱&times;ل۴</button></td>
-                                    <td class="matrix-cell-td"><button type="button" class="matrix-cell" data-pattern="contrast" data-layer="interstitials" aria-pressed="false" aria-label="تضاد در لایهٔ میانی‌ها">ا۱&times;ل۵</button></td>
-                                    <td class="matrix-cell-td"><button type="button" class="matrix-cell" data-pattern="contrast" data-layer="visuals" aria-pressed="false" aria-label="تضاد در لایهٔ بصری">ا۱&times;ل۶</button></td>
-                                </tr>
-                                <!-- Row 2: Exaggeration -->
-                                <tr>
-                                    <th scope="row" class="matrix-row-head">
-                                        <button type="button" class="matrix-axis-btn matrix-row-btn" data-pattern="exaggeration">
-                                            <span class="matrix-axis-index">ابرالگوی ۰۲</span>
-                                            <span>مبالغه</span>
-                                        </button>
-                                    </th>
-                                    <td class="matrix-cell-td"><button type="button" class="matrix-cell" data-pattern="exaggeration" data-layer="plot" aria-pressed="false" aria-label="مبالغه در لایهٔ طرح داستان">ا۲&times;ل۱</button></td>
-                                    <td class="matrix-cell-td"><button type="button" class="matrix-cell" data-pattern="exaggeration" data-layer="setting" aria-pressed="false" aria-label="مبالغه در لایهٔ مکان و زمان">ا۲&times;ل۲</button></td>
-                                    <td class="matrix-cell-td"><button type="button" class="matrix-cell" data-pattern="exaggeration" data-layer="characterization" aria-pressed="false" aria-label="مبالغه در لایهٔ شخصیت‌پردازی">ا۲&times;ل۳</button></td>
-                                    <td class="matrix-cell-td"><button type="button" class="matrix-cell" data-pattern="exaggeration" data-layer="verbal" aria-pressed="false" aria-label="مبالغه در لایهٔ شوخی‌های کلامی">ا۲&times;ل۴</button></td>
-                                    <td class="matrix-cell-td"><button type="button" class="matrix-cell" data-pattern="exaggeration" data-layer="interstitials" aria-pressed="false" aria-label="مبالغه در لایهٔ میانی‌ها">ا۲&times;ل۵</button></td>
-                                    <td class="matrix-cell-td"><button type="button" class="matrix-cell" data-pattern="exaggeration" data-layer="visuals" aria-pressed="false" aria-label="مبالغه در لایهٔ بصری">ا۲&times;ل۶</button></td>
-                                </tr>
-                                <!-- Row 3: Surprise -->
-                                <tr>
-                                    <th scope="row" class="matrix-row-head">
-                                        <button type="button" class="matrix-axis-btn matrix-row-btn" data-pattern="surprise">
-                                            <span class="matrix-axis-index">ابرالگوی ۰۳</span>
-                                            <span>غافلگیری</span>
-                                        </button>
-                                    </th>
-                                    <td class="matrix-cell-td"><button type="button" class="matrix-cell" data-pattern="surprise" data-layer="plot" aria-pressed="true" aria-label="غافلگیری در لایهٔ طرح داستان">ا۳&times;ل۱<span class="matrix-cell-tag">ویدیوی ۰۶</span></button></td>
-                                    <td class="matrix-cell-td"><button type="button" class="matrix-cell" data-pattern="surprise" data-layer="setting" aria-pressed="false" aria-label="غافلگیری در لایهٔ مکان و زمان">ا۳&times;ل۲</button></td>
-                                    <td class="matrix-cell-td"><button type="button" class="matrix-cell" data-pattern="surprise" data-layer="characterization" aria-pressed="false" aria-label="غافلگیری در لایهٔ شخصیت‌پردازی">ا۳&times;ل۳</button></td>
-                                    <td class="matrix-cell-td"><button type="button" class="matrix-cell" data-pattern="surprise" data-layer="verbal" aria-pressed="false" aria-label="غافلگیری در لایهٔ شوخی‌های کلامی">ا۳&times;ل۴</button></td>
-                                    <td class="matrix-cell-td"><button type="button" class="matrix-cell" data-pattern="surprise" data-layer="interstitials" aria-pressed="false" aria-label="غافلگیری در لایهٔ میانی‌ها">ا۳&times;ل۵</button></td>
-                                    <td class="matrix-cell-td"><button type="button" class="matrix-cell" data-pattern="surprise" data-layer="visuals" aria-pressed="false" aria-label="غافلگیری در لایهٔ بصری">ا۳&times;ل۶</button></td>
-                                </tr>
-                                <!-- Row 4: Ignorance / Absurdity -->
-                                <tr>
-                                    <th scope="row" class="matrix-row-head">
-                                        <button type="button" class="matrix-axis-btn matrix-row-btn" data-pattern="ignorance">
-                                            <span class="matrix-axis-index">ابرالگوی ۰۴</span>
-                                            <span>حماقت و تجاهل</span>
-                                        </button>
-                                    </th>
-                                    <td class="matrix-cell-td"><button type="button" class="matrix-cell" data-pattern="ignorance" data-layer="plot" aria-pressed="false" aria-label="حماقت و تجاهل در لایهٔ طرح داستان">ا۴&times;ل۱</button></td>
-                                    <td class="matrix-cell-td"><button type="button" class="matrix-cell" data-pattern="ignorance" data-layer="setting" aria-pressed="false" aria-label="حماقت و تجاهل در لایهٔ مکان و زمان">ا۴&times;ل۲</button></td>
-                                    <td class="matrix-cell-td"><button type="button" class="matrix-cell" data-pattern="ignorance" data-layer="characterization" aria-pressed="false" aria-label="حماقت و تجاهل در لایهٔ شخصیت‌پردازی">ا۴&times;ل۳</button></td>
-                                    <td class="matrix-cell-td"><button type="button" class="matrix-cell" data-pattern="ignorance" data-layer="verbal" aria-pressed="false" aria-label="حماقت و تجاهل در لایهٔ شوخی‌های کلامی">ا۴&times;ل۴</button></td>
-                                    <td class="matrix-cell-td"><button type="button" class="matrix-cell" data-pattern="ignorance" data-layer="interstitials" aria-pressed="false" aria-label="حماقت و تجاهل در لایهٔ میانی‌ها">ا۴&times;ل۵</button></td>
-                                    <td class="matrix-cell-td"><button type="button" class="matrix-cell" data-pattern="ignorance" data-layer="visuals" aria-pressed="false" aria-label="حماقت و تجاهل در لایهٔ بصری">ا۴&times;ل۶</button></td>
-                                </tr>
-                                <!-- Row 5: Norm Violation -->
-                                <tr>
-                                    <th scope="row" class="matrix-row-head">
-                                        <button type="button" class="matrix-axis-btn matrix-row-btn" data-pattern="norm">
-                                            <span class="matrix-axis-index">ابرالگوی ۰۵</span>
-                                            <span>هنجارشکنی</span>
-                                        </button>
-                                    </th>
-                                    <td class="matrix-cell-td"><button type="button" class="matrix-cell" data-pattern="norm" data-layer="plot" aria-pressed="false" aria-label="هنجارشکنی در لایهٔ طرح داستان">ا۵&times;ل۱</button></td>
-                                    <td class="matrix-cell-td"><button type="button" class="matrix-cell" data-pattern="norm" data-layer="setting" aria-pressed="false" aria-label="هنجارشکنی در لایهٔ مکان و زمان">ا۵&times;ل۲</button></td>
-                                    <td class="matrix-cell-td"><button type="button" class="matrix-cell" data-pattern="norm" data-layer="characterization" aria-pressed="false" aria-label="هنجارشکنی در لایهٔ شخصیت‌پردازی">ا۵&times;ل۳</button></td>
-                                    <td class="matrix-cell-td"><button type="button" class="matrix-cell" data-pattern="norm" data-layer="verbal" aria-pressed="false" aria-label="هنجارشکنی در لایهٔ شوخی‌های کلامی">ا۵&times;ل۴</button></td>
-                                    <td class="matrix-cell-td"><button type="button" class="matrix-cell" data-pattern="norm" data-layer="interstitials" aria-pressed="false" aria-label="هنجارشکنی در لایهٔ میانی‌ها">ا۵&times;ل۵</button></td>
-                                    <td class="matrix-cell-td"><button type="button" class="matrix-cell" data-pattern="norm" data-layer="visuals" aria-pressed="false" aria-label="هنجارشکنی در لایهٔ بصری">ا۵&times;ل۶</button></td>
-                                </tr>
-                                <!-- Row 6: Repetition -->
-                                <tr>
-                                    <th scope="row" class="matrix-row-head">
-                                        <button type="button" class="matrix-axis-btn matrix-row-btn" data-pattern="repetition">
-                                            <span class="matrix-axis-index">ابرالگوی ۰۶</span>
-                                            <span>تکرار</span>
-                                        </button>
-                                    </th>
-                                    <td class="matrix-cell-td"><button type="button" class="matrix-cell" data-pattern="repetition" data-layer="plot" aria-pressed="false" aria-label="تکرار در لایهٔ طرح داستان">ا۶&times;ل۱</button></td>
-                                    <td class="matrix-cell-td"><button type="button" class="matrix-cell" data-pattern="repetition" data-layer="setting" aria-pressed="false" aria-label="تکرار در لایهٔ مکان و زمان">ا۶&times;ل۲</button></td>
-                                    <td class="matrix-cell-td"><button type="button" class="matrix-cell" data-pattern="repetition" data-layer="characterization" aria-pressed="false" aria-label="تکرار در لایهٔ شخصیت‌پردازی">ا۶&times;ل۳</button></td>
-                                    <td class="matrix-cell-td"><button type="button" class="matrix-cell" data-pattern="repetition" data-layer="verbal" aria-pressed="false" aria-label="تکرار در لایهٔ شوخی‌های کلامی">ا۶&times;ل۴</button></td>
-                                    <td class="matrix-cell-td"><button type="button" class="matrix-cell" data-pattern="repetition" data-layer="interstitials" aria-pressed="false" aria-label="تکرار در لایهٔ میانی‌ها">ا۶&times;ل۵</button></td>
-                                    <td class="matrix-cell-td"><button type="button" class="matrix-cell" data-pattern="repetition" data-layer="visuals" aria-pressed="false" aria-label="تکرار در لایهٔ بصری">ا۶&times;ل۶</button></td>
-                                </tr>
-                            </tbody>
-                        </table>
+                    <!-- Two Orthogonal Axes -->
+                    <div class="tanz-arch-grid">
+                        <!-- Column 1: 6 Parent Patterns -->
+                        <div class="tanz-arch-column is-patterns">
+                            <div class="tanz-arch-col-head">
+                                <span class="tanz-arch-axis-kicker">محور ۰۱ &bull; موتورهای شناختی کمدی</span>
+                                <h3>۶ ابرالگو</h3>
+                                <p>سازوکارهای کلان تولید طنز که هر یک به زیرالگوهای دقیق‌تر و گونه‌های عملیاتی کمدی منشعب می‌شوند.</p>
+                            </div>
+
+                            <ol class="tanz-arch-list">
+                                <li class="tanz-arch-item">
+                                    <div class="tanz-arch-item-head">
+                                        <span class="tanz-arch-code">ا۰۱</span>
+                                        <h4>تضاد</h4>
+                                        <span class="tanz-arch-count">۴ زیرالگو</span>
+                                    </div>
+                                    <p>کنار هم نشاندن، تبدیل یا هم‌ارزسازی ویژگی‌ها، بافت‌ها یا لحن‌های متقابل برای ایجاد تنش کمیک.</p>
+                                </li>
+                                <li class="tanz-arch-item">
+                                    <div class="tanz-arch-item-head">
+                                        <span class="tanz-arch-code">ا۰۲</span>
+                                        <h4>مبالغه</h4>
+                                        <span class="tanz-arch-count">۲ زیرالگو</span>
+                                    </div>
+                                    <p>بزرگ‌نمایی ویژگی‌های انسانی یا موقعیت‌های عاطفی پرمخاطره فراتر از حدود واقع‌گرایانهٔ روزمره.</p>
+                                </li>
+                                <li class="tanz-arch-item is-featured-axis">
+                                    <div class="tanz-arch-item-head">
+                                        <span class="tanz-arch-code">ا۰۳</span>
+                                        <h4>غافلگیری</h4>
+                                        <span class="tanz-arch-count">۴ زیرالگو</span>
+                                    </div>
+                                    <p>برهم‌زدن انتظار مخاطب از طریق چرخش‌های ناگهانی ساختاری، موقعیتی یا روایی (نمونه‌برداری‌شده با زیرالگوی <em>بدشانسی</em> در ویدیوی ۰۶).</p>
+                                </li>
+                                <li class="tanz-arch-item">
+                                    <div class="tanz-arch-item-head">
+                                        <span class="tanz-arch-code">ا۰۴</span>
+                                        <h4>حماقت و تجاهل</h4>
+                                        <span class="tanz-arch-count">۱۲ زیرالگو</span>
+                                    </div>
+                                    <p>تولید طنز از طریق ناآگاهی، برداشت تحت‌اللفظی، استدلال معیوب یا آیرونی نمایشی میان مخاطب و شخصیت.</p>
+                                </li>
+                                <li class="tanz-arch-item">
+                                    <div class="tanz-arch-item-head">
+                                        <span class="tanz-arch-code">ا۰۵</span>
+                                        <h4>هنجارشکنی</h4>
+                                        <span class="tanz-arch-count">۵ زیرالگو</span>
+                                    </div>
+                                    <p>شکستن بازیگوشانهٔ آداب اجتماعی، شأن و جایگاه، مرزها یا هنجارهای پذیرفته‌شده در چارچوب کمیک.</p>
+                                </li>
+                                <li class="tanz-arch-item">
+                                    <div class="tanz-arch-item-head">
+                                        <span class="tanz-arch-code">ا۰۶</span>
+                                        <h4>تکرار</h4>
+                                        <span class="tanz-arch-count">۳ زیرالگو</span>
+                                    </div>
+                                    <p>ساخت ریتم کمیک و انتظار در مخاطب از طریق بازگشت پی‌درپی ضرب‌آهنگ‌های کلامی، رفتاری یا روایی.</p>
+                                </li>
+                            </ol>
+                        </div>
+
+                        <!-- Column 2: 6 Comedy Layers -->
+                        <div class="tanz-arch-column is-layers">
+                            <div class="tanz-arch-col-head">
+                                <span class="tanz-arch-axis-kicker">محور ۰۲ &bull; کانال‌های بیانی</span>
+                                <h3>۶ لایهٔ کمدی</h3>
+                                <p>لایه‌های روایی، کلامی، ریتمیک و بصری که هر ابرالگو می‌تواند از طریق آن‌ها در اثر اجرا شود.</p>
+                            </div>
+
+                            <ol class="tanz-arch-list">
+                                <li class="tanz-arch-item is-layer">
+                                    <div class="tanz-arch-item-head">
+                                        <span class="tanz-arch-code">ل۰۱</span>
+                                        <h4>طرح داستان</h4>
+                                        <span class="tanz-arch-scope">ساختار روایت</span>
+                                    </div>
+                                    <p>به‌کارگیری ابرالگوها در بسترسازی داستان، تصاعد رویدادها و گره‌گشایی‌های ساختاری.</p>
+                                </li>
+                                <li class="tanz-arch-item is-layer">
+                                    <div class="tanz-arch-item-head">
+                                        <span class="tanz-arch-code">ل۰۲</span>
+                                        <h4>مکان و زمان</h4>
+                                        <span class="tanz-arch-scope">بستر مکانی&ndash;زمانی</span>
+                                    </div>
+                                    <p>بهره‌گیری از لوکیشن، محیط و دورهٔ تاریخی به‌عنوان بستر فعال برای اجرای الگوهای کمیک.</p>
+                                </li>
+                                <li class="tanz-arch-item is-layer">
+                                    <div class="tanz-arch-item-head">
+                                        <span class="tanz-arch-code">ل۰۳</span>
+                                        <h4>شخصیت‌پردازی</h4>
+                                        <span class="tanz-arch-scope">طراحی کاراکتر</span>
+                                    </div>
+                                    <p>درونی‌سازی ابرالگوها در نام، ویژگی‌ها و عادت‌ها، علایق، پیشینه و روابط شخصیت.</p>
+                                </li>
+                                <li class="tanz-arch-item is-layer">
+                                    <div class="tanz-arch-item-head">
+                                        <span class="tanz-arch-code">ل۰۴</span>
+                                        <h4>کلامی و تکیه‌کلام‌ها</h4>
+                                        <span class="tanz-arch-scope">زبان و دیالوگ</span>
+                                    </div>
+                                    <p>بیان ابرالگوها از طریق دیالوگ‌های گفتاری، بازی‌های زبانی و تکیه‌کلام‌های تکرارشونده.</p>
+                                </li>
+                                <li class="tanz-arch-item is-layer">
+                                    <div class="tanz-arch-item-head">
+                                        <span class="tanz-arch-code">ل۰۵</span>
+                                        <h4>میانی‌ها</h4>
+                                        <span class="tanz-arch-scope">ریتم و پیوندها</span>
+                                    </div>
+                                    <p>اعمال ابرالگوها در میان‌برش‌ها، مکث‌ها، ضرب‌آهنگ‌ها و گذارهای ریتمیک میان صحنه‌ها.</p>
+                                </li>
+                                <li class="tanz-arch-item is-layer">
+                                    <div class="tanz-arch-item-head">
+                                        <span class="tanz-arch-code">ل۰۶</span>
+                                        <h4>طنز بصری</h4>
+                                        <span class="tanz-arch-scope">میزانسن بصری</span>
+                                    </div>
+                                    <p>اجرای ابرالگوها از طریق ترکیب‌بندی تصویری، اشکال و فرم‌ها، فضاها و ظاهر شخصیت.</p>
+                                </li>
+                            </ol>
+                        </div>
                     </div>
 
-                    <!-- Dynamic Structural Readout -->
-                    <div class="matrix-inspector" aria-live="polite">
-                        <div class="matrix-inspector-main">
-                            <span class="matrix-inspector-kicker">تقاطع ساختاری انتخاب‌شده</span>
-                            <h3 id="matrix-inspector-title-fa">غافلگیری &times; طرح داستان</h3>
-                            <p id="matrix-inspector-summary-fa"></p>
+                    <!-- Annotated Vertical Slice: Video 06 Sample -->
+                    <div class="tanz-case-card" aria-labelledby="tanz-slice-heading">
+                        <div class="tanz-case-head">
+                            <div>
+                                <span class="tanz-case-kicker">برش عمودی تشریح‌شده &bull; نمونهٔ تجربی دورهٔ آموزشی</span>
+                                <h3 id="tanz-slice-heading">ردیابی یک شاخه تا ویدیوی ۰۶</h3>
+                            </div>
+                            <a href="#video-06-bad-luck" class="tanz-case-jump">
+                                <span>تماشای ویدیوی ۰۶</span>
+                                <span aria-hidden="true">&uarr;</span>
+                            </a>
+                        </div>
 
-                            <div id="matrix-video-callout-fa" class="matrix-video-callout">
-                                <div class="matrix-video-callout-head">
-                                    <span class="matrix-callout-badge">نمونهٔ درسی ۰۶ &bull; زیرالگوی بدشانسی</span>
-                                    <a href="#video-06-bad-luck" class="matrix-callout-link">مشاهدهٔ ویدیوی ۰۶ &uarr;</a>
-                                </div>
-                                <p class="matrix-callout-note">چهار گونهٔ کمیک «بدشانسی» در ذیل ابرالگوی غافلگیری:</p>
-                                <ol id="matrix-badluck-list-fa" class="matrix-badluck-list"></ol>
+                        <div class="tanz-slice-flow">
+                            <div class="tanz-slice-step">
+                                <span class="tanz-slice-step-label">۰۱ &middot; ابرالگو</span>
+                                <span class="tanz-slice-value">ا۰۳ &middot; غافلگیری</span>
+                                <span class="tanz-slice-sub">۱ مورد از ۶ ابرالگو؛ منشعب به ۴ زیرالگو.</span>
+                            </div>
+
+                            <div class="tanz-slice-arrow" aria-hidden="true">
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </div>
+
+                            <div class="tanz-slice-step is-subpattern">
+                                <span class="tanz-slice-step-label">۰۲ &middot; زیرالگو</span>
+                                <span class="tanz-slice-value">بدشانسی</span>
+                                <span class="tanz-slice-sub">۱ مورد از ۴ زیرالگوی ذیل غافلگیری؛ دارای ۴ گونهٔ کمیک.</span>
+                            </div>
+
+                            <div class="tanz-slice-arrow" aria-hidden="true">
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </div>
+
+                            <div class="tanz-slice-step is-layers-step">
+                                <span class="tanz-slice-step-label">۰۳ &middot; تمرکز ویدیوی ۰۶ (نوع ۴ از ۴)</span>
+                                <span class="tanz-slice-value">ویژگی غیرارادی دردسرساز</span>
+                                <span class="tanz-slice-sub">ایجاد دردسر به‌خاطر یک ویژگی غیرارادی (مثلاً خروپف)؛ تنها گونه‌ای که در ویدیوی ۰۶ بررسی می‌شود.</span>
                             </div>
                         </div>
-                        <div class="matrix-inspector-meta">
-                            <div class="matrix-detail-box">
-                                <h4 id="matrix-pattern-heading-fa">ابرالگو: غافلگیری</h4>
-                                <p id="matrix-pattern-desc-fa"></p>
-                                <div class="matrix-subpatterns-wrap">
-                                    <span id="matrix-subpatterns-label-fa" class="matrix-sub-label">زیرشاخه‌های سطح اول</span>
-                                    <ul id="matrix-subpatterns-list-fa" class="matrix-subpatterns-list"></ul>
-                                </div>
-                            </div>
-                            <div class="matrix-detail-box is-layer">
-                                <h4 id="matrix-layer-heading-fa">لایهٔ کمدی: طرح داستان</h4>
-                                <p id="matrix-layer-desc-fa"></p>
-                                <div id="matrix-layer-components-wrap-fa" class="matrix-components-wrap" hidden>
-                                    <span class="matrix-sub-label">مؤلفه‌های این لایه</span>
-                                    <ul id="matrix-layer-components-fa" class="matrix-components-list"></ul>
-                                </div>
-                            </div>
-                        </div>
+
+                        <p class="tanz-case-note">
+                            به‌جای انتشار عمومی کل دفترچهٔ قواعد، ویدیوی ۰۶ میزان جزئی‌نگری چندسطحی این رده‌بندی را با تفکیک یک گونهٔ عملیاتی منفرد&mdash;<strong>نوع چهارم «بدشانسی»</strong> (ایجاد دردسر به‌خاطر یک ویژگی غیرارادی مانند خروپف)&mdash;نشان می‌دهد و سایر گونه‌ها و زیرالگوها را در چارچوب دورهٔ آموزشی و دست‌نوشتهٔ پژوهشی محفوظ نگه می‌دارد.
+                        </p>
+                    </div>
+
+                    <!-- Scholarly & IP Scope Footnote -->
+                    <div class="tanz-arch-footnote">
+                        <svg class="tanz-footnote-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <line x1="12" y1="16" x2="12" y2="12"></line>
+                            <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                        </svg>
+                        <p>
+                            <strong>دسترسی علمی به رده‌بندی کامل:</strong> فهرست کامل هر ۳۰ زیرالگوی سطح اول، زیرگونه‌های عملیاتی سطوح پایین‌تر و ماتریس‌های حاشیه‌نویسی‌شدهٔ طنزنویسی برای دست‌نوشتهٔ پژوهشی در دست تهیه و دورهٔ ۹۱ درسی <em>طنزانندگی</em> محفوظ است. استادان، داوران و همکاران پژوهشی می‌توانند نسخهٔ کامل بررسی را از طریق <a href="mailto:a.moazzeni@urd.ac.ir" class="ltr-inline">a.moazzeni@urd.ac.ir</a> درخواست نمایند.
+                        </p>
                     </div>
                 </div>
             </div>
@@ -1488,7 +1524,7 @@
     <!-- Shared Client Script (Theme, Mobile Drawer, Scroll Reveal, Catalog Filter) -->
     <script src="../assets/js/main.js" defer></script>
 
-    <!-- Persian Localization Script (6x6 Interactive Matrix, RTL Lightbox & Theme Labels) -->
+    <!-- Persian Localization Script (RTL Lightbox & Theme Labels) -->
     <script>
         document.addEventListener("DOMContentLoaded", function () {
             "use strict";
@@ -1511,7 +1547,7 @@
                 });
             }
 
-            /* 3. Accessible Visual Archive Lightbox (Persian & RTL Keyboard Navigation) */
+            /* 2. Accessible Visual Archive Lightbox (Persian & RTL Keyboard Navigation) */
             var lightboxEl = document.getElementById("gallery-lightbox-fa");
             var galleryTriggers = Array.prototype.slice.call(document.querySelectorAll("[data-lightbox-src]"));
 
